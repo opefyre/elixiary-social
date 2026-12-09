@@ -1,0 +1,66 @@
+[
+ {
+  "id": "h1",
+  "text": "Espresso Martini beans aren't decoration.",
+  "preset": "intrigued",
+  "speed": 1.15,
+  "pitch_st": 1.0,
+  "voice": "bm_george"
+ },
+ {
+  "id": "h3",
+  "text": "Espresso Martini beans are three wishes.",
+  "preset": "intrigued",
+  "speed": 1.15,
+  "pitch_st": 1.0,
+  "voice": "bm_george"
+ },
+ {
+  "id": "h4",
+  "text": "Espresso Martini beans are a wish.",
+  "preset": "intrigued",
+  "speed": 1.12,
+  "pitch_st": 1.0,
+  "voice": "bm_george"
+ },
+ {
+  "id": "h5",
+  "text": "The Espresso Martini wants exactly three beans.",
+  "preset": "intrigued",
+  "speed": 1.15,
+  "pitch_st": 1.0,
+  "voice": "bm_george"
+ },
+ {
+  "id": "h6",
+  "text": "Never put two beans on an Espresso Martini.",
+  "preset": "intrigued",
+  "speed": 1.15,
+  "pitch_st": 1.0,
+  "voice": "bm_george"
+ },
+ {
+  "id": "h7",
+  "text": "Espresso Martini, always three beans.",
+  "preset": "intrigued",
+  "speed": 1.32,
+  "pitch_st": 1.0,
+  "voice": "bm_george"
+ },
+ {
+  "id": "h8",
+  "text": "Espresso Martinis always get three beans.",
+  "preset": "intrigued",
+  "speed": 1.18,
+  "pitch_st": 1.0,
+  "voice": "bm_george"
+ },
+ {
+  "id": "h9",
+  "text": "Every Espresso Martini needs three beans.",
+  "preset": "intrigued",
+  "speed": 1.18,
+  "pitch_st": 1.0,
+  "voice": "bm_george"
+ }
+]

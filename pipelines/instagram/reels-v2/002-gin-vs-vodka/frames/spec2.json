@@ -1,0 +1,7 @@
+[
+ {"id":"beat-evergreen","plate":"assets/treesnow.png",
+  "heads":[{"x":70,"y":330,"w":460,"align":"left","size":112,"html":"<span class='a'>GREEN</span><br>ALL<br>YEAR"}],
+  "labels":[{"text":"EVERGREEN TREE","x":70,"y":740,"cls":"a","line":[300,810,800,1080]}]},
+ {"id":"beat-callback","plate":"assets/f0b.png",
+  "heads":[{"x":150,"y":1130,"w":780,"size":96,"cls":"card","html":"FLAVOURED<br>WITH A <span class='a'>TREE</span>"}]}
+]

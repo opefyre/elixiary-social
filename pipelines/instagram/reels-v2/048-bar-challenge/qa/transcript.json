@@ -1,0 +1,16 @@
+{
+ "audio": "out/final.mp4",
+ "model": "medium.en",
+ "ref_words": 68,
+ "errors": 2,
+ "wer": 0.0294,
+ "max_wer": 0.06,
+ "differences": [
+  [
+   "j germeister",
+   "jagermeister"
+  ]
+ ],
+ "heard": "Got anything with vodka, beer, and Jagermeister? Say less. Okay, that's good. Peach and carrot. Say less. Every one of them ordered with one comment on our reel. Now they've got a drink with their name and a seat here. Most votes on Sunday wears the crown. So, what are you having? Comment yours and I'll make you a recipe with your name in our virtual bar.",
+ "pass": true
+}

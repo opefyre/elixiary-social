@@ -1,0 +1,7 @@
+[
+ {"id":"h1","text":"Spritz, Negroni, Toddy: your mood orders.","preset":"intrigued","speed":1.0,"pitch_st":1.0,"voice":"af_heart"},
+ {"id":"h2","text":"Spritz at noon, Negroni at night.","preset":"intrigued","speed":1.0,"pitch_st":1.0,"voice":"af_heart"},
+ {"id":"h3","text":"Espresso Martinis are for after dark.","preset":"intrigued","speed":1.0,"pitch_st":1.0,"voice":"af_heart"},
+ {"id":"h4","text":"A Hot Toddy in summer is a crime.","preset":"intrigued","speed":1.0,"pitch_st":1.0,"voice":"af_heart"},
+ {"id":"h5","text":"Spritz, Negroni, Toddy: every mood has one.","preset":"intrigued","speed":1.0,"pitch_st":1.0,"voice":"af_heart"}
+]

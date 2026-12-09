@@ -1,0 +1,51 @@
+[
+ {
+  "id": "s01",
+  "text": "Why is a Margarita salted on half the rim?",
+  "preset": "intrigued",
+  "speed": 1.15,
+  "pitch_st": 1.0,
+  "voice": "af_heart",
+  "take": "vo/hooks/h1.wav"
+ },
+ {
+  "id": "s02",
+  "text": "Look closer: the salt sits on half the rim, and only on the outside.",
+  "preset": "curious",
+  "speed": 0.95,
+  "pitch_st": 0.5,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s03",
+  "text": "A full rim puts salt on every single sip.",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s04",
+  "text": "But salt on the inside edge drops into the drink.",
+  "preset": "tense",
+  "speed": 0.95,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s05",
+  "text": "So half a rim gives you the choice: a salty sip, or a clean one.",
+  "preset": "satisfied",
+  "speed": 0.88,
+  "pitch_st": -1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s06",
+  "text": "Wet the outer edge with lime, then roll that outside edge in salt.",
+  "preset": "warm",
+  "speed": 0.92,
+  "pitch_st": 0.0,
+  "voice": "af_heart"
+ }
+]

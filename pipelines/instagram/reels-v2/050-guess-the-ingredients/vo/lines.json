@@ -1,0 +1,52 @@
+[
+ {
+  "id": "s01",
+  "text": "Guess the cocktail from its ingredients.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: vodka, tomato juice and hot sauce.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "It's a Bloody Mary.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: rum, lime and fresh mint.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "That's a Mojito.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: whiskey, lemon juice and sugar.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "It's a Whiskey Sour.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "But number four is a trap: rum, lime and sugar.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "It's a Daiquiri, the Mojito without the mint and soda.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "If you got all four, you'd pass a bartender's test.",
+  "take": "el/take1"
+ }
+]

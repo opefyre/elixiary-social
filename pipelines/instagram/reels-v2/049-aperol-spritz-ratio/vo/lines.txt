@@ -1,0 +1,6 @@
+s01|Your Aperol Spritz is too bitter because it has too much Aperol.
+s02|Aperol's own recipe uses more Prosecco than Aperol.
+s03|Fill a big wine glass with ice, and pour the Prosecco first: seventy-five millilitres.
+s04|Then add fifty millilitres of Aperol, less than the Prosecco.
+s05|Top it with a splash of soda and a slice of orange.
+s06|More bubbles, less bitter: that's how Aperol makes its own Spritz.

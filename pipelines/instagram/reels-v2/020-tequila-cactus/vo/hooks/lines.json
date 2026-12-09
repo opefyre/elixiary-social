@@ -1,0 +1,42 @@
+[
+ {
+  "id": "h1",
+  "text": "Tequila isn't made from cactus.",
+  "preset": "surprised",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "h2",
+  "text": "Stop calling tequila cactus juice.",
+  "preset": "surprised",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "h3",
+  "text": "Your tequila never touched a cactus.",
+  "preset": "surprised",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "h4",
+  "text": "Never call tequila cactus juice.",
+  "preset": "surprised",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "h5",
+  "text": "Tequila comes from a ninety-kilo heart.",
+  "preset": "surprised",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ }
+]

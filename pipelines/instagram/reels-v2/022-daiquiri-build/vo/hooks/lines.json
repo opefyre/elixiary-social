@@ -1,0 +1,50 @@
+[
+ {
+  "id": "h1",
+  "text": "Never make a Daiquiri in a blender.",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 1.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "h2",
+  "text": "A real Daiquiri has three ingredients.",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 1.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "h3",
+  "text": "Stop freezing your Daiquiri.",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 1.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "h4",
+  "text": "Why is a real Daiquiri never frozen?",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 1.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "h5",
+  "text": "The Daiquiri was never a slushie.",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 1.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "h6",
+  "text": "Never put ice in a Daiquiri glass.",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 1.0,
+  "voice": "bf_emma"
+ }
+]

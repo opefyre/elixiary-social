@@ -1,0 +1,59 @@
+[
+ {
+  "id": "s01",
+  "text": "This bar lives on the internet.",
+  "preset": "intrigued",
+  "speed": 0.8,
+  "pitch_st": 1.5,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s02",
+  "text": "Everyone sitting here is a real person.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": 0.5,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s03",
+  "text": "Each one left a comment on our reel.",
+  "preset": "neutral",
+  "speed": 0.76,
+  "pitch_st": 0.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s04",
+  "text": "Marlow made them a drink with their name, and gave them a seat.",
+  "preset": "satisfied",
+  "speed": 0.76,
+  "pitch_st": -1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s05",
+  "text": "Comment on this reel, and your seat shows up here.",
+  "preset": "playful",
+  "speed": 0.78,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s06",
+  "text": "On Sunday, the most votes wears the crown.",
+  "preset": "tense",
+  "speed": 0.9,
+  "pitch_st": 0.5,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s07",
+  "text": "Your seat's still empty. What's in yours?",
+  "preset": "warm",
+  "speed": 0.85,
+  "pitch_st": 2.0,
+  "voice": "af_heart",
+  "tts": "Your seat's still empty... What's in yours?"
+ }
+]

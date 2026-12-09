@@ -1,0 +1,50 @@
+[
+ {
+  "id": "s01",
+  "text": "Why do bartenders slap Mojito mint?",
+  "preset": "intrigued",
+  "speed": 1.15,
+  "pitch_st": 1.0,
+  "voice": "am_michael"
+ },
+ {
+  "id": "s02",
+  "text": "Not the mint inside: the sprig on top, under your nose each sip.",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.0,
+  "voice": "am_michael"
+ },
+ {
+  "id": "s03",
+  "text": "Mint keeps its smell locked in oils inside the leaf.",
+  "preset": "curious",
+  "speed": 0.95,
+  "pitch_st": 0.5,
+  "voice": "am_michael"
+ },
+ {
+  "id": "s04",
+  "text": "But crush or tear that leaf, and out comes chlorophyll, which tastes bitter.",
+  "preset": "tense",
+  "speed": 0.95,
+  "pitch_st": 1.0,
+  "voice": "am_michael"
+ },
+ {
+  "id": "s05",
+  "text": "So clap it once between your hands: the oils wake, the leaf stays whole.",
+  "preset": "satisfied",
+  "speed": 0.88,
+  "pitch_st": -1.0,
+  "voice": "am_michael"
+ },
+ {
+  "id": "s06",
+  "text": "If your hands smell like mint, you did it right.",
+  "preset": "warm",
+  "speed": 0.95,
+  "pitch_st": 0.0,
+  "voice": "am_michael"
+ }
+]

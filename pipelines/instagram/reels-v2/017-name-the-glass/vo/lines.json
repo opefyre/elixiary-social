@@ -1,0 +1,82 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders get all four of these.",
+  "preset": "intrigued",
+  "speed": 1.15,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s02",
+  "text": "Number one has a salt rim and lime.",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s03",
+  "text": "It's a Margarita.",
+  "preset": "satisfied",
+  "speed": 0.92,
+  "pitch_st": 0.5,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s04",
+  "text": "Number two comes in a copper mug with a slice of lime.",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s05",
+  "text": "That's a Moscow Mule.",
+  "preset": "satisfied",
+  "speed": 0.92,
+  "pitch_st": 0.5,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s06",
+  "text": "Number three is whiskey in a short glass with an orange peel.",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s07",
+  "text": "That's an Old Fashioned.",
+  "preset": "satisfied",
+  "speed": 0.9,
+  "pitch_st": 0.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s08",
+  "text": "But number four is hard: a frosted metal cup of crushed ice and mint.",
+  "preset": "tense",
+  "speed": 0.9,
+  "pitch_st": -0.5,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s09",
+  "text": "It's a Mint Julep, made with bourbon, not rum.",
+  "preset": "warm",
+  "speed": 0.86,
+  "pitch_st": -5.5,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s10",
+  "text": "If you got all four, you could work behind a bar.",
+  "preset": "warm",
+  "speed": 0.92,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ }
+]

@@ -1,0 +1,9 @@
+s01|Never drink Negroni at noon.
+s02|Every drink has its hour, so pick your mood, and I'll tell you why.
+s03|A sunny afternoon calls for a Spritz: mostly bubbles over ice.
+s04|A slow evening is a Negroni: gin, vermouth and Campari, bitter enough to sip slowly.
+s05|A big night out means an Espresso Martini: vodka with a shot of espresso.
+s06|Good news at midnight gets a French 75: Champagne and gin,
+s06b|named after a cannon.
+s07|A rainy night in is a Hot Toddy: whisky and honey in hot water.
+s08|Mood not on the list? Tell Elixiary, and it makes your drink.

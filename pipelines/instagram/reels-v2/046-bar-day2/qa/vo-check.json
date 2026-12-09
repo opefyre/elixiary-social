@@ -1,0 +1,154 @@
+[
+ {
+  "line": "s01",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/046-bar-day2/vo/s01.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.625,
+  "onset": 0.39,
+  "offset": 1.99,
+  "pauses": [],
+  "head_db": -107.5,
+  "tail_db": -98.8,
+  "peak_dbfs": -8.99,
+  "rms_db": -26.2,
+  "text": "Someone ordered peach and carrot.",
+  "heard": "Someone ordered peach and carrot.",
+  "wps": 3.12,
+  "t_speech": [
+   0.07,
+   1.67
+  ]
+ },
+ {
+  "line": "s02",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/046-bar-day2/vo/s02.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.55,
+  "onset": 0.49,
+  "offset": 1.74,
+  "pauses": [],
+  "head_db": -108.1,
+  "tail_db": -96.5,
+  "peak_dbfs": -9.73,
+  "rms_db": -25.6,
+  "text": "Marlow didn't say no.",
+  "heard": "Marlowe didn't say no.",
+  "wps": 3.2,
+  "t_speech": [
+   2.0,
+   3.25
+  ]
+ },
+ {
+  "line": "s03",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/046-bar-day2/vo/s03.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.775,
+  "onset": 0.5,
+  "offset": 2.93,
+  "pauses": [],
+  "head_db": -108.1,
+  "tail_db": -97.5,
+  "peak_dbfs": -8.54,
+  "rms_db": -25.5,
+  "text": "Then came vodka, beer and J\u00e4germeister.",
+  "heard": "Then came vodka, beer, and J\u00e4germeister.",
+  "wps": 2.88,
+  "t_speech": [
+   3.65,
+   6.08
+  ]
+ },
+ {
+  "line": "s04",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/046-bar-day2/vo/s04.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.55,
+  "onset": 0.52,
+  "offset": 2.74,
+  "pauses": [],
+  "head_db": -108.1,
+  "tail_db": -100.8,
+  "peak_dbfs": -6.69,
+  "rms_db": -25.7,
+  "text": "And apple, tequila, cinnamon... and salt.",
+  "heard": "and apple tequila cinnamon and salt.",
+  "wps": 2.7,
+  "t_speech": [
+   6.46,
+   8.68
+  ]
+ },
+ {
+  "line": "s05",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/046-bar-day2/vo/s05.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 5.875,
+  "onset": 0.38,
+  "offset": 5.19,
+  "pauses": [
+   [
+    3.07,
+    0.61
+   ]
+  ],
+  "head_db": -108.1,
+  "tail_db": -109.5,
+  "peak_dbfs": -5.78,
+  "rms_db": -27.0,
+  "text": "Every one of them got a drink with their name, and a seat at this bar.",
+  "heard": "Every one of them got a drink with their name and a seat at this bar.",
+  "wps": 3.33,
+  "t_speech": [
+   9.14,
+   13.95
+  ]
+ },
+ {
+  "line": "s06",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/046-bar-day2/vo/s06.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.3,
+  "onset": 0.34,
+  "offset": 2.77,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -107.3,
+  "peak_dbfs": -9.15,
+  "rms_db": -26.7,
+  "text": "On Sunday, the most votes wears the crown.",
+  "heard": "On Sunday, the most votes wears the crown.",
+  "wps": 3.29,
+  "t_speech": [
+   14.37,
+   16.8
+  ]
+ },
+ {
+  "line": "s07",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/046-bar-day2/vo/s07.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.275,
+  "onset": 0.41,
+  "offset": 2.54,
+  "pauses": [],
+  "head_db": -108.1,
+  "tail_db": -101.2,
+  "peak_dbfs": -9.06,
+  "rms_db": -26.4,
+  "text": "So go on. Try to surprise him.",
+  "heard": "So go on, try to surprise him.",
+  "wps": 3.29,
+  "t_speech": [
+   17.27,
+   19.4
+  ]
+ }
+]

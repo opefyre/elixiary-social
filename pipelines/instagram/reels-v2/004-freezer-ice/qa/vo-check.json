@@ -1,0 +1,316 @@
+[
+ {
+  "line": "b01",
+  "file": "vo/b01.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -27.7 dB RMS (target -16.5 +-1.5)",
+   "V6 pace 3.41 words/s"
+  ],
+  "dur": 2.7,
+  "onset": 0.39,
+  "offset": 2.15,
+  "pauses": [],
+  "head_db": -108.6,
+  "tail_db": -106.7,
+  "peak_dbfs": -8.68,
+  "rms_db": -27.7,
+  "text": "A picnic cooler makes clear ice.",
+  "wps": 3.41
+ },
+ {
+  "line": "b02",
+  "file": "vo/b02.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -27.6 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 3.69,
+  "onset": 0.43,
+  "offset": 2.98,
+  "pauses": [],
+  "head_db": -108.6,
+  "tail_db": -109.5,
+  "peak_dbfs": -8.87,
+  "rms_db": -27.6,
+  "text": "The cloud in your ice is trapped air.",
+  "wps": 3.14
+ },
+ {
+  "line": "b03",
+  "file": "vo/b03.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -27.1 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 4.975,
+  "onset": 0.43,
+  "offset": 4.31,
+  "pauses": [
+   [
+    1.41,
+    0.45
+   ]
+  ],
+  "head_db": -108.7,
+  "tail_db": -111.1,
+  "peak_dbfs": -7.58,
+  "rms_db": -27.1,
+  "text": "In your freezer, water freezes from every side at once,",
+  "wps": 2.58
+ },
+ {
+  "line": "b04",
+  "file": "vo/b04.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -27.4 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 3.6,
+  "onset": 0.43,
+  "offset": 2.85,
+  "pauses": [],
+  "head_db": -107.0,
+  "tail_db": -111.1,
+  "peak_dbfs": -5.86,
+  "rms_db": -27.4,
+  "text": "so the air is pushed into the middle.",
+  "wps": 3.31
+ },
+ {
+  "line": "b05",
+  "file": "vo/b05.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -27.4 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 5.68,
+  "onset": 0.45,
+  "offset": 4.94,
+  "pauses": [
+   [
+    2.41,
+    0.45
+   ]
+  ],
+  "head_db": -108.7,
+  "tail_db": -112.4,
+  "peak_dbfs": -8.33,
+  "rms_db": -27.4,
+  "text": "But fill a small cooler with water and put it in your freezer, lid open.",
+  "wps": 3.34
+ },
+ {
+  "line": "b06",
+  "file": "vo/b06.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -26.6 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 4.53,
+  "onset": 0.43,
+  "offset": 3.84,
+  "pauses": [],
+  "head_db": -107.0,
+  "tail_db": -110.1,
+  "peak_dbfs": -6.91,
+  "rms_db": -26.6,
+  "text": "The cooler's thick walls keep the cold out of the sides,",
+  "wps": 3.23
+ },
+ {
+  "line": "b06b",
+  "file": "vo/b06b.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -27.0 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 3.68,
+  "onset": 0.45,
+  "offset": 2.93,
+  "pauses": [],
+  "head_db": -107.0,
+  "tail_db": -109.5,
+  "peak_dbfs": -7.15,
+  "rms_db": -27.0,
+  "text": "so the ice grows from the top down.",
+  "wps": 3.23
+ },
+ {
+  "line": "b07",
+  "file": "vo/b07.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -27.8 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 4.075,
+  "onset": 0.41,
+  "offset": 3.36,
+  "pauses": [],
+  "head_db": -108.6,
+  "tail_db": -111.1,
+  "peak_dbfs": -7.69,
+  "rms_db": -27.8,
+  "text": "This time, the air is pushed to the bottom.",
+  "wps": 3.05
+ },
+ {
+  "line": "b08",
+  "file": "vo/b08.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -26.9 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 3.8,
+  "onset": 0.41,
+  "offset": 3.13,
+  "pauses": [
+   [
+    1.54,
+    0.33
+   ]
+  ],
+  "head_db": -107.0,
+  "tail_db": -109.5,
+  "peak_dbfs": -6.63,
+  "rms_db": -26.9,
+  "text": "Take the block out, cut off the cloudy part,",
+  "wps": 3.31
+ },
+ {
+  "line": "b09",
+  "file": "vo/b09.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -27.4 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 4.255,
+  "onset": 0.43,
+  "offset": 3.41,
+  "pauses": [],
+  "head_db": -108.7,
+  "tail_db": -109.5,
+  "peak_dbfs": -4.64,
+  "rms_db": -27.4,
+  "text": "and what's left is clear all the way through.",
+  "wps": 3.02
+ },
+ {
+  "line": "master-preview",
+  "file": "vo/master-preview.m4a",
+  "fail": [],
+  "warn": [
+   "V2 pauses [(4.25, 0.42), (5.56, 0.42), (9.58, 0.25), (10.43, 0.37), (12.63, 0.43), (14.41, 0.28), (15.28, 0.28), (16.97, 0.37), (21.14, 0.27), (23.66, 0.29), (24.92, 0.3), (27.09, 0.26)] (no text given to judge them)",
+   "V5 level -26.4 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 30.57,
+  "onset": 0.09,
+  "offset": 29.21,
+  "pauses": [
+   [
+    4.25,
+    0.42
+   ],
+   [
+    5.56,
+    0.42
+   ],
+   [
+    9.58,
+    0.25
+   ],
+   [
+    10.43,
+    0.37
+   ],
+   [
+    12.63,
+    0.43
+   ],
+   [
+    14.41,
+    0.28
+   ],
+   [
+    15.28,
+    0.28
+   ],
+   [
+    16.97,
+    0.37
+   ],
+   [
+    21.14,
+    0.27
+   ],
+   [
+    23.66,
+    0.29
+   ],
+   [
+    24.92,
+    0.3
+   ],
+   [
+    27.09,
+    0.26
+   ]
+  ],
+  "head_db": -93.7,
+  "tail_db": -180.0,
+  "peak_dbfs": -4.78,
+  "rms_db": -26.4,
+  "text": ""
+ },
+ {
+  "line": "master",
+  "file": "vo/master.wav",
+  "fail": [],
+  "warn": [
+   "V2 pauses [(4.59, 0.38), (5.95, 0.45), (11.41, 0.4), (13.77, 0.45), (16.29, 0.28), (22.6, 0.31), (25.84, 0.28), (27.25, 0.33)] (no text given to judge them)",
+   "V5 level -26.3 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 33.27,
+  "onset": 0.09,
+  "offset": 31.9,
+  "pauses": [
+   [
+    4.59,
+    0.38
+   ],
+   [
+    5.95,
+    0.45
+   ],
+   [
+    11.41,
+    0.4
+   ],
+   [
+    13.77,
+    0.45
+   ],
+   [
+    16.29,
+    0.28
+   ],
+   [
+    22.6,
+    0.31
+   ],
+   [
+    25.84,
+    0.28
+   ],
+   [
+    27.25,
+    0.33
+   ]
+  ],
+  "head_db": -94.2,
+  "tail_db": -180.0,
+  "peak_dbfs": -4.64,
+  "rms_db": -26.3,
+  "text": ""
+ }
+]

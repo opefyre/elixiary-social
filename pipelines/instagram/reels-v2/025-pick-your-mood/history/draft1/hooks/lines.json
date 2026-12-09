@@ -1,0 +1,7 @@
+[
+ {"id":"h1","text":"Spritz, Negroni, Hot Toddy: your mood orders for you.","preset":"intrigued","speed":1.0,"pitch_st":1.0,"voice":"af_heart"},
+ {"id":"h2","text":"Spritz is for sunshine. Negroni is for slow nights.","preset":"intrigued","speed":1.0,"pitch_st":1.0,"voice":"af_heart"},
+ {"id":"h3","text":"Espresso Martinis are an after-dark drink. Only.","preset":"intrigued","speed":1.0,"pitch_st":1.0,"voice":"af_heart"},
+ {"id":"h4","text":"Spritz, Negroni, French 75: every mood has one.","preset":"intrigued","speed":1.0,"pitch_st":1.0,"voice":"af_heart"},
+ {"id":"h5","text":"A Hot Toddy in July is a crime.","preset":"intrigued","speed":1.0,"pitch_st":1.0,"voice":"af_heart"}
+]

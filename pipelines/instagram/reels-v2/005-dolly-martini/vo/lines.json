@@ -1,0 +1,108 @@
+[
+ {
+  "id": "b01",
+  "text": "Vodka, tea and pickle juice.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "voice": "af_heart",
+  "pitch_st": 1.0
+ },
+ {
+  "id": "b01b",
+  "text": "That's a dirty martini, from country singer Dolly Parton's cookbook.",
+  "preset": "neutral",
+  "speed": 0.88,
+  "voice": "af_heart"
+ },
+ {
+  "id": "b02",
+  "text": "A normal one is vodka, a splash of vermouth and salty olive brine.",
+  "preset": "neutral",
+  "speed": 0.86,
+  "voice": "af_heart"
+ },
+ {
+  "id": "b03",
+  "text": "Her recipe swaps two of those.",
+  "preset": "neutral",
+  "speed": 0.8,
+  "voice": "af_heart",
+  "pitch_st": 0.5
+ },
+ {
+  "id": "b04",
+  "text": "Unsweetened tea goes in where the vermouth would be,",
+  "preset": "neutral",
+  "speed": 0.88,
+  "voice": "af_heart",
+  "tts": "[Unsweetened](/\u02cc\u028cnsw\u02c8it\u1d4and/) [tea](/t\u02c8i\u02d0/) goes in where the vermouth would be,"
+ },
+ {
+  "id": "b04b",
+  "text": "and gives the drink a bitter taste.",
+  "preset": "neutral",
+  "speed": 0.76,
+  "voice": "af_heart",
+  "pitch_st": -1.5
+ },
+ {
+  "id": "b05",
+  "text": "Instead of olive brine, it uses brine from giardiniera,",
+  "preset": "tense",
+  "speed": 0.84,
+  "voice": "af_heart",
+  "pitch_st": 2.0
+ },
+ {
+  "id": "b05b",
+  "text": "a jar of Italian pickled vegetables.",
+  "preset": "neutral",
+  "speed": 0.82,
+  "voice": "af_heart"
+ },
+ {
+  "id": "b06",
+  "text": "So it still tastes like a dirty martini, but more sour and a little spicy.",
+  "preset": "neutral",
+  "speed": 0.82,
+  "voice": "af_heart"
+ },
+ {
+  "id": "b07",
+  "text": "To make it, stir equal parts vodka and tea with ice,",
+  "preset": "neutral",
+  "speed": 0.78,
+  "voice": "af_heart"
+ },
+ {
+  "id": "b07a",
+  "text": "plus a spoonful of that brine.",
+  "preset": "neutral",
+  "speed": 0.78,
+  "voice": "af_heart",
+  "pitch_st": -0.5
+ },
+ {
+  "id": "b07b",
+  "text": "Then strain it over fresh ice,",
+  "preset": "satisfied",
+  "speed": 0.76,
+  "voice": "af_heart",
+  "pitch_st": -2.5
+ },
+ {
+  "id": "b08",
+  "text": "and finish it with an olive, and a few pieces from the jar.",
+  "preset": "neutral",
+  "speed": 0.78,
+  "voice": "af_heart"
+ },
+ {
+  "id": "b09",
+  "text": "Send it to the friend who orders their martini dirty.",
+  "preset": "warm",
+  "speed": 0.84,
+  "voice": "af_heart",
+  "pitch_st": 1.5
+ }
+]

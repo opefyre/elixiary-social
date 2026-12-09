@@ -1,0 +1,56 @@
+[
+ {
+  "id": "hA1",
+  "text": "The first cocktail had four ingredients.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael",
+  "pitch_st": 0.5
+ },
+ {
+  "id": "hA2",
+  "text": "Four ingredients made the first cocktail.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael",
+  "pitch_st": 0.5
+ },
+ {
+  "id": "hA3",
+  "text": "The first cocktail? Four ingredients.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael",
+  "pitch_st": 0.5
+ },
+ {
+  "id": "hC1",
+  "text": "The Old Fashioned's name was a complaint.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael",
+  "pitch_st": 0.5
+ },
+ {
+  "id": "hC2",
+  "text": "Its name is a complaint: the Old Fashioned.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael",
+  "pitch_st": 0.5
+ },
+ {
+  "id": "hE1",
+  "text": "A newspaper defined the first cocktail.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael",
+  "pitch_st": 0.5
+ }
+]

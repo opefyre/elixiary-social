@@ -97,3 +97,8 @@ pipelines/instagram/reels/.music-used.json
 # local review copies of rendered videos (finals live in R2/Buffer)
 output/
 .DS_Store
+
+# Videos live on the spare Mac (~/elixiary-video-archive), never in git
+*.mp4
+*.mov
+*.webm

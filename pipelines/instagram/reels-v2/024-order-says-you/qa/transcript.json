@@ -1,0 +1,16 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 62,
+ "errors": 1,
+ "wer": 0.0161,
+ "max_wer": 0.06,
+ "differences": [
+  [
+   "aperol",
+   "apparel"
+  ]
+ ],
+ "heard": "Your cocktail order says who you are. Apparel Spritz, you took a photo before the first sip. Negroni, bitter, strong and so are you. Margarita, salt on the rim and you start the dancing. Old fashioned, same drink, same bar stool, 10 years running. Espresso Martini, vodka and coffee and you never go home. Send this to the friend you thought of.",
+ "pass": true
+}

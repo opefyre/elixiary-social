@@ -1,0 +1,5 @@
+[
+ {"id":"cover","plate":"assets/f0b.png",
+  "heads":[{"x":150,"y":1110,"w":780,"size":110,"cls":"card","html":"GIN <span class='a'>vs</span> VODKA"}],
+  "labels":[{"text":"WHAT'S THE DIFFERENCE? 1","x":250,"y":1000,"cls":"a"}]}
+]

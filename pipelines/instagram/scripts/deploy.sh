@@ -24,7 +24,12 @@ KEEP=(
   'service.log' 'service.err' 'watchdog.log'
   '__pycache__' '*.pyc'
   'skits/out'         # skit renders live on the server until they are pulled back
+  'specials/*/out'    # flagship renders (frames + video) live on the server
+  'specials/*/A-reviver/clips/pour'  # Blender frames rendered on the server
   'skits/node_modules' # symlink to the Finkavo reel toolchain (playwright, ffmpeg-static)
+  'reels-v2/*/out'    # episode renders made on the server
+  'reels-v2/*/clips/*/frames'  # Blender / frame sequences rendered on the server
+  'publisher'         # the Instagram publisher deploys itself to ~/elixiary-publisher; never mirror it here
 )
 
 args=(-az --delete --itemize-changes)

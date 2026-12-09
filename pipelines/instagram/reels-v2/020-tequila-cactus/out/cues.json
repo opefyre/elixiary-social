@@ -1,0 +1,186 @@
+[
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/020-tequila-cactus/vo/s01.wav",
+  "t": -0.36,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/020-tequila-cactus/vo/s02.wav",
+  "t": 1.75,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/020-tequila-cactus/vo/s03.wav",
+  "t": 5.81,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/020-tequila-cactus/vo/s04.wav",
+  "t": 9.19,
+  "vol": -1.0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/020-tequila-cactus/vo/s05.wav",
+  "t": 11.74,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/020-tequila-cactus/vo/s06.wav",
+  "t": 15.82,
+  "vol": 2.0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/music/t3-generator-upbeat.mp3",
+  "t": 2.07,
+  "from": 30.48,
+  "dur": 0.7,
+  "vol": -19,
+  "fade_in": 0.05,
+  "fade_out": 0.08,
+  "bus": "music"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/music/t3-generator-upbeat.mp3",
+  "t": 2.69,
+  "from": 31.1,
+  "dur": 3.23,
+  "vol": -15,
+  "fade_in": 0.08,
+  "fade_out": 0.08,
+  "bus": "music"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/music/t3-generator-upbeat.mp3",
+  "t": 5.84,
+  "from": 34.25,
+  "dur": 3.78,
+  "vol": -18,
+  "fade_in": 0.08,
+  "fade_out": 0.08,
+  "bus": "music"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/music/t3-generator-upbeat.mp3",
+  "t": 9.54,
+  "from": 37.95,
+  "dur": 2.44,
+  "vol": -24,
+  "fade_in": 0.08,
+  "fade_out": 0.08,
+  "bus": "music"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/music/t3-generator-upbeat.mp3",
+  "t": 11.9,
+  "from": 40.31,
+  "dur": 4.0,
+  "vol": -15,
+  "fade_in": 0.08,
+  "fade_out": 0.08,
+  "bus": "music"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/music/t3-generator-upbeat.mp3",
+  "t": 15.82,
+  "from": 44.23,
+  "dur": 0.46,
+  "vol": -27,
+  "fade_in": 0.08,
+  "fade_out": 0.08,
+  "bus": "music"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/music/t3-generator-upbeat.mp3",
+  "t": 16.2,
+  "from": 44.61,
+  "dur": 4.96,
+  "vol": -4,
+  "fade_in": 0.08,
+  "fade_out": 0.04,
+  "bus": "music"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-page-flip.wav",
+  "t": 0.04,
+  "vol": -22.0,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-pen-scratch.wav",
+  "t": 1.06,
+  "vol": -16.0,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-paper-unfold.wav",
+  "t": 2.58,
+  "vol": -24.0,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-rubber-stamp.wav",
+  "t": 4.92,
+  "vol": -14.0,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/.claude/skills/brag/assets/sfx/impact/impactWood_medium_002.ogg",
+  "t": 8.46,
+  "vol": -18.0,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/.claude/skills/brag/assets/sfx/impact/impactWood_heavy_002.ogg",
+  "t": 10.7,
+  "vol": -20.0,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/sizzle.wav",
+  "t": 12.58,
+  "vol": -27.5,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-crunch.wav",
+  "t": 13.14,
+  "vol": -25.5,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-soda-fizz.wav",
+  "t": 13.88,
+  "vol": -26.0,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-pour-splash.wav",
+  "t": 14.5,
+  "vol": -26.0,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-bottle-set.wav",
+  "t": 16.34,
+  "vol": -20.0,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-glass-clink.wav",
+  "t": 19.18,
+  "vol": -18.0,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/brand-sound/logo-a-clink.wav",
+  "t": 21.16,
+  "vol": -4,
+  "bus": "sfx"
+ }
+]

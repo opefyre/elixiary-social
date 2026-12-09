@@ -1,0 +1,11 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 66,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "Why do bartenders slap mojito mint? Not the mint inside. The sprig on top under your nose each sip. Mint keeps its smell locked in oils inside the leaf, but crush or tear that leaf, and out comes chlorophyll which tastes bitter. So clap it once between your hands. The oils wake, the leaf stays whole. If your hands smell like mint, you did it right.",
+ "pass": true
+}

@@ -1,0 +1,11 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 43,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "Do you want a unique cocktail with your name on it? Comment the ingredients you love, like gin and vermouth. We make a real cocktail around them. Name it after you, publish it, and send you the link. What would be in yours?",
+ "pass": true
+}

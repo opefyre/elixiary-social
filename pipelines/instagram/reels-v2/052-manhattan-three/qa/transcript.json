@@ -1,0 +1,11 @@
+{
+ "audio": "delivery/final.mp4",
+ "model": "small.en",
+ "ref_words": 66,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "A Manhattan is only three ingredients. Whiskey, sweet vermouth, and bitters. Pour 50 milliliters of rye whiskey into a glass of ice and 20 milliliters of sweet vermouth. Add one dash of bitters. Then stir. Don't shake. All three are clear, and shaking would fill it with cloudy bubbles. Strain it into a chilled glass and drop in a cherry. Three bottles. One stir. One Manhattan.",
+ "pass": true
+}

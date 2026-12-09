@@ -1,0 +1,34 @@
+[
+ {
+  "id": "C_b01",
+  "text": "Your ice is cloudy. Bar ice isn't.",
+  "preset": "intrigued",
+  "speed": 0.95,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ },
+ {
+  "id": "C_b02",
+  "text": "Your freezer turns water to ice from every side at once,",
+  "preset": "neutral",
+  "speed": 0.92,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ },
+ {
+  "id": "C_b03",
+  "text": "trapping air in the middle. That's the cloud.",
+  "preset": "neutral",
+  "speed": 0.88,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ },
+ {
+  "id": "C_b07",
+  "text": "Cut off the cloudy bottom. Clear ice.",
+  "preset": "satisfied",
+  "speed": 0.82,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ }
+]

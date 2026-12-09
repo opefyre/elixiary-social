@@ -1,0 +1,285 @@
+[
+ {
+  "line": "b01",
+  "file": "vo/b01.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -23.7 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 3.0,
+  "onset": 0.43,
+  "offset": 2.25,
+  "pauses": [],
+  "head_db": -108.1,
+  "tail_db": -101.2,
+  "peak_dbfs": -6.2,
+  "rms_db": -23.7,
+  "text": "Bond's shaken martini is wrong.",
+  "heard": "Bond's shaken Martini is wrong.",
+  "wps": 2.75
+ },
+ {
+  "line": "b02",
+  "file": "vo/b02.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.0 dB RMS (target -16.5 +-1.5)",
+   "V6 pace 3.47 words/s"
+  ],
+  "dur": 3.65,
+  "onset": 0.29,
+  "offset": 2.88,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -108.6,
+  "peak_dbfs": -4.59,
+  "rms_db": -24.0,
+  "text": "The official recipe says stir it, for one reason.",
+  "heard": "The official recipe says stir it for one reason.",
+  "wps": 3.47
+ },
+ {
+  "line": "b03",
+  "file": "vo/b03.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.4 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 3.45,
+  "onset": 0.27,
+  "offset": 2.71,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -107.7,
+  "peak_dbfs": -6.99,
+  "rms_db": -24.4,
+  "text": "Shaking fills a drink with tiny air bubbles.",
+  "heard": "Shaking fills a drink with tiny air bubbles.",
+  "wps": 3.28
+ },
+ {
+  "line": "b04",
+  "file": "vo/b04.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.3 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 2.625,
+  "onset": 0.28,
+  "offset": 1.92,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -100.9,
+  "peak_dbfs": -8.06,
+  "rms_db": -24.3,
+  "text": "It turns cloudy and frothy.",
+  "heard": "It turns cloudy and frothy.",
+  "wps": 3.05
+ },
+ {
+  "line": "b05",
+  "file": "vo/b05.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.3 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 4.425,
+  "onset": 0.28,
+  "offset": 3.61,
+  "pauses": [
+   [
+    1.41,
+    0.35
+   ]
+  ],
+  "head_db": -109.5,
+  "tail_db": -111.1,
+  "peak_dbfs": -5.91,
+  "rms_db": -24.3,
+  "text": "Fine for a daiquiri: its lime juice is cloudy anyway.",
+  "heard": "Fine for a daiquiri, its lime juice is cloudy anyway.",
+  "wps": 3.0
+ },
+ {
+  "line": "b06",
+  "file": "vo/b06.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.5 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 4.25,
+  "onset": 0.29,
+  "offset": 3.41,
+  "pauses": [],
+  "head_db": -108.6,
+  "tail_db": -111.1,
+  "peak_dbfs": -6.13,
+  "rms_db": -24.5,
+  "text": "But a martini is only gin and vermouth, both clear.",
+  "heard": "But a martini is only gin and vermouth, both clear.",
+  "wps": 3.21
+ },
+ {
+  "line": "b07",
+  "file": "vo/b07.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.6 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 3.45,
+  "onset": 0.27,
+  "offset": 2.65,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -105.5,
+  "peak_dbfs": -4.58,
+  "rms_db": -24.6,
+  "text": "Stirring adds no air, so it stays clear.",
+  "heard": "Stirring adds no air so it stays clear.",
+  "wps": 3.36
+ },
+ {
+  "line": "b08",
+  "file": "vo/b08.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.2 dB RMS (target -16.5 +-1.5)",
+   "V6 pace 3.72 words/s"
+  ],
+  "dur": 2.875,
+  "onset": 0.25,
+  "offset": 2.13,
+  "pauses": [],
+  "head_db": -108.1,
+  "tail_db": -101.4,
+  "peak_dbfs": -5.83,
+  "rms_db": -24.2,
+  "text": "The rule? Look at what goes in.",
+  "heard": "To the rule, look at what goes in.",
+  "wps": 3.72
+ },
+ {
+  "line": "b09",
+  "file": "vo/b09.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.4 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 2.85,
+  "onset": 0.33,
+  "offset": 2.05,
+  "pauses": [],
+  "head_db": -109.5,
+  "tail_db": -100.2,
+  "peak_dbfs": -5.68,
+  "rms_db": -24.4,
+  "text": "If it's all clear, stir.",
+  "heard": "If it's all clear, stir.",
+  "wps": 2.91
+ },
+ {
+  "line": "b10",
+  "file": "vo/b10.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.2 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 2.8,
+  "onset": 0.26,
+  "offset": 2.08,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -101.0,
+  "peak_dbfs": -6.95,
+  "rms_db": -24.2,
+  "text": "Juice, cream or egg? Shake.",
+  "heard": "Juice cream or egg shake",
+  "wps": 2.75
+ },
+ {
+  "line": "b11",
+  "file": "vo/b11.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.1 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 4.575,
+  "onset": 0.33,
+  "offset": 3.79,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -109.5,
+  "peak_dbfs": -6.01,
+  "rms_db": -24.1,
+  "text": "Bond shakes a clear drink, so his martini comes out cloudy.",
+  "heard": "Bond shakes a clear drink, so his martini comes out cloudy.",
+  "wps": 3.18
+ },
+ {
+  "line": "b12",
+  "file": "vo/b12.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -23.8 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 4.1,
+  "onset": 0.4,
+  "offset": 3.31,
+  "pauses": [
+   [
+    2.12,
+    0.28
+   ]
+  ],
+  "head_db": -109.5,
+  "tail_db": -106.0,
+  "peak_dbfs": -5.44,
+  "rms_db": -23.8,
+  "text": "Every Elixiary recipe tells you: stir or shake.",
+  "heard": "Every elixiry recipe tells you, stir or shake.",
+  "wps": 2.75
+ },
+ {
+  "line": "master",
+  "file": "vo/master.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -23.2 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 33.25,
+  "onset": 0.1,
+  "offset": 31.88,
+  "pauses": [
+   [
+    10.42,
+    0.35
+   ],
+   [
+    12.62,
+    0.39
+   ],
+   [
+    18.67,
+    0.29
+   ],
+   [
+    20.84,
+    0.35
+   ],
+   [
+    24.96,
+    0.36
+   ],
+   [
+    30.69,
+    0.28
+   ]
+  ],
+  "head_db": -84.7,
+  "tail_db": -180.0,
+  "peak_dbfs": -4.58,
+  "rms_db": -23.2,
+  "text": "",
+  "heard": "Bond's shaken martini is wrong. The official recipe says stir it for one reason. Shaking fills a drink with tiny air bubbles. It turns cloudy and frothy. Fine for a daiquiri. Its lime juice is cloudy anyway. But a martini is only gin and vermouth, both clear. Stirring adds no air so it stays clear. To the rule, look at what goes in. If it's all clear, stir. Juice cream or egg, shake. Bond shakes a clear drink, so his martini comes out cloudy. Every elixiry recipe tells you, stir or shake."
+ }
+]

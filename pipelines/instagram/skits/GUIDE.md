@@ -88,8 +88,9 @@ party outfits ("sequin dress", "going wild"): re-word as "long-sleeved party top
 
 ## 6. Voices (ElevenLabs)
 
-Scripts live in `~/Desktop/Personal/Projects/finance/social-posts-workflow/tools/reel/voice/` (key in the finance
-project's secrets — never print it).
+Scripts live in `pipelines/instagram/tools/voice/` (`tts.py`, `cut.py`, `autocut.py`; SFX: `tools/sfx.py`). Key via
+`$ELEVENLABS_API_KEY` or `$ELEVENLABS_KEY_FILE` — never print it. Never use or write into another project (Finkavo's
+`social-posts-workflow`), 2026-11-09.
 
 1. One lines file per voice, e.g. `assets/voices/sk45/sal.txt`:
    ```
@@ -150,7 +151,8 @@ Spare Mac: `ssh -o BatchMode=yes -i ~/.ssh/finkavo_spare_ed25519 abolfazlshirkav
 1. **Deploy** from the laptop: `bash scripts/deploy.sh` (in `pipelines/instagram`).
 2. **Stills** (fast): `cd ~/.local/elixiary-social/skits && export PATH=$HOME/.local/finkavo-node/bin:$PATH && node render.mjs reels/<id>.reel.mjs --stills 0.3,2.5,5,…`
    Pull `out/<id>/stills/*`, make a contact sheet, **look at every beat** — faces covered? text readable at phone size? props visible? Fix, repeat.
-3. **Full render**: same command without `--stills`, with `PYTHON=$HOME/social-posts-workflow/tools/reel/.venv/bin/python`.
+3. **Full render**: same command without `--stills`. `render.mjs` uses the numpy venv next to it (`skits/.venv`, create once on the
+   spare Mac: `python3 -m venv .venv && .venv/bin/pip install numpy`); never point `PYTHON` at another project's venv.
    Output: `out/<id>/reel.mp4` → copy to `output/skits/<id>.mp4` locally.
 4. **Audio check**: `ffmpeg -i x.mp4 -af ebur128 -f null -` → integrated ≈ **−14 LUFS** (−12.5 to −16 is fine);
    `volumedetect` on each voice window — lines should be even.

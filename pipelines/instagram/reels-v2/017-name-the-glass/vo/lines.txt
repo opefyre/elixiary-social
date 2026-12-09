@@ -1,0 +1,10 @@
+s01|Only bartenders get all four of these.
+s02|Number one has a salt rim and lime.
+s03|It's a Margarita.
+s04|Number two comes in a copper mug with a slice of lime.
+s05|That's a Moscow Mule.
+s06|Number three is whiskey in a short glass with an orange peel.
+s07|That's an Old Fashioned.
+s08|But number four is hard: a frosted metal cup of crushed ice and mint.
+s09|It's a Mint Julep, made with bourbon, not rum.
+s10|If you got all four, you could work behind a bar.

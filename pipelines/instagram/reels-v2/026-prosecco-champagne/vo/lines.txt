@@ -1,0 +1,8 @@
+s01|Never make an Aperol Spritz with Champagne.
+s02|It all comes down to where the bubbles are made.
+s03|French Champagne makes its bubbles inside each bottle, then rests on the yeast for over a year.
+s04|So it tastes of bread and toast.
+s05|But Italian Prosecco makes its bubbles in one big steel tank, fast.
+s06|So it tastes fresh, like pear and apple.
+s07|That's why an Aperol Spritz is three parts Prosecco.
+s08|Save the Champagne for the toast.

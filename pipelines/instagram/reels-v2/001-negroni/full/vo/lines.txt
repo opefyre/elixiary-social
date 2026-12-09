@@ -1,0 +1,9 @@
+l02|{voice=bf_emma,speed=0.85}His name was Camillo Negroni. In Florence, they called him the Count.
+l03|{voice=bf_emma,speed=0.85}Legend says that around nineteen nineteen, he wanted his Americano stronger.
+l04|{voice=bf_emma,speed=0.85}An Americano was Campari and vermouth, half and half, topped with soda.
+l05|{voice=bf_emma,speed=0.85}So the bartender swapped the soda for gin.
+l06|{voice=bf_emma,speed=0.82}Three bottles. One, to one, to one.
+l07|{voice=bf_emma,speed=0.76}Except, the bartender later said the first one had just a few drops of gin.
+l08|{voice=bf_emma,speed=0.85}Equal parts only became the rule decades later.
+l09|{voice=bf_emma,speed=0.85}Today: thirty millilitres each, stirred over ice, with an orange slice.
+l10|{voice=bf_emma,speed=0.85}Want one made for your mood? Ask Elixiary.

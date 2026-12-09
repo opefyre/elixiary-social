@@ -1,0 +1,10 @@
+[
+ {"id":"s01","text":"Spritz, Negroni, Hot Toddy: your mood orders for you.","preset":"intrigued","speed":1.0,"pitch_st":1.0,"voice":"af_heart"},
+ {"id":"s02","text":"Pick yours, because each drink fits its mood for a reason.","preset":"neutral","speed":0.94,"pitch_st":0.5,"voice":"af_heart"},
+ {"id":"s03","text":"Sunny afternoon? An Aperol Spritz: bitter orange, bubbles and lots of ice.","preset":"neutral","speed":0.92,"pitch_st":0.0,"voice":"af_heart"},
+ {"id":"s04","text":"Slow evening? A Negroni: equal parts gin, vermouth and Campari, bitter enough to sip slowly.","preset":"neutral","speed":0.9,"pitch_st":-0.5,"voice":"af_heart"},
+ {"id":"s05","text":"Big night out? An Espresso Martini: vodka, coffee liqueur and a fresh shot of espresso.","preset":"surprised","speed":0.94,"pitch_st":1.0,"voice":"af_heart"},
+ {"id":"s06","text":"Good news? A French 75: gin, lemon and Champagne, named after a French army cannon.","preset":"surprised","speed":0.86,"pitch_st":-0.5,"voice":"af_heart"},
+ {"id":"s07","text":"Cold, rainy night? A Hot Toddy: whisky, honey and lemon in hot water.","preset":"neutral","speed":0.88,"pitch_st":-1.0,"voice":"af_heart"},
+ {"id":"s08","text":"Not on the list? Tell Elixiary your mood, and it makes the drink.","preset":"warm","speed":0.93,"pitch_st":0.5,"voice":"af_heart"}
+]

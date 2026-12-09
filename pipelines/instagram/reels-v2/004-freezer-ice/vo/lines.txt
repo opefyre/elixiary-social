@@ -1,0 +1,10 @@
+b01|A picnic cooler makes clear ice.
+b02|The cloud in your ice is trapped air.
+b03|In your freezer, water freezes from every side at once,
+b04|so the air is pushed into the middle.
+b05|But fill a small cooler with water and put it in your freezer, lid open.
+b06|The cooler's thick walls keep the cold out of the sides,
+b06b|so the ice grows from the top down.
+b07|This time, the air is pushed to the bottom.
+b08|Take the block out, cut off the cloudy part,
+b09|and what's left is clear all the way through.

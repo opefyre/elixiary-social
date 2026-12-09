@@ -1,0 +1,50 @@
+[
+ {
+  "id": "h1",
+  "text": "Your Margarita runs on mezcal.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.0,
+  "voice": "am_michael"
+ },
+ {
+  "id": "h2",
+  "text": "Every Margarita hides a mezcal.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.0,
+  "voice": "am_michael"
+ },
+ {
+  "id": "h3",
+  "text": "Margarita tequila is a mezcal.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.0,
+  "voice": "am_michael"
+ },
+ {
+  "id": "h4",
+  "text": "Your Margarita's tequila is technically a mezcal.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.0,
+  "voice": "am_michael"
+ },
+ {
+  "id": "h5",
+  "text": "Every tequila is a mezcal.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.0,
+  "voice": "am_michael"
+ },
+ {
+  "id": "h6",
+  "text": "Your Margarita's tequila is mezcal.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.0,
+  "voice": "am_michael"
+ }
+]

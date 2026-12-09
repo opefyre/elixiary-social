@@ -1,0 +1,11 @@
+s01|Only bartenders can sort these four cocktails.
+s02|Sour, highball, or spirit-forward?
+s03|Number one: a Gin and Tonic.
+s04|Highball: a spirit, topped with a fizzy mixer.
+s05|Number two: an Old Fashioned.
+s06|Spirit-forward: whiskey, sugar and bitters, no juice.
+s07|Number three: a Margarita.
+s08|Sour: tequila, lime juice and orange liqueur.
+s09|But number four is a trap: a Manhattan, in the Margarita's glass.
+s10|Spirit-forward: whiskey and vermouth, and not a drop of juice.
+s11|If you got all four, you think like a bartender.

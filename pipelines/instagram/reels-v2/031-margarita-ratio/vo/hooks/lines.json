@@ -1,0 +1,50 @@
+[
+ {
+  "id": "h1",
+  "text": "Never pour a Margarita by eye.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.5,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "h2",
+  "text": "Every Margarita is two, one, one.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.5,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "h3",
+  "text": "Stop free-pouring your Margarita.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.5,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "h4",
+  "text": "Why is a Margarita two, one, one?",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.5,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "h5",
+  "text": "A great Margarita takes one jigger.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.5,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "h6",
+  "text": "Your Margarita is sour because of your jigger.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.5,
+  "voice": "bf_isabella"
+ }
+]

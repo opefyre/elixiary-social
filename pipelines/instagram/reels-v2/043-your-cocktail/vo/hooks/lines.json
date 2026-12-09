@@ -1,0 +1,50 @@
+[
+ {
+  "id": "h1",
+  "text": "We'll name a cocktail after you.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.0,
+  "voice": "af_bella"
+ },
+ {
+  "id": "h2",
+  "text": "Comment two ingredients. Get your cocktail.",
+  "preset": "intrigued",
+  "speed": 1.15,
+  "pitch_st": 1.0,
+  "voice": "af_bella"
+ },
+ {
+  "id": "h3",
+  "text": "Want a cocktail with your name?",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.0,
+  "voice": "af_bella"
+ },
+ {
+  "id": "h4",
+  "text": "Your ingredients. Your name. Your cocktail.",
+  "preset": "intrigued",
+  "speed": 1.18,
+  "pitch_st": 1.0,
+  "voice": "af_bella"
+ },
+ {
+  "id": "h5",
+  "text": "This cocktail could have your name.",
+  "preset": "intrigued",
+  "speed": 1.1,
+  "pitch_st": 1.0,
+  "voice": "af_bella"
+ },
+ {
+  "id": "h6",
+  "text": "Get a cocktail named after you.",
+  "preset": "intrigued",
+  "speed": 1.1,
+  "pitch_st": 1.0,
+  "voice": "af_bella"
+ }
+]

@@ -1,0 +1,65 @@
+[
+ {
+  "id": "h1",
+  "text": "One rule picks every cocktail's glass.",
+  "preset": "intrigued",
+  "speed": 1.22,
+  "pitch_st": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ },
+ {
+  "id": "h2",
+  "text": "Martini, Negroni, Spritz: one rule.",
+  "preset": "intrigued",
+  "speed": 1.2,
+  "pitch_st": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ },
+ {
+  "id": "h3",
+  "text": "Every cocktail has its own glass.",
+  "preset": "curious",
+  "speed": 1.15,
+  "pitch_st": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ },
+ {
+  "id": "h4",
+  "text": "The wrong glass ruins a cocktail.",
+  "preset": "tense",
+  "speed": 1.15,
+  "pitch_st": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ },
+ {
+  "id": "h5",
+  "text": "Your Espresso Martini's in the wrong glass.",
+  "preset": "tense",
+  "speed": 1.25,
+  "pitch_st": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ },
+ {
+  "id": "h6",
+  "text": "Ice decides every cocktail's glass.",
+  "preset": "curious",
+  "speed": 1.22,
+  "pitch_st": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ },
+ {
+  "id": "h7",
+  "text": "Never pour a Negroni in a Martini glass.",
+  "preset": "tense",
+  "speed": 1.25,
+  "pitch_st": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ }
+]

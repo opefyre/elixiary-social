@@ -1,0 +1,52 @@
+[
+ {
+  "id": "s01",
+  "text": "Only a real bartender names all four of these cocktails.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: pink, in a martini glass, with a twist of lemon.",
+  "take": "el/take2"
+ },
+ {
+  "id": "s03",
+  "text": "It's a Cosmopolitan.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: orange on top, red at the bottom, like a sunrise.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "That's a Tequila Sunrise.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: a short glass, one big ice cube and an orange peel.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "It's an Old Fashioned.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "But number four is a trap: tequila, lime and a pinch of salt, in a tall glass.",
+  "take": "el/take2"
+ },
+ {
+  "id": "s09",
+  "text": "Not a Margarita. It's a Paloma, topped with grapefruit soda.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "If you got all four, you could work behind a bar.",
+  "take": "el/take1"
+ }
+]

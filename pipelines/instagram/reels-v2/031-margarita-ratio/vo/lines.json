@@ -1,0 +1,58 @@
+[
+ {
+  "id": "s01",
+  "text": "Stop free-pouring your Margarita.",
+  "preset": "intrigued",
+  "speed": 1.1,
+  "pitch_st": 1.5,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "s02",
+  "text": "It only takes three numbers: two, one, one.",
+  "preset": "playful",
+  "speed": 0.95,
+  "pitch_st": 0.5,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "s03",
+  "text": "Two parts tequila, one part triple sec, one part lime juice.",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.0,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "s04",
+  "text": "But skip the recipe card: a jigger has two sides.",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 1.0,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "s05",
+  "text": "One side holds one ounce, the other holds two.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": 0.5,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "s06",
+  "text": "Use the big side for tequila, the small side for triple sec and lime.",
+  "preset": "warm",
+  "speed": 0.9,
+  "pitch_st": -1.5,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "s07",
+  "text": "Shake it with ice, and it's two, one, one every time.",
+  "preset": "warm",
+  "speed": 0.85,
+  "pitch_st": -2.0,
+  "voice": "bf_isabella"
+ }
+]

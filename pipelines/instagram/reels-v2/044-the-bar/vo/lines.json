@@ -1,0 +1,58 @@
+[
+ {
+  "id": "s01",
+  "text": "Get a cocktail named after you, in our bar.",
+  "preset": "surprised",
+  "speed": 1.12,
+  "pitch_st": 2.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s02",
+  "text": "Here's how it goes. You drop your favourite ingredients in the comments.",
+  "preset": "playful",
+  "speed": 1.05,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s03",
+  "text": "Say... mango, chilli, tequila.",
+  "preset": "curious",
+  "speed": 1.0,
+  "pitch_st": 0.5,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s04",
+  "text": "We turn it into a real drink. Your name goes on it, and you get a seat at the bar.",
+  "preset": "neutral",
+  "speed": 1.03,
+  "pitch_st": 0.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s05",
+  "text": "Then the doors open. People vote, every week.",
+  "preset": "neutral",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s06",
+  "text": "Top of the month? Your drink joins our recipe library, under your name.",
+  "preset": "satisfied",
+  "speed": 0.93,
+  "pitch_st": -1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s07",
+  "text": "So... what's in yours?",
+  "preset": "warm",
+  "speed": 0.95,
+  "pitch_st": 2.0,
+  "voice": "af_heart"
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "id": "h1",
+  "text": "Dark rum doesn't legally exist.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "h2",
+  "text": "Dark rum is often just coloured rum.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "h3",
+  "text": "Never judge a rum by its colour.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "h4",
+  "text": "Dark rum can be younger than white rum.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "h5",
+  "text": "Dark rum is a made-up category.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "bf_isabella"
+ }
+]

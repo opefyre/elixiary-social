@@ -1,0 +1,11 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 99,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "Never smash the mint in a mojito. Three mistakes ruin a home mojito, and they happen in the order you make it. Smash that mint hard! That's where the flavor is, right? Wrong! Torn leaves turn bitter and grassy, so bruise the mint with a gentle press. Second, the lime. The official recipe calls for fresh juice, not the bottle. I've had that bottle since summer. Third, the sugar. Stir it into the lime before ice, or it never dissolves. So that's the crunchy bit at the bottom. Send this to the friend, whose mojitos taste like a lawn.",
+ "pass": true
+}

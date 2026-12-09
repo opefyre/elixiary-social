@@ -1,0 +1,30 @@
+[
+ {
+  "id": "A_speed100",
+  "text": "Unsweetened tea goes in where the vermouth would be,",
+  "preset": "neutral",
+  "speed": 1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "B_phon_tii",
+  "text": "Unsweetened [tea](/t\u02c8i\u02d0/) goes in where the vermouth would be,",
+  "preset": "neutral",
+  "speed": 0.88,
+  "voice": "af_heart"
+ },
+ {
+  "id": "C_phon_tij",
+  "text": "Unsweetened [tea](/t\u02c8ij/) goes in where the vermouth would be,",
+  "preset": "neutral",
+  "speed": 0.88,
+  "voice": "af_heart"
+ },
+ {
+  "id": "D_british",
+  "text": "Unsweetened tea goes in where the vermouth would be,",
+  "preset": "neutral",
+  "speed": 0.88,
+  "voice": "af_heart"
+ }
+]

@@ -1,0 +1,6 @@
+s01|Every Margarita hides a mezcal.
+s02|Its tequila is one: mezcal means any agave spirit.
+s03|Mezcal uses over thirty agaves, mostly from Oaxaca, pit-roasted, so it's smoky.
+s04|But tequila uses only one: blue agave, mostly from Jalisco.
+s05|Its hearts are usually steamed, so there's no smoke.
+s06|So every Margarita hides a mezcal, but not every mezcal is tequila.

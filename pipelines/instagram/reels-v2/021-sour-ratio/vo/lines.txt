@@ -1,0 +1,7 @@
+s01|Stop following Whiskey Sour recipes.
+s02|You only need three numbers: two, one, one.
+s03|Two parts whiskey, one part sugar syrup, one part lemon juice.
+s04|But swap the parts: tequila, triple sec and lime make a Margarita.
+s05|So rum, sugar and lime give you a Daiquiri.
+s06|If it's too sweet, use less syrup.
+s07|Two, one, one: that's every sour you'll ever need.

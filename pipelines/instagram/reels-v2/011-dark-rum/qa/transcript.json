@@ -1,0 +1,11 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 88,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "Dark rum is a made-up category. Rum laws define rum never its colour. So what makes a rum dark? You see a deep brown one and think it's older. But rum makers can add caramel to change the colour. In the US, the label doesn't have to say so. That means a dark rum can be young and a clear rum can be three years old. Ignore the colour and look for an age on the label. Send this to the friend who only buys dark rum.",
+ "pass": true
+}

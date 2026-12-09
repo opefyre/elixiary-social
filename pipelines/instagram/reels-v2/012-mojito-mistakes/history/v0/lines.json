@@ -1,0 +1,68 @@
+[
+ {
+  "id": "s01",
+  "text": "Mojitos die when you smash the mint.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "s02",
+  "text": "Three mistakes ruin a home Mojito, and they happen in the order you build it.",
+  "preset": "neutral",
+  "speed": 0.9,
+  "pitch_st": 0.5,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "s03",
+  "text": "Smash it hard. That's where all the flavour is, right?",
+  "voice": "sal_chris_elevenlabs",
+  "take": "ElevenLabs Chris (Sal), cut with recut_n"
+ },
+ {
+  "id": "s04",
+  "text": "Wrong. Torn leaves turn bitter and grassy, so bruise the mint with a gentle press.",
+  "preset": "surprised",
+  "speed": 0.88,
+  "pitch_st": 0.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "s05",
+  "text": "Second, the lime: the classic recipe calls for fresh juice, not the bottle.",
+  "preset": "neutral",
+  "speed": 0.9,
+  "pitch_st": 0.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "s06",
+  "text": "Ten seconds with a squeezer. Worth it.",
+  "voice": "sal_chris_elevenlabs",
+  "take": "ElevenLabs Chris (Sal), cut with recut_n"
+ },
+ {
+  "id": "s07",
+  "text": "Third, the sugar: the classic method stirs it into the lime before any ice goes in.",
+  "preset": "neutral",
+  "speed": 0.88,
+  "pitch_st": -0.5,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "s08",
+  "text": "Sugar first, ice last.",
+  "voice": "sal_chris_elevenlabs",
+  "take": "ElevenLabs Chris (Sal), cut with recut_n"
+ },
+ {
+  "id": "s09",
+  "text": "Send this to the friend whose Mojitos taste like a lawn.",
+  "preset": "warm",
+  "speed": 0.92,
+  "pitch_st": 0.5,
+  "voice": "bf_emma"
+ }
+]

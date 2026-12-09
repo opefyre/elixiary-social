@@ -1,0 +1,42 @@
+[
+ {
+  "id": "h1",
+  "text": "Scotch is aged in bourbon's old barrels.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "h2",
+  "text": "Your Scotch lives in bourbon's old barrel.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "h3",
+  "text": "Scotch drinks bourbon's leftovers.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "h4",
+  "text": "Never tell a Scotch fan this about bourbon.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "h5",
+  "text": "Most Scotch starts in a bourbon barrel.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.0,
+  "voice": "bf_emma"
+ }
+]

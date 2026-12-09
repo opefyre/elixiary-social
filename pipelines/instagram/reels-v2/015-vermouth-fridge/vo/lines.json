@@ -1,0 +1,58 @@
+[
+ {
+  "id": "s01",
+  "text": "Stop storing vermouth like whiskey.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "am_michael"
+ },
+ {
+  "id": "s02",
+  "text": "Vermouth is wine, with herbs and a little extra alcohol.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": 0.0,
+  "voice": "am_michael"
+ },
+ {
+  "id": "s03",
+  "text": "So once it's open, it goes stale, like any wine.",
+  "preset": "neutral",
+  "speed": 0.9,
+  "pitch_st": -0.5,
+  "voice": "am_michael"
+ },
+ {
+  "id": "s04",
+  "text": "In a test kitchen, open bottles on the shelf tasted flat after one month.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": 0.0,
+  "voice": "am_michael"
+ },
+ {
+  "id": "s05",
+  "text": "But in the fridge, they stayed good for two months.",
+  "preset": "surprised",
+  "speed": 0.88,
+  "pitch_st": 1.5,
+  "voice": "am_michael"
+ },
+ {
+  "id": "s06",
+  "text": "That's why the open bottle lives in the fridge.",
+  "preset": "warm",
+  "speed": 0.86,
+  "pitch_st": -1.5,
+  "voice": "am_michael"
+ },
+ {
+  "id": "s07",
+  "text": "So if your Martini tastes flat, blame the vermouth, not the gin.",
+  "preset": "warm",
+  "speed": 0.9,
+  "pitch_st": 0.5,
+  "voice": "am_michael"
+ }
+]

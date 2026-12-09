@@ -1,0 +1,11 @@
+b01|{voice=bf_emma,speed=0.95,preset=intrigued}Gin is vodka with a tree in it.
+b02|{voice=bf_emma,speed=0.92,preset=neutral}Both start as the same spirit: clear and almost tasteless.
+b03|{voice=bf_emma,speed=0.85,preset=neutral}Bottle it as it is, and that's vodka.
+b04|{voice=bf_emma,speed=0.8,preset=neutral}To make gin, you add plants to it.
+b05|{voice=bf_emma,speed=0.86,preset=neutral}Makers choose which ones, but by law, one must taste strongest: juniper.
+b06|{voice=bf_emma,speed=0.88,preset=neutral}It's an evergreen tree.
+b07|{voice=bf_emma,speed=0.88,preset=surprised}Its blue berries are tiny cones.
+b08|{voice=bf_emma,speed=0.86,preset=neutral}Crush one, and it smells like a pine forest.
+b09|{voice=bf_emma,speed=0.8,preset=satisfied}That's the taste of every gin.
+b10|{voice=bf_emma,speed=0.9,preset=neutral}So yes, gin is flavoured vodka: flavoured with a tree.
+b11|{voice=bf_emma,speed=0.86,preset=warm}Love it or hate it? Tell the Elixiary app, and it builds your drink.

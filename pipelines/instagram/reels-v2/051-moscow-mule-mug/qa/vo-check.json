@@ -1,0 +1,167 @@
+[
+ {
+  "line": "s01",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/051-moscow-mule-mug/vo/s01.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.25,
+  "onset": 0.04,
+  "offset": 3.17,
+  "pauses": [],
+  "head_db": -66.6,
+  "tail_db": -72.4,
+  "peak_dbfs": -2.97,
+  "rms_db": -18.0,
+  "text": "",
+  "heard": "Why is the Moscow mule served in a copper mug?",
+  "t_speech": [
+   0.1,
+   3.23
+  ]
+ },
+ {
+  "line": "s02",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/051-moscow-mule-mug/vo/s02.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 4.05,
+  "onset": 0.06,
+  "offset": 3.97,
+  "pauses": [],
+  "head_db": -92.6,
+  "tail_db": -68.7,
+  "peak_dbfs": -1.01,
+  "rms_db": -20.5,
+  "text": "",
+  "heard": "because it started as a sales trick around 1941.",
+  "t_speech": [
+   3.53,
+   7.44
+  ]
+ },
+ {
+  "line": "s03",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/051-moscow-mule-mug/vo/s03.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.54,
+  "onset": 0.04,
+  "offset": 2.46,
+  "pauses": [],
+  "head_db": -97.7,
+  "tail_db": -89.4,
+  "peak_dbfs": -1.01,
+  "rms_db": -19.5,
+  "text": "",
+  "heard": "A vodka seller couldn't sell his Smirnoff.",
+  "t_speech": [
+   7.77,
+   10.19
+  ]
+ },
+ {
+  "line": "s04",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/051-moscow-mule-mug/vo/s04.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.28,
+  "onset": 0.04,
+  "offset": 2.2,
+  "pauses": [],
+  "head_db": -95.7,
+  "tail_db": -78.1,
+  "peak_dbfs": -1.01,
+  "rms_db": -18.4,
+  "text": "",
+  "heard": "A bar owner couldn't sell his ginger beer.",
+  "t_speech": [
+   10.44,
+   12.6
+  ]
+ },
+ {
+  "line": "s05",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/051-moscow-mule-mug/vo/s05.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.27,
+  "onset": 0.05,
+  "offset": 3.18,
+  "pauses": [],
+  "head_db": -91.2,
+  "tail_db": -75.1,
+  "peak_dbfs": -1.59,
+  "rms_db": -18.1,
+  "text": "",
+  "heard": "So they mix the two with lime in a copper mug.",
+  "t_speech": [
+   12.95,
+   16.08
+  ]
+ },
+ {
+  "line": "s06",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/051-moscow-mule-mug/vo/s06.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 4.68,
+  "onset": 0.04,
+  "offset": 4.41,
+  "pauses": [],
+  "head_db": -95.2,
+  "tail_db": -63.0,
+  "peak_dbfs": -1.01,
+  "rms_db": -18.6,
+  "text": "",
+  "heard": "Then the vodka seller photographed bartenders holding the mug and his bottle",
+  "t_speech": [
+   16.48,
+   20.85
+  ]
+ },
+ {
+  "line": "s07",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/051-moscow-mule-mug/vo/s07.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.06,
+  "onset": 0.04,
+  "offset": 1.98,
+  "pauses": [],
+  "head_db": -89.7,
+  "tail_db": -73.8,
+  "peak_dbfs": -1.01,
+  "rms_db": -19.2,
+  "text": "",
+  "heard": "and showed the photos at the next bar.",
+  "t_speech": [
+   21.45,
+   23.39
+  ]
+ },
+ {
+  "line": "s08",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/051-moscow-mule-mug/vo/s08.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 4.89,
+  "onset": 0.05,
+  "offset": 4.79,
+  "pauses": [
+   [
+    0.62,
+    0.3
+   ]
+  ],
+  "head_db": -98.6,
+  "tail_db": -55.1,
+  "peak_dbfs": -1.01,
+  "rms_db": -19.8,
+  "text": "",
+  "heard": "To make one, vodka, lime and ginger beer over ice in that copper mug.",
+  "t_speech": [
+   23.89,
+   28.63
+  ]
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "id": "s01",
+  "text": "Spritz at noon, Negroni at night.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s02",
+  "text": "Pick your mood, and I'll tell you which drink fits, and why.",
+  "preset": "neutral",
+  "speed": 0.97,
+  "pitch_st": 0.5,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s03",
+  "text": "A sunny afternoon calls for a Spritz: mostly bubbles over ice.",
+  "preset": "neutral",
+  "speed": 0.97,
+  "pitch_st": 0.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s04",
+  "text": "A slow evening is a Negroni: gin, vermouth and Campari, bitter enough to sip slowly.",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": -1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s05",
+  "text": "A big night out means an Espresso Martini: vodka with a shot of espresso.",
+  "preset": "surprised",
+  "speed": 0.98,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s06",
+  "text": "Good news at midnight gets a French 75: Champagne and gin, named after a cannon.",
+  "preset": "surprised",
+  "speed": 0.9,
+  "pitch_st": -0.5,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s07",
+  "text": "A rainy night in is a Hot Toddy: whisky and honey in hot water.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": -1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s08",
+  "text": "Mood not on the list? Tell Elixiary, and it makes your drink.",
+  "preset": "warm",
+  "speed": 0.95,
+  "pitch_st": 0.0,
+  "voice": "af_heart"
+ }
+]

@@ -1,0 +1,11 @@
+# 048 v2: ElevenLabs eleven_v4 (tools/voice/tts.py; takes in vo/el). c1 Jessica, c2 Callum, Marlow Daniel.
+c01|Got anything with vodka, beer... and Jägermeister?
+m01|...Say less.
+c02|...okay, that's good.
+c03|Peach. And carrot.
+m02|Say less.
+m03|Every one of them ordered with one comment on our reel.
+m04|Now they've got a drink with their name, and a seat here.
+m05|Most votes on Sunday wears the crown.
+m06|So. What are you having?
+m07|Comment yours, and I'll make you a recipe with your name, in our virtual bar.

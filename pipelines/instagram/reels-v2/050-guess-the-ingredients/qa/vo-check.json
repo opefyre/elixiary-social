@@ -1,0 +1,232 @@
+[
+ {
+  "line": "s01",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/050-guess-the-ingredients/vo/s01.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.305,
+  "onset": 0.02,
+  "offset": 2.23,
+  "pauses": [],
+  "head_db": -99.7,
+  "tail_db": -79.4,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "Guess the cocktail from its ingredients.",
+  "heard": "Guess the cocktail from its ingredients!",
+  "wps": 2.71,
+  "t_speech": [
+   0.1,
+   2.31
+  ]
+ },
+ {
+  "line": "s02",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/050-guess-the-ingredients/vo/s02.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.851,
+  "onset": 0.03,
+  "offset": 3.78,
+  "pauses": [
+   [
+    0.68,
+    0.46
+   ]
+  ],
+  "head_db": -154.8,
+  "tail_db": -82.6,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "Number one: vodka, tomato juice and hot sauce.",
+  "heard": "Number 1 Vodka, Tomato Juice, and Hot Sauce",
+  "wps": 2.13,
+  "t_speech": [
+   2.72,
+   6.47
+  ]
+ },
+ {
+  "line": "s03",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/050-guess-the-ingredients/vo/s03.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.377,
+  "onset": 0.03,
+  "offset": 1.28,
+  "pauses": [],
+  "head_db": -127.5,
+  "tail_db": -75.9,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.6,
+  "text": "It's a Bloody Mary.",
+  "heard": "It's a Bloody Mary!",
+  "wps": 3.2,
+  "t_speech": [
+   9.04,
+   10.29
+  ]
+ },
+ {
+  "line": "s04",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/050-guess-the-ingredients/vo/s04.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.477,
+  "onset": 0.03,
+  "offset": 3.41,
+  "pauses": [
+   [
+    0.69,
+    0.51
+   ]
+  ],
+  "head_db": -115.4,
+  "tail_db": -70.2,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.0,
+  "text": "Number two: rum, lime and fresh mint.",
+  "heard": "Number 2, Rum, Lime and Fresh Mint",
+  "wps": 2.07,
+  "t_speech": [
+   10.74,
+   14.12
+  ]
+ },
+ {
+  "line": "s05",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/050-guess-the-ingredients/vo/s05.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.988,
+  "onset": 0.03,
+  "offset": 0.92,
+  "pauses": [],
+  "head_db": -104.5,
+  "tail_db": -72.6,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.7,
+  "text": "That's a Mojito.",
+  "heard": "That's a mojito.",
+  "wps": 3.37,
+  "t_speech": [
+   16.69,
+   17.58
+  ]
+ },
+ {
+  "line": "s06",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/050-guess-the-ingredients/vo/s06.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.572,
+  "onset": 0.03,
+  "offset": 3.51,
+  "pauses": [
+   [
+    0.72,
+    0.54
+   ]
+  ],
+  "head_db": -180.0,
+  "tail_db": -71.4,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.9,
+  "text": "Number three: whiskey, lemon juice and sugar.",
+  "heard": "Number 3 \u2013 Whiskey, Lemon Juice and Sugar",
+  "wps": 2.01,
+  "t_speech": [
+   18.03,
+   21.51
+  ]
+ },
+ {
+  "line": "s07",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/050-guess-the-ingredients/vo/s07.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.462,
+  "onset": 0.04,
+  "offset": 1.4,
+  "pauses": [],
+  "head_db": -163.2,
+  "tail_db": -74.2,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.0,
+  "text": "It's a Whiskey Sour.",
+  "heard": "It's a Whiskey Sour!",
+  "wps": 2.94,
+  "t_speech": [
+   24.07,
+   25.43
+  ]
+ },
+ {
+  "line": "s08",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/050-guess-the-ingredients/vo/s08.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 4.285,
+  "onset": 0.03,
+  "offset": 4.23,
+  "pauses": [
+   [
+    1.77,
+    0.43
+   ]
+  ],
+  "head_db": -124.5,
+  "tail_db": -70.6,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.9,
+  "text": "But number four is a trap: rum, lime and sugar.",
+  "heard": "But number 4 is a trap, rum, lime and sugar.",
+  "wps": 2.38,
+  "t_speech": [
+   25.93,
+   30.13
+  ]
+ },
+ {
+  "line": "s09",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/050-guess-the-ingredients/vo/s09.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.991,
+  "onset": 0.03,
+  "offset": 3.91,
+  "pauses": [],
+  "head_db": -168.0,
+  "tail_db": -79.7,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.0,
+  "text": "It's a Daiquiri, the Mojito without the mint and soda.",
+  "heard": "It's a daiquiri, the mojito without the mint and soda.",
+  "wps": 2.58,
+  "t_speech": [
+   32.69,
+   36.57
+  ]
+ },
+ {
+  "line": "s10",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/050-guess-the-ingredients/vo/s10.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.103,
+  "onset": 0.03,
+  "offset": 3.04,
+  "pauses": [],
+  "head_db": -100.4,
+  "tail_db": -81.1,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.9,
+  "text": "If you got all four, you'd pass a bartender's test.",
+  "heard": "If you got all four, you'd pass a bartender's test.",
+  "wps": 3.32,
+  "t_speech": [
+   37.13,
+   40.14
+  ]
+ }
+]

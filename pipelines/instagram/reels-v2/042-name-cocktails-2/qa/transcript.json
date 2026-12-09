@@ -1,0 +1,11 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 93,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "Only bartenders can name all four cocktails. Number one is bright orange in a wine glass with an orange slice. It's an Aperol Spritz. Number two is dark coffee with three beans on top. That's an Espresso Martini. Number three is creamy white with pineapple and a cherry. That's a Pi\u00f1a Colada. But number four is hard. Rum and lime on crushed ice with mint and a pineapple spear. It's a Mai Tai, and the real one has no pineapple juice. If you got all four, you could work behind a bar.",
+ "pass": true
+}

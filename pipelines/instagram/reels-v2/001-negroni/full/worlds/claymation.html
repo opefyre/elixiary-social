@@ -1,0 +1,15 @@
+<style>
+  @font-face { font-family: "Fredoka"; src: url("assets/Fredoka-600.woff2") format("woff2"); font-weight: 600; font-display: block; }
+  :root { --bg:#1a120c;--fg:#F4E9D8;--hot:#FFC56B;--line:#F4E9D8;--lw:12px;--campari:#D23B2A;--vermouth:#6E2A1F;--gin:#DCEBF0;--soda:#FFF6E6;--bubble:#FFFFFF;--paper:#F4E9D8;--badge:#3A281C;--srcbg:rgba(26,18,12,.8);--srcfg:#F4E9D8; }
+  .cap{font-family:Fredoka;font-weight:600;color:var(--fg);text-shadow:0 6px 0 rgba(42,30,24,.55),0 10px 30px rgba(0,0,0,.45)}
+  .tag{font-family:Fredoka;font-weight:600;padding:8px 22px;background:var(--fg);color:#2A1E18;border-radius:22px;box-shadow:0 6px 0 rgba(0,0,0,.3)}
+  .tag.hot{background:var(--hot)} .tag.year{background:none;box-shadow:none;color:var(--fg)} .tag.url,.tag.center{background:none;box-shadow:none;color:var(--fg)}
+  #shade{position:absolute;left:0;top:0;width:1080px;height:760px;z-index:6;background:linear-gradient(180deg,rgba(26,14,8,.7),rgba(26,14,8,.35) 55%,rgba(26,14,8,0))}
+</style>
+<script>
+  window.THEME = {"plates": {"count": "assets/img-claymation-count.png", "bar": "assets/img-claymation-bar.png", "hero": "assets/img-clay-bar.png"}, "frames": {"count": [[350, 1050, 1.55], [330, 820, 2.0], [300, 1350, 1.8]], "bar": [[540, 1050, 1.0], [650, 1000, 1.5], [400, 1350, 1.4], [720, 980, 2.0]], "hero": [[640, 1060, 2.6], [650, 1070, 3.0]]}, "camEase": "steps(36)", "style": "clay", "drops": {"x": 800, "y": 1080, "s": 0.7}, "clips": [{"id": "v-count", "file": "claymation-count.mp4", "keys": ["count"], "start": 5.8, "dur": 5.04, "frames": [[350, 1050, 1.55], [330, 820, 2.0], [300, 1350, 1.8]]}, {"id": "v-bar", "file": "claymation-bar.mp4", "keys": ["bar"], "start": 20.02, "dur": 5.04, "frames": [[540, 1050, 1.0], [650, 1000, 1.5], [400, 1350, 1.4], [720, 980, 2.0]]}]};
+</script>
+<!--story--><video id="v-count" class="clip clipv" src="assets/clip-claymation-count.mp4" data-start="5.8" data-duration="5.04" muted playsinline></video><video id="v-bar" class="clip clipv" src="assets/clip-claymation-bar.mp4" data-start="20.02" data-duration="5.04" muted playsinline></video>
+<!--body-->
+  <div id="shade"></div>
+  <div id="grain" style="position:absolute;inset:-40px;opacity:0.06;background-image:url(assets/grain.png);mix-blend-mode:overlay;z-index:40"></div>

@@ -1,0 +1,11 @@
+{
+  "video": "out/final.mp4",
+  "duration_s": 22.75,
+  "changing_share": 0.404,
+  "longest_no_change_s": 3.0,
+  "longest_starts_at_s": 6.5,
+  "max_gap_s": 3.0,
+  "min_change": 0.25,
+  "end_exempt_s": 2.5,
+  "pass": true
+}

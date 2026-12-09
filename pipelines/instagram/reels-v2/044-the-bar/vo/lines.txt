@@ -1,0 +1,7 @@
+s01|{voice=af_heart,speed=1.12}Get a cocktail named after you, in our bar.
+s02|{voice=af_heart,speed=1.05}Here's how it goes. You drop your favourite ingredients in the comments.
+s03|{voice=af_heart,speed=1.0}Say... mango, chilli, tequila.
+s04|{voice=af_heart,speed=1.03}We turn it into a real drink. Your name goes on it, and you get a seat at the bar.
+s05|{voice=af_heart,speed=1.0}Then the doors open. People vote, every week.
+s06|{voice=af_heart,speed=0.93}Top of the month? Your drink joins our recipe library, under your name.
+s07|{voice=af_heart,speed=0.95}So... what's in yours?

@@ -1,0 +1,45 @@
+<title>Negroni Full Reels</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700&family=Instrument+Sans:wght@400;600&display=swap">
+<style>
+/* Layout: a screening sheet. Each full reel plays large in its own 9:16 frame with the facts a decision needs beside it */
+:root{--bg:#f3efe9;--fg:#1c1714;--muted:#6d625a;--line:#ddd3c8;--accent:#a3261f;--card:#fbf8f4;--ok:#2f7a57;
+--display:"Fraunces",Georgia,"Times New Roman",serif;--body:"Instrument Sans",system-ui,-apple-system,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141110;--fg:#efe7df;--muted:#a69a90;--line:#2c2623;--accent:#e2574c;--card:#1c1816;--ok:#5fbf8c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141110;--fg:#efe7df;--muted:#a69a90;--line:#2c2623;--accent:#e2574c;--card:#1c1816;--ok:#5fbf8c;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 var(--body);margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 80px}
+header{display:grid;gap:10px;margin-bottom:32px;max-width:72ch}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0}
+h1{font:700 clamp(30px,5vw,50px)/1.05 var(--display);margin:0;text-wrap:balance}
+header p{margin:0;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:28px}
+.card{display:grid;grid-template-columns:minmax(0,270px) minmax(0,1fr);gap:20px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+video{width:100%;aspect-ratio:9/16;border-radius:8px;display:block;background:#000;object-fit:cover}
+.info{min-width:0;display:grid;align-content:start;gap:8px}
+.fam{margin:0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+h2{margin:0;font:700 26px/1.15 var(--display)}
+.n{color:var(--accent);font-variant-numeric:tabular-nums;font-size:.7em;vertical-align:.25em;margin-right:4px}
+dl{margin:4px 0 0;display:grid;gap:4px}
+dt{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+dd{margin:0}
+.cost{font-variant-numeric:tabular-nums;font-weight:600}
+.cost.free{color:var(--ok)}
+footer{margin-top:36px;color:var(--muted);max-width:74ch;display:grid;gap:8px}
+@media (max-width:620px){.card{grid-template-columns:1fr}}
+</style>
+<div class="wrap">
+<header>
+  <p class="eyebrow">Elixiary · reel 001 · Negroni · full length</p>
+  <h1>{{N}} looks, one full reel each</h1>
+  <p>Every reel is the same 44-second story told by Emma (the 1920 warning, the Count, the Americano, gin for soda, one to one to one, the "few drops of gin" twist, the 1953 rule, today's recipe, then "Ask Elixiary"). Only the look changes. Tap a video to play it with sound. These are review copies; the full-quality files are in the project folder.</p>
+</header>
+<main class="grid">
+{{CARDS}}
+</main>
+<footer>
+  <p>Credits spent on clips tonight: {{SPENT}} of your 100. Images were made free in the Higgsfield web app.</p>
+  <p>Same for all: Emma (Kokoro), music Track 1 from your Gemini set with a designed silence before the twist, real bar and paper foley, the Elixiary clink on "Ask Elixiary". All passed format, loudness, silence and sound-balance checks.</p>
+</footer>
+</div>

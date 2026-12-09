@@ -1,0 +1,11 @@
+{
+ "audio": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/051-moscow-mule-mug/delivery/final.mp4",
+ "model": "small.en",
+ "ref_words": 79,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "Why is a Moscow mule served in a copper mug? Because it started as a sales trick around 1941. A vodka seller couldn't sell his Smirnoff. A bar owner couldn't sell his ginger beer. So they mixed the two with lime in a copper mug. Then the vodka seller photographed bartenders holding the mug and his bottle and showed the photos at the next bar. To make one, vodka, lime and ginger beer over ice in that copper mug.",
+ "pass": true
+}

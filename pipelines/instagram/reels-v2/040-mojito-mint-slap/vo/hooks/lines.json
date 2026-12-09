@@ -1,0 +1,8 @@
+[
+ {"id":"h1","text":"Why do bartenders slap Mojito mint?","preset":"intrigued","speed":1.15,"pitch_st":1.0,"voice":"am_michael"},
+ {"id":"h2","text":"Why slap the mint on a Mojito?","preset":"curious","speed":1.05,"pitch_st":1.0,"voice":"am_michael"},
+ {"id":"h3","text":"Why clap the mint for a Mojito?","preset":"intrigued","speed":1.1,"pitch_st":1.0,"voice":"am_michael"},
+ {"id":"h4","text":"Why is Mojito mint slapped?","preset":"curious","speed":1.08,"pitch_st":1.0,"voice":"am_michael"},
+ {"id":"h5","text":"Why does a Mojito get its mint slapped?","preset":"surprised","speed":1.08,"pitch_st":1.0,"voice":"am_michael"},
+ {"id":"h6","text":"Never crush a Mojito's mint sprig.","preset":"tense","speed":1.1,"pitch_st":1.0,"voice":"am_michael"}
+]

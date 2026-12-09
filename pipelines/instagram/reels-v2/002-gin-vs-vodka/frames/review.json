@@ -1,0 +1,15 @@
+[
+ {"kicker":"Frame 0 · the hook (0.0–2.1 s)","title":"Gin is vodka with a tree in it","img":"frame0.png",
+  "line":"Gin is vodka with a tree in it.",
+  "motion":"Already moving at frame 0: the clay hand lowers the little juniper tree, roots first, into the open bottle (Kling clip from this exact still, ~5 s, scale ≤ 1.1). The headline lands word by word with a soft clay squash by 0.4 s; the JUNIPER TREE label draws its line as the tree passes. First sound: the cork pulled + needles brushing the glass."},
+ {"kicker":"Style frame · the rule (12–16 s)","title":"By law: juniper first","img":"style-rule.png",
+  "line":"Makers choose which ones, but by law, one must taste strongest: juniper.",
+  "motion":"The orange peel, seeds, root and flower land first (beat before); on \"by law\" they soften and drift back while the juniper sprig pushes forward (scale 1.0 → 1.08). JUNIPER pill + leader line draw on the word \"juniper\". Accent sound: the sprig set down on wood.",
+  "note":"The bottle's blank label is where the VODKA / GIN tag gets written in code in other beats (no generated text anywhere)."},
+ {"kicker":"Beat · evergreen (16–19 s)","title":"Green all year","img":"beat-evergreen.png",
+  "line":"Juniper is an evergreen tree.",
+  "motion":"Slow drift across the tree, snowflakes falling (gentle parallax). GREEN ALL YEAR lands line by line; the EVERGREEN TREE label explains the word for non-native viewers as Emma says it."},
+ {"kicker":"Beat · the payoff (27–31 s)","title":"Flavoured with a tree","img":"beat-callback.png",
+  "line":"So yes, gin is flavoured vodka: flavoured with a tree.",
+  "motion":"Loop-back to frame 0: same bottle, same light, now with the tree inside. The card pops in with a clay squash on \"flavoured with a tree\"; music full."}
+]

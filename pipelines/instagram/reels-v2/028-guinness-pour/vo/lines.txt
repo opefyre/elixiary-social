@@ -1,0 +1,6 @@
+s01|Why does a Guinness take two minutes to pour?
+s02|The pause is what builds its creamy head.
+s03|Guinness pours with mostly nitrogen, so its bubbles are tiny.
+s04|But small bubbles rise slowly, so the pint surges like a storm first.
+s05|That's why it's filled three-quarters at an angle, then left to settle.
+s06|Fill it to the brim: a creamy head in one hundred nineteen and a half seconds.

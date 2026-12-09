@@ -1,0 +1,159 @@
+$ npx -y hyperframes@0.8.106 render comp -f
+
+◆  Rendering comp → /Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/010-margarita-salt/out/video.mp4
+   30fps · high · 3 workers
+   GPU: browser GPU (auto-detect)
+
+[?25l│
+◒  Checking browser[1G[J◐  Checking browser[1G[J◓  Checking browser[1G[J◑  Checking browser[1G[J◒  Checking browser[1G[J◐  Checking browser[1G[J◓  Checking browser[1G[J◑  Checking browser[1G[J◒  Checking browser.[1G[J◇  Browser: cache
+[?25h
+  Lint: 0 error(s), 6 warning(s) — run with --lint-verbose for full output.
+  Continuing render despite lint issues. Use --strict to block errors.
+
+[INFO] [Render] Pipeline started {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","platform":"darwin","arch":"arm64","nodeVersion":"v22.23.1","fps":{"num":30,"den":1},"format":"mp4","quality":"high","browserGpuMode":"auto","forceScreenshot":false,"protocolTimeout":300000,"browserTimeout":120000,"pageNavigationTimeout":60000,"playerReadyTimeout":45000}
+[INFO] [Render:trace] {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","phase":"pipeline","status":"checkpoint","elapsedMs":10,"message":"started","format":"mp4","quality":"high","browserGpuMode":"auto","forceScreenshot":false,"protocolTimeoutMs":300000,"pageNavigationTimeoutMs":60000,"playerReadyTimeoutMs":45000,"requestedWorkers":3}
+[INFO] [Render:trace] {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","phase":"compile","status":"start","elapsedMs":15,"needsAlpha":false}
+  █░░░░░░░░░░░░░░░░░░░░░░░░  5%  Compiling composition
+[INFO] [Compiler] Embedded local font file: assets/PlusJakartaSans-latin.woff2 (27 KB → data URI)
+[INFO] [Compiler] Embedded local font file: assets/Inter-latin.woff2 (47 KB → data URI)
+[INFO] [Render] Fast capture: composition uses mix-blend-mode — disabling drawElementImage for this render. Capture uses the platform's baseline route. {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92"}
+[INFO] Compiled composition metadata {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","entryFile":"index.html","staticDuration":23.55,"width":1080,"height":1920,"videoCount":0,"audioCount":0,"renderModeHints":{"recommendScreenshot":false,"reasons":[]}}
+[INFO] [Render:trace] {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","phase":"compile","status":"end","elapsedMs":3160,"durationMs":3145,"needsAlpha":false}
+[INFO] [Render:trace] {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","phase":"compile","status":"checkpoint","elapsedMs":3161,"message":"composition metadata resolved","width":1080,"height":1920,"videoCount":0,"audioCount":0,"imageCount":42,"deviceScaleFactor":1,"forceScreenshot":false,"compositionHash":"46432cf14f4c4f73"}
+[INFO] [Render:trace] {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","phase":"browser_probe","status":"start","elapsedMs":3161,"forceScreenshot":false,"stagePhase":"calibrating"}
+[INFO] [Render:trace] {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","phase":"browser_probe","status":"end","elapsedMs":5364,"durationMs":2203,"forceScreenshot":false,"stagePhase":"calibrating"}
+[INFO] [Render:trace] {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","phase":"browser_probe","status":"checkpoint","elapsedMs":5365,"message":"duration resolved","durationSeconds":23.55,"totalFrames":707,"compositionHash":"46432cf14f4c4f73","beginFrameStalled":false}
+[INFO] [Render:trace] {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","phase":"video_extract","status":"start","elapsedMs":5365,"videoCount":0}
+  ██░░░░░░░░░░░░░░░░░░░░░░░  10%  Extracting video frames
+[INFO] [Render:trace] {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","phase":"video_extract","status":"end","elapsedMs":5377,"durationMs":11,"videoCount":0}
+[INFO] [Render:trace] {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","phase":"video_extract","status":"checkpoint","elapsedMs":5380,"message":"frames resolved","videoCount":0,"extractedVideoCount":0,"totalFramesExtracted":0,"maxFramesPerVideo":0,"avgFramesPerExtractedVideo":null,"vfrPreflightCount":null,"vfrPreflightMs":null,"cacheHits":null,"cacheMisses":null,"transientRetries":null,"minVideoFrameCoverageRatio":null,"authoredTimedClipCount":1}
+[INFO] [Render] No HDR sources detected — rendering SDR {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92"}
+[INFO] [Render:trace] {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","phase":"hdr_detection","status":"checkpoint","elapsedMs":5381,"message":"resolved","requestedHdrMode":"auto","effectiveHdr":"sdr","nativeHdrVideoCount":0,"nativeHdrImageCount":0}
+[INFO] [Render:trace] {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","phase":"audio_process","status":"start","elapsedMs":5381,"audioCount":0}
+  █████░░░░░░░░░░░░░░░░░░░░  20%  Processing audio tracks
+[INFO] [Render:trace] {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","phase":"audio_process","status":"end","elapsedMs":5382,"durationMs":1,"audioCount":0}
+[INFO] [Render:trace] {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","phase":"file_server","status":"start","elapsedMs":5382,"reused":false}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting frame capture
+[INFO] [Render:trace] {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","phase":"file_server","status":"end","elapsedMs":5392,"durationMs":10}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Checking browser GPU
+[hyperframes] browserGpuMode probe → hardware (WebGL renderer vendor="Google Inc. (Apple)" renderer="ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)")
+[INFO] [Render:trace] {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","phase":"capture_calibration","status":"checkpoint","elapsedMs":5958,"message":"skipped","requestedWorkers":3,"totalFrames":707,"htmlInCanvasDetected":false,"lowMemoryMode":false,"deInversionEligible":false,"deParallelRouterEligible":false}
+[INFO] [Render:trace] {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","phase":"worker_resolution","status":"checkpoint","elapsedMs":5959,"message":"resolved","workerCount":3}
+[INFO] streaming-encode gate {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","enabled":false,"reason":"multi_worker","configFlag":true,"durationCapEnabled":false,"outputFormat":"mp4","workerCount":3,"durationSeconds":23.55,"maxDurationSeconds":240}
+[INFO] [Render:trace] {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","phase":"capture_strategy","status":"checkpoint","elapsedMs":5959,"message":"resolved","workerCount":3,"forceScreenshot":false,"captureBeyondViewport":null,"useStreamingEncode":false,"useLayeredComposite":false,"usePageSideCompositing":false,"hasHdrContent":false,"hasShaderTransitions":false,"isPngSequence":false}
+[INFO] [Render:trace] {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","phase":"capture_disk","status":"start","elapsedMs":5960,"stagePhase":"capturing","needsAlpha":false,"workerCount":3,"forceScreenshot":false,"totalFrames":707,"framesCompleted":0,"captureMode":"screenshot","captureOperation":"captureScreenshot"}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting browsers (0/3 ready)
+[BrowserManager] Browser launched (HeadlessChrome/152.0.7977.30, screenshot, gl=--use-gl=angle --use-angle=metal, headlessShell=true, platform=darwin)
+[initSession:screenshot] page.goto start (1ms)
+[initSession:screenshot] page.goto start (0ms)
+[initSession:screenshot] page.goto start (0ms)
+[HyperFrames] render runtime fps {"canonicalFps":30,"source":"render-options","rawFpsSource":"render-options","rawFps":30}
+[HyperFrames] render runtime fps {"canonicalFps":30,"source":"render-options","rawFpsSource":"render-options","rawFps":30}
+[initSession:screenshot] page.goto complete (652ms)
+[initSession:screenshot] page.goto complete (663ms)
+[HyperFrames] render runtime fps {"canonicalFps":30,"source":"render-options","rawFpsSource":"render-options","rawFps":30}
+[initSession:screenshot] page.goto complete (778ms)
+[initSession:screenshot] GSAP proxy flush complete (867ms)
+[initSession:screenshot] GSAP proxy flush complete (871ms)
+[initSession:screenshot] GSAP proxy flush complete (883ms)
+[initSession:screenshot] pollHfReady complete (886ms)
+[initSession:screenshot] pollHfReady complete (889ms)
+[initSession:screenshot] pollHfReady complete (884ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (889ms)
+[initSession:screenshot] applyVideoMetadataHints complete (890ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (893ms)
+[initSession:screenshot] applyVideoMetadataHints complete (894ms)
+[initSession:screenshot] pollSubCompositionTimelines complete (ready) (889ms)
+[initSession:screenshot] applyVideoMetadataHints complete (889ms)
+[initSession:screenshot] media + fonts + tailwind ready (898ms)
+[initSession:screenshot] media + fonts + tailwind ready (894ms)
+[initSession:screenshot] media + fonts + tailwind ready (903ms)
+[initSession:screenshot] static-frame dedup: disabled (eligible) (912ms)
+[initSession:screenshot] static-frame dedup: disabled (eligible) (908ms)
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting browsers (1/3 ready)
+[initSession:screenshot] static-frame dedup: disabled (eligible) (914ms)
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Capturing frame 1/707 (3 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  26%  Capturing frame 14/707 (3 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Capturing frame 26/707 (3 workers)
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Capturing frame 39/707 (3 workers)
+  ███████░░░░░░░░░░░░░░░░░░  28%  Capturing frame 51/707 (3 workers)
+  ███████░░░░░░░░░░░░░░░░░░  29%  Capturing frame 63/707 (3 workers)
+  ███████░░░░░░░░░░░░░░░░░░  30%  Capturing frame 76/707 (3 workers)
+  ███████░░░░░░░░░░░░░░░░░░  31%  Capturing frame 89/707 (3 workers)
+  ███████░░░░░░░░░░░░░░░░░░  31%  Capturing frame 101/707 (3 workers)
+  ████████░░░░░░░░░░░░░░░░░  32%  Capturing frame 115/707 (3 workers)
+  ████████░░░░░░░░░░░░░░░░░  33%  Capturing frame 129/707 (3 workers)
+  ████████░░░░░░░░░░░░░░░░░  34%  Capturing frame 142/707 (3 workers)
+  ████████░░░░░░░░░░░░░░░░░  35%  Capturing frame 156/707 (3 workers)
+  █████████░░░░░░░░░░░░░░░░  36%  Capturing frame 168/707 (3 workers)
+  █████████░░░░░░░░░░░░░░░░  36%  Capturing frame 180/707 (3 workers)
+  █████████░░░░░░░░░░░░░░░░  37%  Capturing frame 191/707 (3 workers)
+  █████████░░░░░░░░░░░░░░░░  38%  Capturing frame 202/707 (3 workers)
+  █████████░░░░░░░░░░░░░░░░  39%  Capturing frame 214/707 (3 workers)
+  █████████░░░░░░░░░░░░░░░░  39%  Capturing frame 224/707 (3 workers)
+  ██████████░░░░░░░░░░░░░░░  40%  Capturing frame 236/707 (3 workers)
+  ██████████░░░░░░░░░░░░░░░  41%  Capturing frame 247/707 (3 workers)
+  ██████████░░░░░░░░░░░░░░░  41%  Capturing frame 259/707 (3 workers)
+  ██████████░░░░░░░░░░░░░░░  42%  Capturing frame 271/707 (3 workers)
+  ██████████░░░░░░░░░░░░░░░  43%  Capturing frame 284/707 (3 workers)
+  ███████████░░░░░░░░░░░░░░  44%  Capturing frame 298/707 (3 workers)
+  ███████████░░░░░░░░░░░░░░  45%  Capturing frame 313/707 (3 workers)
+  ███████████░░░░░░░░░░░░░░  45%  Capturing frame 322/707 (3 workers)
+  ███████████░░░░░░░░░░░░░░  46%  Capturing frame 335/707 (3 workers)
+  ███████████░░░░░░░░░░░░░░  47%  Capturing frame 347/707 (3 workers)
+  ████████████░░░░░░░░░░░░░  48%  Capturing frame 359/707 (3 workers)
+  ████████████░░░░░░░░░░░░░  49%  Capturing frame 372/707 (3 workers)
+  ████████████░░░░░░░░░░░░░  49%  Capturing frame 381/707 (3 workers)
+  ████████████░░░░░░░░░░░░░  50%  Capturing frame 392/707 (3 workers)
+  ████████████░░░░░░░░░░░░░  51%  Capturing frame 402/707 (3 workers)
+  ████████████░░░░░░░░░░░░░  51%  Capturing frame 414/707 (3 workers)
+  █████████████░░░░░░░░░░░░  52%  Capturing frame 426/707 (3 workers)
+  █████████████░░░░░░░░░░░░  53%  Capturing frame 437/707 (3 workers)
+  █████████████░░░░░░░░░░░░  54%  Capturing frame 451/707 (3 workers)
+  █████████████░░░░░░░░░░░░  54%  Capturing frame 463/707 (3 workers)
+  █████████████░░░░░░░░░░░░  55%  Capturing frame 478/707 (3 workers)
+  ██████████████░░░░░░░░░░░  56%  Capturing frame 491/707 (3 workers)
+  ██████████████░░░░░░░░░░░  57%  Capturing frame 505/707 (3 workers)
+  ██████████████░░░░░░░░░░░  58%  Capturing frame 517/707 (3 workers)
+  ██████████████░░░░░░░░░░░  59%  Capturing frame 528/707 (3 workers)
+  ██████████████░░░░░░░░░░░  59%  Capturing frame 540/707 (3 workers)
+  ███████████████░░░░░░░░░░  60%  Capturing frame 553/707 (3 workers)
+  ███████████████░░░░░░░░░░  61%  Capturing frame 565/707 (3 workers)
+  ███████████████░░░░░░░░░░  62%  Capturing frame 577/707 (3 workers)
+  ███████████████░░░░░░░░░░  63%  Capturing frame 590/707 (3 workers)
+  ███████████████░░░░░░░░░░  63%  Capturing frame 602/707 (3 workers)
+  ████████████████░░░░░░░░░  64%  Capturing frame 614/707 (3 workers)
+  ████████████████░░░░░░░░░  65%  Capturing frame 626/707 (3 workers)
+  ████████████████░░░░░░░░░  66%  Capturing frame 639/707 (3 workers)
+  ████████████████░░░░░░░░░  66%  Capturing frame 652/707 (3 workers)
+  ████████████████░░░░░░░░░  67%  Capturing frame 665/707 (3 workers)
+  █████████████████░░░░░░░░  68%  Capturing frame 678/707 (3 workers)
+  █████████████████░░░░░░░░  69%  Capturing frame 691/707 (3 workers)
+  █████████████████░░░░░░░░  70%  Capturing frame 701/707 (3 workers)
+  █████████████████░░░░░░░░  70%  Capturing frame 707/707 (3 workers)
+[INFO] [Render:trace] {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","phase":"capture_disk","status":"end","elapsedMs":22688,"durationMs":16728,"stagePhase":"capturing","needsAlpha":false,"workerCount":3,"forceScreenshot":false,"totalFrames":707,"framesCompleted":707,"captureMode":"screenshot","captureOperation":"encode"}
+[INFO] [Render:trace] {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","phase":"encode","status":"start","elapsedMs":22691,"stagePhase":"capturing","hasAudio":false,"isPngSequence":false,"isGif":false,"chunkedEncode":false,"workerCount":3,"forceScreenshot":false,"totalFrames":707,"framesCompleted":707,"captureMode":"screenshot","captureOperation":"encode"}
+  ██████████████████░░░░░░░  75%  Encoding video
+[INFO] [Render:trace] {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","phase":"encode","status":"checkpoint","elapsedMs":52693,"message":"stage still running","stagePhase":"capturing","hasAudio":false,"isPngSequence":false,"isGif":false,"chunkedEncode":false,"workerCount":3,"forceScreenshot":false,"totalFrames":707,"framesCompleted":707,"captureMode":"screenshot","captureOperation":"encode","heartbeatIndex":1,"stageElapsedMs":30002}
+[INFO] [Render:trace] {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","phase":"encode","status":"end","elapsedMs":57480,"durationMs":34789,"stagePhase":"capturing","hasAudio":false,"isPngSequence":false,"isGif":false,"chunkedEncode":false,"workerCount":3,"forceScreenshot":false,"totalFrames":707,"framesCompleted":707,"captureMode":"screenshot","captureOperation":"encode"}
+[INFO] [Render:trace] {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","phase":"assemble","status":"start","elapsedMs":57483,"stagePhase":"capturing","hasAudio":false,"workerCount":3,"forceScreenshot":false,"totalFrames":707,"framesCompleted":707,"captureMode":"screenshot","captureOperation":"encode"}
+  ██████████████████████░░░  90%  Assembling final video
+[INFO] [Render:trace] {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","phase":"assemble","status":"end","elapsedMs":57617,"durationMs":133,"stagePhase":"capturing","hasAudio":false,"workerCount":3,"forceScreenshot":false,"totalFrames":707,"framesCompleted":707,"captureMode":"screenshot","captureOperation":"encode"}
+[INFO] [Render:trace] {"renderJobId":"7253b55e-3ff2-4c21-967b-a7184ec20b92","phase":"pipeline","status":"checkpoint","elapsedMs":57712,"message":"artifact validated","totalElapsedMs":57704}
+  █████████████████████████  100%  Render complete
+
+◇  /Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/010-margarita-salt/out/video.mp4
+   19.5 MB · 23.6s video · rendered in 57.8s
+   screenshot capture · hardware gpu · compile 5.3s · extract 0.0s · audio 0.0s · probe 2.2s · setup 0.6s · capture 16.7s · encode 34.8s · assemble 0.1s
+$ python3 /Users/aboshifb/Desktop/Personal/Projects/elixiary-social/.claude/skills/elixiarysocial-ops/scripts/mix.py /Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/010-margarita-salt/out --root /Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/010-margarita-salt
+/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/010-margarita-salt/out/final.mp4 ['I:         -14.0 LUFS', 'LRA:         3.3 LU']
+gates for /Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/010-margarita-salt/out/final.mp4
+gate             result numbers
+D1_format        PASS   {"problems": [], "size": "1080x1920", "fps": 30.0, "codec": "h264", "profile": "High", "pix_fmt": "yuv420p", "color(prim,trc,matrix,range)": ["bt709", "bt709", "bt709", "tv"], "video_mbps": 6.94, "audio": ["aac", "48000", "257001"], "fastst
+D3_decode        PASS   {"errors": ""}
+P0_length        PASS   {"duration_s": 23.567, "expected_s": 23.55}
+D7_dark_frames   PASS   {"frames": 707, "min_yavg": 89.72, "dark_at_s": [], "dark_count": 0}
+S1_loudness      PASS   {"lufs": -14.0}
+S2_true_peak     PASS   {"dbtp": -1.9}
+S5_silence       PASS   {"silences": [], "not_designed": []}
+ALL PASS

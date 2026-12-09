@@ -1,0 +1,10 @@
+[energetic, challenging] Guess the cocktail from its ingredients.
+[quiz-host] Number one: vodka, tomato juice and hot sauce.
+[reveal, upbeat] It's a Bloody Mary.
+[quiz-host] Number two: rum, lime and fresh mint.
+[easy] That's a Mojito.
+[quiz-host] Number three: whiskey, lemon juice and sugar.
+[reveal] It's a Whiskey Sour.
+[lowers voice, mischievous] But number four is a trap: rum, lime and sugar.
+[gotcha, laughs softly] It's a Daiquiri, the Mojito without the mint and soda.
+[warm, impressed] If you got all four, you'd pass a bartender's test.

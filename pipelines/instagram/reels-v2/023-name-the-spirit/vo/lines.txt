@@ -1,0 +1,11 @@
+s01|Only bartenders can name these four spirits.
+s02|Each one starts as a plant.
+s03|Number one: a spiky blue plant with a giant heart.
+s04|Tequila: only blue agave can make it.
+s05|Number two: a tall grass, full of sweet juice.
+s06|Rum: it's made from sugarcane juice or molasses.
+s07|Number three: a bunch of white grapes.
+s08|Brandy: Cognac is distilled white wine.
+s09|But number four is a trap: juniper berries.
+s10|Gin? Close, but gin isn't made from juniper: it's a plain spirit, flavoured with the berries.
+s11|If you caught the trap, you're a real bartender.

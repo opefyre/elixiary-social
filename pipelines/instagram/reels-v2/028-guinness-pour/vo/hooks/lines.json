@@ -1,0 +1,56 @@
+[
+ {
+  "id": "h1",
+  "text": "Why does a Guinness take two minutes to pour?",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ },
+ {
+  "id": "h2",
+  "text": "A Guinness takes two minutes to pour.",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ },
+ {
+  "id": "h3",
+  "text": "Never rush a pint of Guinness.",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ },
+ {
+  "id": "h4",
+  "text": "Every Guinness needs two whole minutes.",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ },
+ {
+  "id": "h5",
+  "text": "Why wait two minutes for a Guinness?",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ },
+ {
+  "id": "h6",
+  "text": "Guinness is poured twice, on purpose.",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ }
+]

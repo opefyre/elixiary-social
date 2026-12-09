@@ -1,0 +1,233 @@
+[
+ {
+  "line": "c01",
+  "file": "vo/c01.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -23.7 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 2.925,
+  "onset": 0.39,
+  "offset": 2.17,
+  "pauses": [],
+  "head_db": -108.1,
+  "tail_db": -102.7,
+  "peak_dbfs": -6.73,
+  "rms_db": -23.7,
+  "text": "Never order whisky \"straight up\".",
+  "wps": 2.81
+ },
+ {
+  "line": "c02",
+  "file": "vo/c02.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.5 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 4.225,
+  "onset": 0.28,
+  "offset": 3.39,
+  "pauses": [
+   [
+    1.14,
+    0.25
+   ]
+  ],
+  "head_db": -108.1,
+  "tail_db": -109.8,
+  "peak_dbfs": -6.32,
+  "rms_db": -24.5,
+  "text": "At two bars, it can get you two different drinks.",
+  "wps": 3.22
+ },
+ {
+  "line": "c03",
+  "file": "vo/c03.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -23.8 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 4.95,
+  "onset": 0.3,
+  "offset": 4.15,
+  "pauses": [
+   [
+    1.91,
+    0.36
+   ]
+  ],
+  "head_db": -108.6,
+  "tail_db": -111.1,
+  "peak_dbfs": -5.19,
+  "rms_db": -23.8,
+  "text": "One bartender hears \"neat\": poured from the bottle, room temperature.",
+  "wps": 2.6
+ },
+ {
+  "line": "c04",
+  "file": "vo/c04.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.8 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 4.4,
+  "onset": 0.28,
+  "offset": 3.61,
+  "pauses": [
+   [
+    1.3,
+    0.33
+   ]
+  ],
+  "head_db": -110.1,
+  "tail_db": -111.1,
+  "peak_dbfs": -6.46,
+  "rms_db": -24.8,
+  "text": "The other hears \"up\": chilled with ice, served with no ice.",
+  "wps": 3.3
+ },
+ {
+  "line": "c05",
+  "file": "vo/c05.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.6 dB RMS (target -16.5 +-1.5)",
+   "V6 pace 3.63 words/s"
+  ],
+  "dur": 4.175,
+  "onset": 0.28,
+  "offset": 3.31,
+  "pauses": [],
+  "head_db": -108.6,
+  "tail_db": -111.1,
+  "peak_dbfs": -5.29,
+  "rms_db": -24.6,
+  "text": "If you want ice in your glass, say \"on the rocks\".",
+  "wps": 3.63
+ },
+ {
+  "line": "c06",
+  "file": "vo/c06.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.6 dB RMS (target -16.5 +-1.5)",
+   "V6 pace 3.53 words/s"
+  ],
+  "dur": 4.05,
+  "onset": 0.35,
+  "offset": 3.18,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -111.1,
+  "peak_dbfs": -7.06,
+  "rms_db": -24.6,
+  "text": "So skip \"straight up\" and ask for one of these:",
+  "wps": 3.53
+ },
+ {
+  "line": "c07",
+  "file": "vo/c07.wav",
+  "fail": [
+   "V2 2 pauses for 1 clause breaks: [(0.68, 0.35), (1.23, 0.41)]"
+  ],
+  "warn": [
+   "V5 level -25.2 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 3.425,
+  "onset": 0.26,
+  "offset": 2.73,
+  "pauses": [
+   [
+    0.68,
+    0.35
+   ],
+   [
+    1.23,
+    0.41
+   ]
+  ],
+  "head_db": -108.1,
+  "tail_db": -100.5,
+  "peak_dbfs": -4.87,
+  "rms_db": -25.2,
+  "text": "neat, up or on the rocks.",
+  "wps": 2.43
+ },
+ {
+  "line": "c08",
+  "file": "vo/c08.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.0 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 3.3,
+  "onset": 0.4,
+  "offset": 2.47,
+  "pauses": [],
+  "head_db": -108.1,
+  "tail_db": -102.9,
+  "peak_dbfs": -7.18,
+  "rms_db": -24.0,
+  "text": "Save this for your next bar order.",
+  "wps": 3.38
+ },
+ {
+  "line": "master",
+  "file": "vo/master.wav",
+  "fail": [],
+  "warn": [
+   "V2 pauses [(2.98, 0.25), (5.22, 0.34), (7.18, 0.36), (9.42, 0.39), (10.83, 0.33), (13.14, 0.33), (16.5, 0.43), (20.3, 0.35), (20.85, 0.41), (22.35, 0.44)] (no text given to judge them)",
+   "V5 level -23.6 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 26.24,
+  "onset": 0.1,
+  "offset": 24.85,
+  "pauses": [
+   [
+    2.98,
+    0.25
+   ],
+   [
+    5.22,
+    0.34
+   ],
+   [
+    7.18,
+    0.36
+   ],
+   [
+    9.42,
+    0.39
+   ],
+   [
+    10.83,
+    0.33
+   ],
+   [
+    13.14,
+    0.33
+   ],
+   [
+    16.5,
+    0.43
+   ],
+   [
+    20.3,
+    0.35
+   ],
+   [
+    20.85,
+    0.41
+   ],
+   [
+    22.35,
+    0.44
+   ]
+  ],
+  "head_db": -88.5,
+  "tail_db": -180.0,
+  "peak_dbfs": -4.87,
+  "rms_db": -23.6,
+  "text": ""
+ }
+]

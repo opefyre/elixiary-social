@@ -1,0 +1,17 @@
+<style>
+  @font-face { font-family: "Archivo"; src: url("assets/Archivo.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: block; }
+  :root { --bg:#F2EFE8;--fg:#121212;--hot:#E1251B;--line:#121212;--lw:10px;--campari:#E1251B;--vermouth:#5A1A14;--gin:#DDE6EA;--soda:#FFFFFF;--bubble:#121212;--paper:#F2EFE8;--badge:#F2EFE8;--srcbg:#121212;--srcfg:#F2EFE8; }
+  .cap{font-family:Archivo;font-weight:900;font-stretch:80%;text-transform:uppercase;letter-spacing:-.02em;line-height:.92;color:var(--fg)}
+  .cap .w{background:var(--bg);padding:0 .12em}
+  .tag{font-family:Archivo;font-weight:800;font-stretch:85%;text-transform:uppercase;background:var(--fg);color:var(--bg);padding:8px 20px}
+  .tag.hot{background:var(--hot)} .tag.year{background:none;color:var(--fg);padding:0}
+  .tag.url,.tag.center{background:none;color:var(--fg);padding:0}
+  .ratio .w{color:var(--hot)} #story .plate img,.clipv{filter:grayscale(1) contrast(1.15)}
+</style>
+<script>
+  window.THEME = {"plates": {"count": "assets/img-swiss-count.png", "bar": "assets/img-swiss-bar.png", "hero": "assets/img-swiss-hero.png"}, "frames": {"count": [[540, 1000, 1.0], [600, 900, 1.35], [420, 1150, 1.25]], "bar": [[540, 1000, 1.0], [640, 900, 1.3], [540, 1250, 1.15], [640, 800, 1.5]], "hero": [[540, 1000, 1.0], [540, 1050, 1.2]]}, "camEase": "power2.inOut", "style": "slam", "drops": {"x": 800, "y": 1080, "s": 0.7}, "clips": [{"id": "v-bar", "file": "swiss-bar.mp4", "keys": ["bar"], "start": 20.02, "dur": 5.04, "frames": [[540, 1000, 1.0], [600, 900, 1.3], [540, 1100, 1.12], [540, 1100, 1.12]]}]};
+</script>
+<!--story--><video id="v-bar" class="clip clipv" src="assets/clip-swiss-bar.mp4" data-start="20.02" data-duration="5.04" muted playsinline></video>
+<!--body-->
+  
+  <div id="grain" style="position:absolute;inset:-40px;opacity:0.08;background-image:url(assets/grain.png);mix-blend-mode:multiply;z-index:40"></div>

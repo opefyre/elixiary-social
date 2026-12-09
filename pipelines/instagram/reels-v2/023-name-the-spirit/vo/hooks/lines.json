@@ -1,0 +1,50 @@
+[
+ {
+  "id": "h1",
+  "text": "Only bartenders can name these four spirits.",
+  "preset": "intrigued",
+  "speed": 1.22,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "h2",
+  "text": "Only bartenders can name these spirits.",
+  "preset": "intrigued",
+  "speed": 1.22,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "h3",
+  "text": "Name the spirit from its plant.",
+  "preset": "intrigued",
+  "speed": 1.22,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "h4",
+  "text": "Only bartenders can match these plants.",
+  "preset": "intrigued",
+  "speed": 1.22,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "h5",
+  "text": "Which spirit comes from this plant?",
+  "preset": "intrigued",
+  "speed": 1.22,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "h6",
+  "text": "Name the spirit each plant becomes.",
+  "preset": "intrigued",
+  "speed": 1.22,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ }
+]

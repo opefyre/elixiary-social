@@ -1,0 +1,28 @@
+{
+ "audio": "pipelines/instagram/reels-v2/009-first-cocktail/out/final.mp4",
+ "model": "small.en",
+ "ref_words": 89,
+ "errors": 4,
+ "wer": 0.0449,
+ "max_wer": 0.06,
+ "differences": [
+  [
+   "whiskey",
+   "whisky"
+  ],
+  [
+   "whiskey",
+   "whisky"
+  ],
+  [
+   "absinthe",
+   "absolut"
+  ],
+  [
+   "whiskey",
+   "whisky"
+  ]
+ ],
+ "heard": "The Old Fashioned is the oldest cocktail on Earth. It has four ingredients, and its name tells you how it's made. A newspaper listed all four in 1806 \u2013 spirits, sugar, water and bitters \u2013 made with whisky. It was called a whisky cocktail, but bartenders started making it fancier, with orange, liqueur and absolut. So drinkers who wanted the plain, one asked for it the old way. They ordered an old-fashioned whisky cocktail. That's how the old-fashioned got its name. Send this to a friend who orders one.",
+ "pass": true
+}

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "c01",
+  "text": "Got anything with vodka, beer... and Jägermeister?",
+  "voice": "ElevenLabs Jessica r1KmysJdVYZjJCm4mL3b",
+  "speaker": "Customer 1"
+ },
+ {
+  "id": "m01",
+  "text": "...Say less.",
+  "voice": "ElevenLabs Daniel onwK4e9ZLuTAKqWW03F9",
+  "speaker": "Marlow"
+ },
+ {
+  "id": "c02",
+  "text": "...okay, that's good.",
+  "voice": "ElevenLabs Jessica r1KmysJdVYZjJCm4mL3b",
+  "speaker": "Customer 1"
+ },
+ {
+  "id": "c03",
+  "text": "Peach. And carrot.",
+  "voice": "ElevenLabs Callum N2lVS1w4EtoT3dr4eOWO",
+  "speaker": "Customer 2"
+ },
+ {
+  "id": "m02",
+  "text": "Say less.",
+  "voice": "ElevenLabs Daniel onwK4e9ZLuTAKqWW03F9",
+  "speaker": "Marlow"
+ },
+ {
+  "id": "m03",
+  "text": "Every one of them ordered with one comment on our reel.",
+  "voice": "ElevenLabs Daniel onwK4e9ZLuTAKqWW03F9",
+  "speaker": "Marlow"
+ },
+ {
+  "id": "m04",
+  "text": "Now they've got a drink with their name, and a seat here.",
+  "voice": "ElevenLabs Daniel onwK4e9ZLuTAKqWW03F9",
+  "speaker": "Marlow"
+ },
+ {
+  "id": "m05",
+  "text": "Most votes on Sunday wears the crown.",
+  "voice": "ElevenLabs Daniel onwK4e9ZLuTAKqWW03F9",
+  "speaker": "Marlow"
+ },
+ {
+  "id": "m06",
+  "text": "So. What are you having?",
+  "voice": "ElevenLabs Daniel onwK4e9ZLuTAKqWW03F9",
+  "speaker": "Marlow"
+ },
+ {
+  "id": "m07",
+  "text": "Comment yours, and I'll make you a recipe with your name, in our virtual bar.",
+  "voice": "ElevenLabs Daniel onwK4e9ZLuTAKqWW03F9",
+  "speaker": "Marlow"
+ }
+]

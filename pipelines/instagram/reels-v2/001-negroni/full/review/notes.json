@@ -1,0 +1,54 @@
+{
+ "swiss": {
+  "see": "Black-and-white photographs, type that slams in on Emma's words, red as the only colour. The bartender actually pours the gin (a real clip), and the drawn diagrams use the same hard grid.",
+  "made": "Free photos, one Kling clip, code-drawn diagrams and kinetic type (HyperFrames)",
+  "issue": "The generated bottle label was misspelled; it is covered with a plain black band."
+ },
+ "botanical": {
+  "see": "Engraved watercolour plates: the gentleman by the Ponte Vecchio, then the bartender who gently pours the gin (a clip that keeps the engraving look). Italic captions ink in softly; diagrams drawn in the same fine line.",
+  "made": "Free engraved plates, one Kling clip, code-drawn diagrams, HyperFrames",
+  "issue": "The generated bottle label had a misspelled brand; it is covered with a plain red band (you may spot the patch on the left bottle)."
+ },
+ "iso": {
+  "see": "A tiny Florentine cafe on a floating tile, then a miniature bartender who really pours the gin. Diagrams in the same clean pastel system.",
+  "made": "Free isometric plates, one Kling clip, HyperFrames"
+ },
+ "claymation": {
+  "see": "A plasticine world on twos: the clay gentleman sips and twirls his moustache, the clay bartender pours the gin. Words squash in like clay.",
+  "made": "Free clay stills, two Kling clips stepped to 12 fps, HyperFrames",
+  "issue": "The background chalkboard and the hook's letter carry generated squiggles; framing keeps them mostly out of view."
+ },
+ "clay3d": {
+  "see": "Soft pastel 3D: the Blender-made opening (letter, real-glass Negroni, three bottles), then a soft clay gentleman who sips his drink, the clay bartender, and the Blender glass for today's recipe.",
+  "made": "Blender (Cycles) opening and recipe shot, free soft-3D stills, one Kling clip, HyperFrames"
+ },
+ "collage": {
+  "see": "Magazine collage: halftone photo cut-outs on torn paper, every word a separate scrap of paper, everything moving on twos like paper animation.",
+  "made": "Free collage plates, HyperFrames",
+  "issue": "Two collage plates had generated header text and a misspelled label; both were cleaned before use."
+ },
+ "flat": {
+  "see": "Clean flat-vector explainer: night Florence, iris transitions, the bartender pours, springy type and a red disc burst on the 20.",
+  "made": "Free vector-style plates, one Kling clip (first 3 s used), HyperFrames"
+ },
+ "cutpaper": {
+  "see": "A paper shadow box that turns a few degrees as the camera moves; the paper bartender pours (a clip stepped to 12 fps like paper stop-motion); words are paper tabs that pop up like a pop-up book.",
+  "made": "Free paper-diorama plates, one Kling clip, HyperFrames"
+ },
+ "poster": {
+  "see": "A 1920s Cappiello-style aperitivo poster: the gentleman really leaps and the bartender juggles three bottles (two clips); poster lettering is pasted in with a red second-pass shadow.",
+  "made": "Free poster plates, two Kling clips, HyperFrames"
+ },
+ "riso": {
+  "see": "Two-ink risograph zine: pink and blue overprints that land out of register and snap into place; each cut is a paper-feed jolt.",
+  "made": "Free riso plates, HyperFrames"
+ },
+ "neon": {
+  "see": "Neon tubes on a wet brick wall at night: every word buzzes on like its own tube, the diagrams glow, light rain falls.",
+  "made": "Free night plates, HyperFrames"
+ },
+ "papercraft": {
+  "see": "Low-poly folded-card models on a cutting mat: the paper gentleman tips his bowler and raises a toast (a clip), then paper bottles and glass; words are folded card tents that open on their crease.",
+  "made": "Free papercraft plates, one Kling clip, HyperFrames"
+ }
+}

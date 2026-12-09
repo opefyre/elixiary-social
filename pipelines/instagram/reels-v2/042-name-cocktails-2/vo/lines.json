@@ -1,0 +1,84 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all four cocktails.",
+  "preset": "intrigued",
+  "speed": 1.22,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s02",
+  "text": "Number one is bright orange in a wine glass, with an orange slice.",
+  "preset": "neutral",
+  "speed": 1.02,
+  "pitch_st": 0.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s03",
+  "text": "It's an Aperol Spritz.",
+  "tts": "It's an [Aperol](/ˈɑːpəɹɒl/) Spritz.",
+  "preset": "satisfied",
+  "speed": 0.92,
+  "pitch_st": 0.5,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s04",
+  "text": "Number two is dark coffee with three beans on top.",
+  "preset": "neutral",
+  "speed": 1.0,
+  "pitch_st": 0.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s05",
+  "text": "That's an Espresso Martini.",
+  "preset": "satisfied",
+  "speed": 0.92,
+  "pitch_st": 0.5,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s06",
+  "text": "Number three is creamy white, with pineapple and a cherry.",
+  "preset": "neutral",
+  "speed": 1.0,
+  "pitch_st": 0.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s07",
+  "text": "That's a Piña Colada.",
+  "tts": "That's a [Piña](/pˈinjə/) Colada.",
+  "preset": "satisfied",
+  "speed": 0.9,
+  "pitch_st": 0.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s08",
+  "text": "But number four is hard: rum and lime on crushed ice, with mint and a pineapple spear.",
+  "preset": "tense",
+  "speed": 0.97,
+  "pitch_st": -0.5,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s09",
+  "text": "It's a Mai Tai, and the real one has no pineapple juice.",
+  "preset": "warm",
+  "speed": 0.86,
+  "pitch_st": -5.5,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s10",
+  "text": "If you got all four, you could work behind a bar.",
+  "preset": "warm",
+  "speed": 0.92,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ }
+]

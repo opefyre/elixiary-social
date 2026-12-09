@@ -1,0 +1,72 @@
+[
+ {
+  "id": "b01",
+  "text": "Gin is vodka with a tree in it.",
+  "preset": "intrigued",
+  "speed": 0.95
+ },
+ {
+  "id": "b02",
+  "text": "Both start as the same spirit: clear and almost tasteless.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": -1.0
+ },
+ {
+  "id": "b03",
+  "text": "Bottle it as it is, and that's vodka.",
+  "preset": "neutral",
+  "speed": 0.85
+ },
+ {
+  "id": "b04",
+  "text": "To make gin, you add plants to it.",
+  "preset": "neutral",
+  "speed": 0.8
+ },
+ {
+  "id": "b05",
+  "text": "Makers choose which ones, but by law, one must taste strongest: juniper.",
+  "preset": "neutral",
+  "speed": 0.86,
+  "pitch_st": 1.0
+ },
+ {
+  "id": "b06",
+  "text": "It's an evergreen tree.",
+  "preset": "neutral",
+  "speed": 0.88,
+  "pitch_st": -1.0
+ },
+ {
+  "id": "b07",
+  "text": "Its blue berries are tiny cones.",
+  "preset": "surprised",
+  "speed": 0.88
+ },
+ {
+  "id": "b08",
+  "text": "Crush one, and it smells like a pine forest.",
+  "preset": "neutral",
+  "speed": 0.86
+ },
+ {
+  "id": "b09",
+  "text": "That's the taste of every gin.",
+  "preset": "satisfied",
+  "speed": 0.8
+ },
+ {
+  "id": "b10",
+  "text": "So yes, gin is flavoured vodka: flavoured with a tree.",
+  "preset": "neutral",
+  "speed": 0.9,
+  "pitch_st": 1.0
+ },
+ {
+  "id": "b11",
+  "text": "Love it or hate it? Tell the Elixiary app, and it builds your drink.",
+  "preset": "warm",
+  "speed": 0.86
+ }
+]

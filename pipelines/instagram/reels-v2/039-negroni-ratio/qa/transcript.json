@@ -1,0 +1,11 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 62,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "Stop overthinking your Negroni. Three bottles and the same pour from each. Gin, Campari, and sweet vermouth, one part of each. But skip the recipe card. You only need one side of a jigger. Fill it with gin, then Campari, then sweet vermouth, straight into a glass of ice. A short stir, an orange peel and it's one, one, one every time.",
+ "pass": true
+}

@@ -1,0 +1,11 @@
+[
+ {
+  "id": "s02",
+  "text": "It has four ingredients, and its name tells you how it's made.",
+  "preset": "curious",
+  "speed": 0.88,
+  "voice": "bm_lewis",
+  "donor": "am_michael",
+  "pitch_st": 1.0
+ }
+]

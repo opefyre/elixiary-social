@@ -1,0 +1,20 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 63,
+ "errors": 2,
+ "wer": 0.0317,
+ "max_wer": 0.06,
+ "differences": [
+  [
+   "whiskey",
+   "whisky"
+  ],
+  [
+   "whiskey",
+   "whisky"
+  ]
+ ],
+ "heard": "Never skip the bitters in an old-fashioned. Take them out and you're drinking sweet whisky. Bitters are herbs and spices soaked in strong alcohol, so they're highly concentrated. But you only add a few dashes the way you salt food. That bitterness cuts the sugar and pulls the flavours together. Whisky, sugar, water, ice and a few dashes. That's an old-fashioned.",
+ "pass": true
+}

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "h1",
+  "text": "Only bartenders sort these four cocktails.",
+  "preset": "intrigued",
+  "speed": 1.2,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "h2",
+  "text": "Name the family of these four cocktails.",
+  "preset": "intrigued",
+  "speed": 1.2,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "h3",
+  "text": "Is a Manhattan a sour? Name the family.",
+  "preset": "intrigued",
+  "speed": 1.2,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "h4",
+  "text": "Margarita, Manhattan: same family or not?",
+  "preset": "intrigued",
+  "speed": 1.25,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "h5",
+  "text": "Margarita or Manhattan: which is a sour?",
+  "preset": "intrigued",
+  "speed": 1.25,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "h6",
+  "text": "Sour, highball or spirit-forward? Guess.",
+  "preset": "intrigued",
+  "speed": 1.25,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ }
+]

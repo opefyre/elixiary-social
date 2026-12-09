@@ -1,0 +1,6 @@
+s01|Do you want a unique cocktail with your name on it?
+s02|Comment the ingredients you love, like gin and vermouth.
+s03|We'll make a real recipe around them,
+s04|name it after you,
+s05|publish it, and send you the link.
+s06|What would be in yours?

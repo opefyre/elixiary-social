@@ -1,0 +1,38 @@
+[
+ {
+  "id": "k1",
+  "text": "The Old Fashioned was the first cocktail.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael",
+  "pitch_st": 0.5
+ },
+ {
+  "id": "k2",
+  "text": "Old Fashioned: the world's first cocktail.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael",
+  "pitch_st": 0.5
+ },
+ {
+  "id": "k3",
+  "text": "The Old Fashioned is history's first cocktail.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael",
+  "pitch_st": 0.5
+ },
+ {
+  "id": "k4",
+  "text": "The Old Fashioned is the first cocktail ever.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael",
+  "pitch_st": 0.5
+ }
+]

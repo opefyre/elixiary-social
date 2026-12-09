@@ -1,0 +1,58 @@
+[
+ {
+  "id": "s01",
+  "text": "Never make rum punch unless you use this method.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "s02",
+  "text": "Mix one part lime, two parts sugar syrup, three parts rum, four parts water.",
+  "preset": "neutral",
+  "speed": 0.88,
+  "pitch_st": 0.5,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "s03",
+  "text": "It's how Barbados makes it, and it works at any size.",
+  "preset": "neutral",
+  "speed": 0.9,
+  "pitch_st": 0.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "s04",
+  "text": "But for fifteen guests, make each part a cup.",
+  "preset": "surprised",
+  "speed": 0.9,
+  "pitch_st": 0.5,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "s05",
+  "text": "That's about eight limes and one bottle of rum.",
+  "preset": "neutral",
+  "speed": 0.9,
+  "pitch_st": 0.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "s06",
+  "text": "Ten cups in all: nearly two drinks each.",
+  "preset": "warm",
+  "speed": 0.88,
+  "pitch_st": -1.5,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "s07",
+  "text": "Pour it over one ice block: cubes water it down.",
+  "preset": "warm",
+  "speed": 0.95,
+  "pitch_st": 0.0,
+  "voice": "bf_emma"
+ }
+]

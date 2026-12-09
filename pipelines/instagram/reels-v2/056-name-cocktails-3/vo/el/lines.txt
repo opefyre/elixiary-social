@@ -1,0 +1,11 @@
+[confident, playful] Only a real bartender names all four of these cocktails.
+[curious] Number one: pink, in a martini glass, with a twist of orange.
+[satisfied] It's a Cosmopolitan.
+[curious] Number two: orange on top, red at the bottom, like a sunrise.
+[satisfied] That's a Tequila Sunrise.
+[curious] Number three: a short glass, one big ice cube and an orange peel.
+[satisfied] It's an Old Fashioned.
+[sly] But number four is a trap: tequila, lime and a salt rim, in a tall glass.
+[triumphant] Not a Margarita. It's a Paloma, topped with grapefruit soda.
+[warm] If you got all four, you could work behind a bar.
+[warm] Cheers.

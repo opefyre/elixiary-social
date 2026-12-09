@@ -1,0 +1,16 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 95,
+ "errors": 2,
+ "wer": 0.0211,
+ "max_wer": 0.06,
+ "differences": [
+  [
+   "blue berries",
+   "blueberries"
+  ]
+ ],
+ "heard": "Gin is vodka with a tree in it. Both start as the same spirit. Clear and almost tasteless. Bottle it as it is and that's vodka. To make gin, you add plants to it. Makers choose which ones but by law one must taste strongest. Juniper. It's an evergreen tree. Its blueberries are tiny cones. Crush one and it smells like a pine forest. That's the taste of every gin. So yes, gin is flavoured vodka. Flavoured with a tree. Love it or hate it. Tell the Elixiary app and it builds your drink.",
+ "pass": true
+}

@@ -1,0 +1,39 @@
+{
+ "pos_max_ms": [
+  1.94,
+  3.17
+ ],
+ "aim_max_ms": [
+  2.32,
+  2.97
+ ],
+ "turn_max_dps": [
+  26.9,
+  22.77
+ ],
+ "limits": [
+  5.82,
+  5.6,
+  56.9
+ ],
+ "cuts_s": [
+  18.8,
+  20.366666666666667
+ ],
+ "tail_logged": true,
+ "speed_pass": true,
+ "clearance": {
+  "frames": 692,
+  "nearest_person_m": [
+   1.11,
+   20.166666666666668
+  ],
+  "nearest_furniture_m": [
+   0.39,
+   21.133333333333333
+  ],
+  "frames_inside_furniture": 0,
+  "inside_at_s": []
+ },
+ "clearance_pass": true
+}

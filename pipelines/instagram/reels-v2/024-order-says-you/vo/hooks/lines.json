@@ -1,0 +1,8 @@
+[
+ {"id":"h1","text":"Your cocktail order says who you are.","preset":"playful","speed":1.1,"pitch_st":1.5,"voice":"bf_isabella"},
+ {"id":"h2","text":"Your go-to cocktail is a personality test.","preset":"playful","speed":1.1,"pitch_st":1.5,"voice":"bf_isabella"},
+ {"id":"h3","text":"Spritz, Negroni or Margarita? It's your personality.","preset":"intrigued","speed":1.1,"pitch_st":1.5,"voice":"bf_isabella"},
+ {"id":"h4","text":"Your drink order is exposing you.","preset":"intrigued","speed":1.1,"pitch_st":1.5,"voice":"bf_isabella"},
+ {"id":"h5","text":"Five cocktails, five kinds of people.","preset":"intrigued","speed":1.1,"pitch_st":1.5,"voice":"bf_isabella"},
+ {"id":"h6","text":"Spritz or Negroni? It says who you are.","preset":"intrigued","speed":1.1,"pitch_st":1.5,"voice":"bf_isabella"}
+]

@@ -1,0 +1,16 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 91,
+ "errors": 1,
+ "wer": 0.011,
+ "max_wer": 0.06,
+ "differences": [
+  [
+   "",
+   "to"
+  ]
+ ],
+ "heard": "Bond's shaken martini is wrong. The official recipe says stir it for one reason. Shaking fills a drink with tiny air bubbles. It turns cloudy and frothy. Fine for a daiquiri. Its lime juice is cloudy anyway. But a martini is only gin and vermouth, both clear. Stirring adds no air so it stays clear. To the rule, look at what goes in. If it's all clear, stir. Juice, cream or egg, shake. Bond shakes a clear drink, so his martini comes out cloudy. Every elixiary recipe tells you, stir or shake.",
+ "pass": true
+}

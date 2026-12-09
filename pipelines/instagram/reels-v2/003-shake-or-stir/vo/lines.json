@@ -1,0 +1,80 @@
+[
+ {
+  "id": "b01",
+  "text": "Bond's shaken martini is wrong.",
+  "preset": "intrigued",
+  "speed": 0.95
+ },
+ {
+  "id": "b02",
+  "text": "The official recipe says stir it, for one reason.",
+  "preset": "neutral",
+  "speed": 0.9
+ },
+ {
+  "id": "b03",
+  "text": "Shaking fills a drink with tiny air bubbles.",
+  "preset": "neutral",
+  "speed": 0.93
+ },
+ {
+  "id": "b04",
+  "text": "It turns cloudy and frothy.",
+  "preset": "neutral",
+  "speed": 0.9,
+  "pitch_st": -1.0
+ },
+ {
+  "id": "b05",
+  "text": "Fine for a daiquiri: its lime juice is cloudy anyway.",
+  "preset": "neutral",
+  "speed": 0.88,
+  "pitch_st": 1.0
+ },
+ {
+  "id": "b06",
+  "text": "But a martini is only gin and vermouth, both clear.",
+  "preset": "tense",
+  "speed": 0.84
+ },
+ {
+  "id": "b07",
+  "text": "Stirring adds no air, so it stays clear.",
+  "preset": "neutral",
+  "speed": 0.86,
+  "pitch_st": -1.0
+ },
+ {
+  "id": "b08",
+  "text": "The rule? Look at what goes in.",
+  "preset": "neutral",
+  "speed": 0.84,
+  "pitch_st": 1.0
+ },
+ {
+  "id": "b09",
+  "text": "If it's all clear, stir.",
+  "preset": "satisfied",
+  "speed": 0.8
+ },
+ {
+  "id": "b10",
+  "text": "Juice, cream or egg? Shake.",
+  "preset": "neutral",
+  "speed": 0.88,
+  "pitch_st": 1.0
+ },
+ {
+  "id": "b11",
+  "text": "Bond shakes a clear drink, so his martini comes out cloudy.",
+  "preset": "neutral",
+  "speed": 0.9,
+  "pitch_st": -1.0
+ },
+ {
+  "id": "b12",
+  "text": "Every Elixiary recipe tells you: stir or shake.",
+  "preset": "warm",
+  "speed": 0.96
+ }
+]

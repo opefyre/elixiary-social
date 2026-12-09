@@ -1,0 +1,20 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 76,
+ "errors": 2,
+ "wer": 0.0263,
+ "max_wer": 0.06,
+ "differences": [
+  [
+   "aperol",
+   "apparel"
+  ],
+  [
+   "aperol",
+   "apparel"
+  ]
+ ],
+ "heard": "Never make an apparel spritz with champagne. It all comes down to where the bubbles are made. French champagne makes its bubbles inside each bottle, then rests on the yeast for over a year, so it tastes of bread and toast. But Italian Prosecco makes its bubbles in one big steel tank, fast, so it tastes fresh like pear and apple. That's why an apparel spritz is three parts Prosecco. Save the champagne for the toast.",
+ "pass": true
+}

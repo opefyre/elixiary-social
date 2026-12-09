@@ -1,0 +1,11 @@
+{
+ "audio": "delivery/final.mp4",
+ "model": "small.en",
+ "ref_words": 68,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "Every person in this bar got here with one comment. They told our bartender what they love, and Marlow made each of them a drink with their name on it. Now they're competing. Most votes this week wears the crown. Top of the month wins a free year of our top elixiary subscription, and their drink joins our library. This seat is still empty. So, what's in yours?",
+ "pass": true
+}

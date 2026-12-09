@@ -1,0 +1,11 @@
+[confident, playful] Only bartenders can guess these four spirits from what they're made of.
+[curious] Number one: a field of corn.
+[satisfied] Bourbon: by law, at least half of it is corn.
+[curious] Number two: a basket of apples.
+[satisfied] Calvados: apple brandy from Normandy.
+[curious] Number three: barley, soaked until it sprouts.
+[satisfied] Scotch malt whisky.
+[sly] But number four is a trap: a sack of potatoes.
+[surprised] Vodka? Most vodka is actually made from grain, not potatoes.
+[warm] If you caught the trap, you're a real bartender.
+[warm] Cheers.

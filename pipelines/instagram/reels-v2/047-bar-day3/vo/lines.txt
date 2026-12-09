@@ -1,0 +1,7 @@
+s01|{voice=af_heart,speed=0.8}This bar lives on the internet.
+s02|{voice=af_heart,speed=0.92}Everyone sitting here is a real person.
+s03|{voice=af_heart,speed=0.76}Each one left a comment on our reel.
+s04|{voice=af_heart,speed=0.76}Marlow made them a drink with their name, and gave them a seat.
+s05|{voice=af_heart,speed=0.78}Comment on this reel, and your seat shows up here.
+s06|{voice=af_heart,speed=0.9}On Sunday, the most votes wears the crown.
+s07|{voice=af_heart,speed=0.85}Your seat's still empty. What's in yours?

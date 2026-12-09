@@ -1,0 +1,264 @@
+[
+ {
+  "line": "s01",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/054-shaken-or-stirred/vo/s01.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.382,
+  "onset": 0.05,
+  "offset": 3.31,
+  "pauses": [
+   [
+    1.16,
+    0.37
+   ]
+  ],
+  "head_db": -102.7,
+  "tail_db": -71.3,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.9,
+  "text": "Shaken or stirred? Guess before the bartender does.",
+  "heard": "Shaken or stirred, guess before the bartender does!",
+  "wps": 2.45,
+  "t_speech": [
+   0.1,
+   3.36
+  ]
+ },
+ {
+  "line": "s02",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/054-shaken-or-stirred/vo/s02.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 5.213,
+  "onset": 0.03,
+  "offset": 5.11,
+  "pauses": [
+   [
+    0.58,
+    0.35
+   ],
+   [
+    4.16,
+    0.27
+   ]
+  ],
+  "head_db": -131.7,
+  "tail_db": -55.3,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.7,
+  "text": "The rule: if anything in it is cloudy, like juice or cream, it's shaken.",
+  "heard": "The rule. If anything in it is cloudy, like juice or cream, it's shaken.",
+  "wps": 2.76,
+  "t_speech": [
+   3.72,
+   8.8
+  ]
+ },
+ {
+  "line": "s03",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/054-shaken-or-stirred/vo/s03.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.173,
+  "onset": 0.04,
+  "offset": 3.08,
+  "pauses": [],
+  "head_db": -105.7,
+  "tail_db": -74.6,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.7,
+  "text": "Number one is a Margarita, with salt on the rim.",
+  "heard": "Number one is a margarita with salt on the rim.",
+  "wps": 3.29,
+  "t_speech": [
+   9.26,
+   12.3
+  ]
+ },
+ {
+  "line": "s04",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/054-shaken-or-stirred/vo/s04.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.145,
+  "onset": 0.04,
+  "offset": 2.08,
+  "pauses": [
+   [
+    0.58,
+    0.31
+   ]
+  ],
+  "head_db": -82.6,
+  "tail_db": -77.3,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.3,
+  "text": "Shaken: it has lime juice.",
+  "heard": "Shaken it has lime juice",
+  "wps": 2.45,
+  "t_speech": [
+   14.86,
+   16.9
+  ]
+ },
+ {
+  "line": "s05",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/054-shaken-or-stirred/vo/s05.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.699,
+  "onset": 0.03,
+  "offset": 2.62,
+  "pauses": [],
+  "head_db": -157.9,
+  "tail_db": -55.5,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.9,
+  "text": "Number two is a Manhattan, with a cherry.",
+  "heard": "Number 2 is a Manhattan with a Cherry",
+  "wps": 3.09,
+  "t_speech": [
+   17.36,
+   19.95
+  ]
+ },
+ {
+  "line": "s06",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/054-shaken-or-stirred/vo/s06.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.208,
+  "onset": 0.04,
+  "offset": 3.13,
+  "pauses": [
+   [
+    0.68,
+    0.29
+   ]
+  ],
+  "head_db": -125.8,
+  "tail_db": -65.7,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "Stirred: whiskey and vermouth are both clear.",
+  "heard": "Stirred. Whiskey and vermouth are both clear.",
+  "wps": 2.27,
+  "t_speech": [
+   22.51,
+   25.6
+  ]
+ },
+ {
+  "line": "s07",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/054-shaken-or-stirred/vo/s07.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.978,
+  "onset": 0.03,
+  "offset": 2.89,
+  "pauses": [],
+  "head_db": -121.4,
+  "tail_db": -56.5,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.7,
+  "text": "Number three is a Negroni, with an orange peel.",
+  "heard": "Number 3 is a Negroni with an orange peel.",
+  "wps": 3.15,
+  "t_speech": [
+   26.06,
+   28.92
+  ]
+ },
+ {
+  "line": "s08",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/054-shaken-or-stirred/vo/s08.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 4.266,
+  "onset": 0.04,
+  "offset": 4.12,
+  "pauses": [],
+  "head_db": -99.3,
+  "tail_db": -56.6,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "Stirred again: nothing cloudy in gin, Campari or vermouth.",
+  "heard": "Stir it again. Nothing cloudy in Jin, Kampari or Vermouth.",
+  "wps": 2.21,
+  "t_speech": [
+   31.51,
+   35.59
+  ]
+ },
+ {
+  "line": "s09",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/054-shaken-or-stirred/vo/s09.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.737,
+  "onset": 0.03,
+  "offset": 3.68,
+  "pauses": [
+   [
+    1.74,
+    0.36
+   ]
+  ],
+  "head_db": -111.8,
+  "tail_db": -59.8,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "But number four is a trap: an Espresso Martini.",
+  "heard": "But number four is a trap, an espresso martini.",
+  "wps": 2.47,
+  "t_speech": [
+   36.16,
+   39.81
+  ]
+ },
+ {
+  "line": "s10",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/054-shaken-or-stirred/vo/s10.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.255,
+  "onset": 0.04,
+  "offset": 2.18,
+  "pauses": [],
+  "head_db": -115.2,
+  "tail_db": -54.6,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.4,
+  "text": "Shaken, because coffee is cloudy.",
+  "heard": "Shakin' because coffee is cloudy.",
+  "wps": 2.34,
+  "t_speech": [
+   42.37,
+   44.51
+  ]
+ },
+ {
+  "line": "s11",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/054-shaken-or-stirred/vo/s11.wav",
+  "fail": [],
+  "warn": [
+   "V6 pace 3.67 words/s"
+  ],
+  "dur": 3.093,
+  "onset": 0.03,
+  "offset": 3.03,
+  "pauses": [],
+  "head_db": -139.4,
+  "tail_db": -74.6,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.7,
+  "text": "If you got all four, you'd do fine behind the bar.",
+  "heard": "If you got all four, you do fine behind the bar.",
+  "wps": 3.67,
+  "t_speech": [
+   45.08,
+   48.08
+  ]
+ }
+]

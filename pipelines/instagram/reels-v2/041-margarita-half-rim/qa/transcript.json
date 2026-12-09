@@ -1,0 +1,11 @@
+{
+ "audio": "pipelines/instagram/reels-v2/041-margarita-half-rim/out/final.mp4",
+ "model": "small.en",
+ "ref_words": 70,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "Why is a margarita salted on half the rim? Look closer. The salt sits on half the rim and only on the outside. A full rim puts salt on every single sip, but salt on the inside edge drops into the drink. So half a rim gives you the choice. A salty sip or a clean one. Wet the outer edge with lime, then roll that outside edge in salt.",
+ "pass": true
+}

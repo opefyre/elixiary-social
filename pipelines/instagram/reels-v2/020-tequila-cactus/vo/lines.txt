@@ -1,0 +1,6 @@
+s01|Stop calling tequila cactus juice.
+s02|It's blue agave: it looks like a cactus, but it's a different family.
+s03|Farmers grow it for about seven years, then cut out its heart.
+s04|Each one can weigh up to ninety kilos.
+s05|Then the heart is cooked, crushed, fermented and distilled into tequila.
+s06|So if someone calls it cactus juice, say it's roughly seven years of agave.

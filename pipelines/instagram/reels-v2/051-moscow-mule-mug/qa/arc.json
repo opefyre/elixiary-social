@@ -1,0 +1,90 @@
+{
+ "AU1_hook_onset": {
+  "first_audible_s": 0.02,
+  "pass": true
+ },
+ "AU6_ending": {
+  "tail_s": 0.2,
+  "pass": true
+ },
+ "reveal": {
+  "line": "s07",
+  "t": 21.45
+ },
+ "AU3_reveal_contrast": {
+  "median_M": -14.4,
+  "dips_at": [
+   21.2
+  ],
+  "lift_lu": 0.9,
+  "pass": true
+ },
+ "AU4_peak_position": {
+  "loudest_3s_starts_s": 21.4,
+  "fraction": 0.72,
+  "pass": true
+ },
+ "AU2_music_states": {
+  "events": [
+   3.35,
+   7.69,
+   7.61,
+   12.87,
+   12.79,
+   16.4,
+   16.32,
+   20.94,
+   20.86,
+   21.62,
+   21.54,
+   23.81,
+   23.73,
+   28.75
+  ],
+  "stops": [],
+  "windows_without_event": [],
+  "pass": true
+ },
+ "AU5_sfx_repetition": {
+  "over_twice": {},
+  "pass": true
+ },
+ "VA1_hook_landed": {
+  "hook_end_s": 3.23,
+  "words": 10,
+  "pass": false
+ },
+ "VA3_pitch_movement": {
+  "range_st_per_line": {
+   "s01": 6.78,
+   "s02": 6.73,
+   "s03": 4.6,
+   "s04": 3.99,
+   "s05": 3.97,
+   "s06": 5.02,
+   "s07": 4.27,
+   "s08": 5.93
+  },
+  "pass": true
+ },
+ "VA5_line_contrast": {
+  "line_median_st": [
+   -2.61,
+   -1.7,
+   -0.94,
+   0.99,
+   1.43,
+   -0.14,
+   -1.95,
+   1.14
+  ],
+  "stdev_st": 1.45,
+  "range_st": 4.04,
+  "pass": true
+ },
+ "VA4_reveal_low": {
+  "reveal_median_hz": 113.5,
+  "reel_median_hz": 127.0,
+  "pass": true
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 95,
+ "errors": 1,
+ "wer": 0.0105,
+ "max_wer": 0.06,
+ "differences": [
+  [
+   "youd",
+   "you"
+  ]
+ ],
+ "heard": "Shaken or stirred? Guess before the bartender does. The rule. If anything in it is cloudy, like juice or cream, it's shaken. Number one is a margarita with salt on the rim. Shaken. It has lime juice. Number two is a Manhattan with a cherry. Stirred. Whiskey and vermouth are both clear. Number three is a Negroni with an orange peel. Stirred again. Nothing cloudy in gin, Campari or vermouth. But number four is a trap. An espresso martini. Shaken because coffee is cloudy. If you got all four, you do fine behind the bar.",
+ "pass": true
+}

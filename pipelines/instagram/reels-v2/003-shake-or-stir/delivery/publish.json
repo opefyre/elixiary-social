@@ -1,0 +1,18 @@
+[
+ {
+  "post_id": "post_0mvqfweo4jgh4ilmagkj0",
+  "account": "elixiary.ai",
+  "scheduled_at": "2026-10-30T19:00:00Z",
+  "status": "scheduled",
+  "valid": true,
+  "video_sha": "66b8d605f3cf",
+  "owner_yes": "owner 2026-10-27: 'yes, queue all seven' (schedule as proposed: every 2 days, 19:00 Lisbon = 19:00Z)"
+ },
+ {
+  "post_id": "post_0mvqfweo4jgh4ilmagkj0",
+  "account": "elixiary.ai",
+  "rescheduled_to": "2026-10-29T19:00:00Z",
+  "status": "scheduled",
+  "owner_yes": "yes, move to daily (2026-10-27)"
+ }
+]

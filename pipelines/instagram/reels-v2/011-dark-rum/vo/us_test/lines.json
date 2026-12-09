@@ -1,0 +1,29 @@
+[
+ {
+  "id": "u1",
+  "text": "In the US, the label doesn't have to say so.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": 0.5,
+  "voice": "bf_isabella",
+  "tts": "In the [US](/j\u02c8u\u02d0 \u02c8\u025bs/), the label doesn't have to say so."
+ },
+ {
+  "id": "u2",
+  "text": "In the US, the label doesn't have to say so.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": 0.5,
+  "voice": "bf_isabella",
+  "tts": "In the [US](/j\u02ccu\u02d0\u02c8\u025bs/), the label doesn't have to say so."
+ },
+ {
+  "id": "u3",
+  "text": "In the US, the label doesn't have to say so.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": 0.5,
+  "voice": "bf_isabella",
+  "tts": "In the U S, the label doesn't have to say so."
+ }
+]

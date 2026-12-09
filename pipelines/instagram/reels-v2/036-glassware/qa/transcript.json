@@ -1,0 +1,11 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 78,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "One rule picks every cocktail's glass. Is there ice in the glass? An espresso martini has no ice, so it gets a stem. Hands can't warm it. But a Negroni sits on ice, so it goes in a short rocks glass. Add a fizzy mixer like a gin and tonic, and it goes tall, a highball. And an Aperol spritz, wine on ice, gets a big wine glass. So check the ice first, and the glass picks itself.",
+ "pass": true
+}

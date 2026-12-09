@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Shaken or stirred? Guess before the bartender does.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "The rule: if anything in it is cloudy, like juice or cream, it's shaken.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "Number one is a Margarita, with salt on the rim.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Shaken: it has lime juice.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "Number two is a Manhattan, with a cherry.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Stirred: whiskey and vermouth are both clear.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "Number three is a Negroni, with an orange peel.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Stirred again: nothing cloudy in gin, Campari or vermouth.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "But number four is a trap: an Espresso Martini.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Shaken, because coffee is cloudy.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "If you got all four, you'd do fine behind the bar.",
+  "take": "el/take1"
+ }
+]

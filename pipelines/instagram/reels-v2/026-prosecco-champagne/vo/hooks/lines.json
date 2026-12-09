@@ -1,0 +1,50 @@
+[
+ {
+  "id": "h1",
+  "text": "Champagne ruins an Aperol Spritz.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.5,
+  "voice": "af_bella"
+ },
+ {
+  "id": "h2",
+  "text": "Never make an Aperol Spritz with Champagne.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.5,
+  "voice": "af_bella"
+ },
+ {
+  "id": "h3",
+  "text": "Your Aperol Spritz needs Prosecco, not Champagne.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.5,
+  "voice": "af_bella"
+ },
+ {
+  "id": "h4",
+  "text": "Why Prosecco in an Aperol Spritz?",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.5,
+  "voice": "af_bella"
+ },
+ {
+  "id": "h5",
+  "text": "Prosecco isn't cheap Champagne.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.5,
+  "voice": "af_bella"
+ },
+ {
+  "id": "h6",
+  "text": "Your Aperol Spritz uses Prosecco, not Champagne.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.5,
+  "voice": "af_bella"
+ }
+]

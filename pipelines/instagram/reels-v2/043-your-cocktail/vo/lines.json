@@ -1,0 +1,50 @@
+[
+ {
+  "id": "s01",
+  "text": "Do you want a unique cocktail with your name on it?",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 2.0,
+  "voice": "af_bella"
+ },
+ {
+  "id": "s02",
+  "text": "Comment the ingredients you love, like gin and vermouth.",
+  "preset": "neutral",
+  "speed": 1.0,
+  "pitch_st": 0.0,
+  "voice": "af_bella"
+ },
+ {
+  "id": "s03",
+  "text": "We'll make a real recipe around them,",
+  "preset": "neutral",
+  "speed": 1.0,
+  "pitch_st": -1.0,
+  "voice": "af_bella"
+ },
+ {
+  "id": "s04",
+  "text": "name it after you,",
+  "preset": "satisfied",
+  "speed": 0.95,
+  "pitch_st": -2.0,
+  "voice": "af_bella"
+ },
+ {
+  "id": "s05",
+  "text": "publish it, and send you the link.",
+  "preset": "warm",
+  "speed": 0.95,
+  "pitch_st": 1.5,
+  "voice": "af_bella"
+ },
+ {
+  "id": "s06",
+  "text": "What would be in yours?",
+  "preset": "warm",
+  "speed": 0.92,
+  "pitch_st": 2.5,
+  "voice": "af_bella"
+ }
+]

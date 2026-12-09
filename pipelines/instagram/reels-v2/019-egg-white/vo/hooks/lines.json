@@ -1,0 +1,42 @@
+[
+ {
+  "id": "h1",
+  "text": "Why is there raw egg in a Whiskey Sour?",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 1.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "h2",
+  "text": "Never skip the egg in a Whiskey Sour.",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 1.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "h3",
+  "text": "Raw egg in your Whiskey Sour? Here's why.",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 1.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "h4",
+  "text": "A Whiskey Sour's secret is a raw egg.",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 1.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "h5",
+  "text": "Why do bartenders crack eggs into cocktails?",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 1.0,
+  "voice": "bf_emma"
+ }
+]

@@ -1,0 +1,104 @@
+<title>Negroni Full Reels</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700&family=Instrument+Sans:wght@400;600&display=swap">
+<style>
+/* Layout: a screening sheet. Each full reel plays large in its own 9:16 frame with the facts a decision needs beside it */
+:root{--bg:#f3efe9;--fg:#1c1714;--muted:#6d625a;--line:#ddd3c8;--accent:#a3261f;--card:#fbf8f4;--ok:#2f7a57;
+--display:"Fraunces",Georgia,"Times New Roman",serif;--body:"Instrument Sans",system-ui,-apple-system,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141110;--fg:#efe7df;--muted:#a69a90;--line:#2c2623;--accent:#e2574c;--card:#1c1816;--ok:#5fbf8c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141110;--fg:#efe7df;--muted:#a69a90;--line:#2c2623;--accent:#e2574c;--card:#1c1816;--ok:#5fbf8c;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 var(--body);margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 80px}
+header{display:grid;gap:10px;margin-bottom:32px;max-width:72ch}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0}
+h1{font:700 clamp(30px,5vw,50px)/1.05 var(--display);margin:0;text-wrap:balance}
+header p{margin:0;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:28px}
+.card{display:grid;grid-template-columns:minmax(0,270px) minmax(0,1fr);gap:20px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+video{width:100%;aspect-ratio:9/16;border-radius:8px;display:block;background:#000;object-fit:cover}
+.info{min-width:0;display:grid;align-content:start;gap:8px}
+.fam{margin:0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+h2{margin:0;font:700 26px/1.15 var(--display)}
+.n{color:var(--accent);font-variant-numeric:tabular-nums;font-size:.7em;vertical-align:.25em;margin-right:4px}
+dl{margin:4px 0 0;display:grid;gap:4px}
+dt{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+dd{margin:0}
+.cost{font-variant-numeric:tabular-nums;font-weight:600}
+.cost.free{color:var(--ok)}
+footer{margin-top:36px;color:var(--muted);max-width:74ch;display:grid;gap:8px}
+@media (max-width:620px){.card{grid-template-columns:1fr}}
+</style>
+<div class="wrap">
+<header>
+  <p class="eyebrow">Elixiary · reel 001 · Negroni · full length</p>
+  <h1>12 looks, one full reel each</h1>
+  <p>Every reel is the same 44-second story told by Emma (the 1920 warning, the Count, the Americano, gin for soda, one to one to one, the "few drops of gin" twist, the 1953 rule, today's recipe, then "Ask Elixiary"). Only the look changes. Tap a video to play it with sound. These are review copies; the full-quality files are in the project folder.</p>
+</header>
+<main class="grid">
+  <article class="card"><video src="swiss.mp4" poster="swiss.jpg" controls playsinline preload="none"></video>
+    <div class="info"><p class="fam">Graphic design</p><h2><span class="n">01</span>Swiss typographic</h2>
+    <dl><dt>What you see</dt><dd>Black-and-white photographs, type that slams in on Emma's words, red as the only colour. The bartender actually pours the gin (a real clip), and the drawn diagrams use the same hard grid.</dd>
+    <dt>Made with</dt><dd>Free photos, one Kling clip, code-drawn diagrams and kinetic type (HyperFrames)</dd>
+    <dt>Cost</dt><dd class="cost">7.5 credits (1 clip: bartender pours gin)</dd><dt>Known issue</dt><dd>The generated bottle label was misspelled; it is covered with a plain black band.</dd></dl></div></article>
+  <article class="card"><video src="botanical.mp4" poster="botanical.jpg" controls playsinline preload="none"></video>
+    <div class="info"><p class="fam">Illustration</p><h2><span class="n">02</span>Botanical engraving</h2>
+    <dl><dt>What you see</dt><dd>Engraved watercolour plates: the gentleman by the Ponte Vecchio, then the bartender who gently pours the gin (a clip that keeps the engraving look). Italic captions ink in softly; diagrams drawn in the same fine line.</dd>
+    <dt>Made with</dt><dd>Free engraved plates, one Kling clip, code-drawn diagrams, HyperFrames</dd>
+    <dt>Cost</dt><dd class="cost">7.5 credits (1 clip: the engraved bartender pours gin)</dd><dt>Known issue</dt><dd>The generated bottle label had a misspelled brand; it is covered with a plain red band (you may spot the patch on the left bottle).</dd></dl></div></article>
+  <article class="card"><video src="iso.mp4" poster="iso.jpg" controls playsinline preload="none"></video>
+    <div class="info"><p class="fam">Dimensional</p><h2><span class="n">03</span>Isometric diorama</h2>
+    <dl><dt>What you see</dt><dd>A tiny Florentine cafe on a floating tile, then a miniature bartender who really pours the gin. Diagrams in the same clean pastel system.</dd>
+    <dt>Made with</dt><dd>Free isometric plates, one Kling clip, HyperFrames</dd>
+    <dt>Cost</dt><dd class="cost">7.5 credits (1 clip: the miniature bartender pours gin)</dd></dl></div></article>
+  <article class="card"><video src="claymation.mp4" poster="claymation.jpg" controls playsinline preload="none"></video>
+    <div class="info"><p class="fam">Stop-motion</p><h2><span class="n">04</span>Claymation set</h2>
+    <dl><dt>What you see</dt><dd>A plasticine world on twos: the clay gentleman sips and twirls his moustache, the clay bartender pours the gin. Words squash in like clay.</dd>
+    <dt>Made with</dt><dd>Free clay stills, two Kling clips stepped to 12 fps, HyperFrames</dd>
+    <dt>Cost</dt><dd class="cost">15 credits (2 clips: the gentleman sips and twirls his moustache; the bartender pours gin)</dd><dt>Known issue</dt><dd>The background chalkboard and the hook's letter carry generated squiggles; framing keeps them mostly out of view.</dd></dl></div></article>
+  <article class="card"><video src="clay3d.mp4" poster="clay3d.jpg" controls playsinline preload="none"></video>
+    <div class="info"><p class="fam">3D</p><h2><span class="n">05</span>Soft 3D clay</h2>
+    <dl><dt>What you see</dt><dd>Soft pastel 3D: the Blender-made opening (letter, real-glass Negroni, three bottles), then a soft clay gentleman who sips his drink, the clay bartender, and the Blender glass for today's recipe.</dd>
+    <dt>Made with</dt><dd>Blender (Cycles) opening and recipe shot, free soft-3D stills, one Kling clip, HyperFrames</dd>
+    <dt>Cost</dt><dd class="cost">7.5 credits (1 clip: the clay gentleman sips)</dd></dl></div></article>
+  <article class="card"><video src="collage.mp4" poster="collage.jpg" controls playsinline preload="none"></video>
+    <div class="info"><p class="fam">Graphic design</p><h2><span class="n">06</span>Editorial collage</h2>
+    <dl><dt>What you see</dt><dd>Magazine collage: halftone photo cut-outs on torn paper, every word a separate scrap of paper, everything moving on twos like paper animation.</dd>
+    <dt>Made with</dt><dd>Free collage plates, HyperFrames</dd>
+    <dt>Cost</dt><dd class="cost free">0 credits</dd><dt>Known issue</dt><dd>Two collage plates had generated header text and a misspelled label; both were cleaned before use.</dd></dl></div></article>
+  <article class="card"><video src="flat.mp4" poster="flat.jpg" controls playsinline preload="none"></video>
+    <div class="info"><p class="fam">Motion graphics</p><h2><span class="n">07</span>Flat-vector explainer</h2>
+    <dl><dt>What you see</dt><dd>Clean flat-vector explainer: night Florence, iris transitions, the bartender pours, springy type and a red disc burst on the 20.</dd>
+    <dt>Made with</dt><dd>Free vector-style plates, one Kling clip (first 3 s used), HyperFrames</dd>
+    <dt>Cost</dt><dd class="cost">7.5 credits (1 clip: the bartender pours gin)</dd></dl></div></article>
+  <article class="card"><video src="cutpaper.mp4" poster="cutpaper.jpg" controls playsinline preload="none"></video>
+    <div class="info"><p class="fam">Craft</p><h2><span class="n">08</span>Cut-paper diorama</h2>
+    <dl><dt>What you see</dt><dd>A paper shadow box that turns a few degrees as the camera moves; the paper bartender pours (a clip stepped to 12 fps like paper stop-motion); words are paper tabs that pop up like a pop-up book.</dd>
+    <dt>Made with</dt><dd>Free paper-diorama plates, one Kling clip, HyperFrames</dd>
+    <dt>Cost</dt><dd class="cost">7.5 credits (1 clip: the paper bartender pours gin)</dd></dl></div></article>
+  <article class="card"><video src="poster.mp4" poster="poster.jpg" controls playsinline preload="none"></video>
+    <div class="info"><p class="fam">Illustration</p><h2><span class="n">09</span>Aperitivo poster</h2>
+    <dl><dt>What you see</dt><dd>A 1920s Cappiello-style aperitivo poster: the gentleman really leaps and the bartender juggles three bottles (two clips); poster lettering is pasted in with a red second-pass shadow.</dd>
+    <dt>Made with</dt><dd>Free poster plates, two Kling clips, HyperFrames</dd>
+    <dt>Cost</dt><dd class="cost">15 credits (2 clips: the gentleman leaps; the bartender juggles three bottles)</dd></dl></div></article>
+  <article class="card"><video src="riso.mp4" poster="riso.jpg" controls playsinline preload="none"></video>
+    <div class="info"><p class="fam">Print</p><h2><span class="n">10</span>Risograph zine</h2>
+    <dl><dt>What you see</dt><dd>Two-ink risograph zine: pink and blue overprints that land out of register and snap into place; each cut is a paper-feed jolt.</dd>
+    <dt>Made with</dt><dd>Free riso plates, HyperFrames</dd>
+    <dt>Cost</dt><dd class="cost free">0 credits</dd></dl></div></article>
+  <article class="card"><video src="neon.mp4" poster="neon.jpg" controls playsinline preload="none"></video>
+    <div class="info"><p class="fam">Photographic</p><h2><span class="n">11</span>Neon at night</h2>
+    <dl><dt>What you see</dt><dd>Neon tubes on a wet brick wall at night: every word buzzes on like its own tube, the diagrams glow, light rain falls.</dd>
+    <dt>Made with</dt><dd>Free night plates, HyperFrames</dd>
+    <dt>Cost</dt><dd class="cost free">0 credits</dd></dl></div></article>
+  <article class="card"><video src="papercraft.mp4" poster="papercraft.jpg" controls playsinline preload="none"></video>
+    <div class="info"><p class="fam">Craft</p><h2><span class="n">12</span>Papercraft models</h2>
+    <dl><dt>What you see</dt><dd>Low-poly folded-card models on a cutting mat: the paper gentleman tips his bowler and raises a toast (a clip), then paper bottles and glass; words are folded card tents that open on their crease.</dd>
+    <dt>Made with</dt><dd>Free papercraft plates, one Kling clip, HyperFrames</dd>
+    <dt>Cost</dt><dd class="cost">7.5 credits (1 clip: the gentleman tips his hat and toasts)</dd></dl></div></article>
+</main>
+<footer>
+  <p>Credits spent on clips tonight: 82.5 of your 100. Images were made free in the Higgsfield web app.</p>
+  <p>Same for all: Emma (Kokoro), music Track 1 from your Gemini set with a designed silence before the twist, real bar and paper foley, the Elixiary clink on "Ask Elixiary". All passed format, loudness, silence and sound-balance checks.</p>
+</footer>
+</div>

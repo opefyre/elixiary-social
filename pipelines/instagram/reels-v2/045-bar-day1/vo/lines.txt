@@ -1,0 +1,7 @@
+s01|{voice=af_heart,speed=0.95}Every person in this bar got here with one comment.
+s02|{voice=af_heart,speed=0.92}They told our bartender what they love...
+s03|{voice=af_heart,speed=0.9}...and Marlow made each of them a drink, with their name on it.
+s04|{voice=af_heart,speed=0.95}Now they're competing. Most votes this week wears the crown.
+s05|{voice=af_heart,speed=0.9}Top of the month wins a free year of our top Elixiary subscription, and their drink joins our library.
+s06|{voice=af_heart,speed=0.88}This seat is still empty.
+s07|{voice=af_heart,speed=0.92}So... what's in yours?

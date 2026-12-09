@@ -1,0 +1,50 @@
+[
+ {
+  "id": "s01",
+  "text": "Never skip the bitters in an Old Fashioned.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.5,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "s02",
+  "text": "Take them out, and you're drinking sweet whiskey.",
+  "preset": "playful",
+  "speed": 0.95,
+  "pitch_st": 0.5,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "s03",
+  "text": "Bitters are herbs and spices soaked in strong alcohol, so they're highly concentrated.",
+  "preset": "neutral",
+  "speed": 0.97,
+  "pitch_st": 0.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "s04",
+  "text": "But you only add a few dashes, the way you salt food.",
+  "preset": "curious",
+  "speed": 0.95,
+  "pitch_st": 1.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "s05",
+  "text": "That bitterness cuts the sugar and pulls the flavours together.",
+  "preset": "warm",
+  "speed": 0.9,
+  "pitch_st": -4.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "s06",
+  "text": "Whiskey, sugar, water, ice and a few dashes: that's an Old Fashioned.",
+  "preset": "satisfied",
+  "speed": 0.88,
+  "pitch_st": -2.0,
+  "voice": "bf_emma"
+ }
+]

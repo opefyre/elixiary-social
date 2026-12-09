@@ -1,0 +1,8 @@
+[
+ {"id":"frame0","plate":"assets/f0a.png",
+  "heads":[{"x":64,"y":990,"w":380,"align":"left","size":100,"html":"GIN =<br>VODKA<br>+ A <span class='a'>TREE</span>"}],
+  "labels":[{"text":"JUNIPER TREE","x":690,"y":700,"cls":"a","line":[700,735,590,640]}]},
+ {"id":"style-rule","plate":"assets/rule.png","offset":[0,140],
+  "heads":[{"x":90,"y":222,"w":900,"size":90,"html":"BY LAW:<br><span class='a'>JUNIPER</span> FIRST"}],
+  "labels":[{"text":"JUNIPER","x":80,"y":760,"cls":"a","line":[200,830,520,1330]}]}
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "id": "h1",
+  "text": "Vodka, tea and pickle juice. That's a martini.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 0.5,
+  "voice": "af_heart"
+ },
+ {
+  "id": "h2",
+  "text": "This martini has tea and pickles in it.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 0.5,
+  "voice": "af_heart"
+ },
+ {
+  "id": "h3",
+  "text": "Dirty martini fans, swap the vermouth for tea.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 0.5,
+  "voice": "af_heart"
+ },
+ {
+  "id": "h4",
+  "text": "A martini, made with tea and pickle juice.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 0.5,
+  "voice": "af_heart"
+ },
+ {
+  "id": "h5",
+  "text": "This martini has no vermouth. It has tea.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 0.5,
+  "voice": "af_heart"
+ }
+]

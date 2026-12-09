@@ -1,0 +1,58 @@
+[
+ {
+  "id": "s01",
+  "text": "Never keep vermouth on the shelf.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "am_michael"
+ },
+ {
+  "id": "s02",
+  "text": "Vermouth is wine, with herbs and a little extra alcohol.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": 0.0,
+  "voice": "am_michael"
+ },
+ {
+  "id": "s03",
+  "text": "And like any open wine, it goes stale.",
+  "preset": "neutral",
+  "speed": 0.9,
+  "pitch_st": -0.5,
+  "voice": "am_michael"
+ },
+ {
+  "id": "s04",
+  "text": "In a kitchen test, open bottles on the shelf tasted flat after one month.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": 0.0,
+  "voice": "am_michael"
+ },
+ {
+  "id": "s05",
+  "text": "But in the fridge, they stayed good for two months.",
+  "preset": "surprised",
+  "speed": 0.88,
+  "pitch_st": 1.5,
+  "voice": "am_michael"
+ },
+ {
+  "id": "s06",
+  "text": "So once it's open, keep it cold and finish it within two months.",
+  "preset": "warm",
+  "speed": 0.86,
+  "pitch_st": -1.5,
+  "voice": "am_michael"
+ },
+ {
+  "id": "s07",
+  "text": "That flat Negroni was never your fault.",
+  "preset": "warm",
+  "speed": 0.9,
+  "pitch_st": 0.5,
+  "voice": "am_michael"
+ }
+]

@@ -1,0 +1,59 @@
+[
+ {
+  "id": "s01",
+  "text": "Why strain a Margarita twice?",
+  "preset": "curious",
+  "speed": 1.08,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s02",
+  "text": "Because each strainer catches something different.",
+  "preset": "playful",
+  "speed": 0.97,
+  "pitch_st": 0.5,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s03",
+  "text": "The spring strainer holds back the ice cubes.",
+  "preset": "neutral",
+  "speed": 0.98,
+  "pitch_st": 0.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s03b",
+  "text": "But tiny ice shards and lime pulp slip through.",
+  "preset": "tense",
+  "speed": 0.95,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s04",
+  "text": "So a fine mesh strainer underneath catches the rest.",
+  "preset": "intrigued",
+  "speed": 0.95,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s05",
+  "text": "That's a double strain: a silky Margarita, with no ice chips watering down your first sip.",
+  "preset": "satisfied",
+  "speed": 0.9,
+  "pitch_st": -1.5,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s06",
+  "text": "Do it for any shaken drink, especially one served with no ice.",
+  "preset": "warm",
+  "speed": 0.92,
+  "pitch_st": -1.0,
+  "voice": "am_adam",
+  "tts": "Do it for any [shaken](/\u0283\u02c8Ak\u0259n/) drink, especially one served with no ice."
+ }
+]

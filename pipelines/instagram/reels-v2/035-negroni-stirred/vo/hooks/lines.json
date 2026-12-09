@@ -1,0 +1,50 @@
+[
+ {
+  "id": "h1",
+  "text": "Why is a Negroni stirred, not shaken?",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 2.0,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "h2",
+  "text": "Why do bartenders stir a Negroni?",
+  "preset": "curious",
+  "speed": 1.08,
+  "pitch_st": 2.0,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "h3",
+  "text": "Why is a Negroni never shaken?",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 2.0,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "h4",
+  "text": "Why stir a Negroni, not shake it?",
+  "preset": "curious",
+  "speed": 1.08,
+  "pitch_st": 2.0,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "h5",
+  "text": "Never shake a Negroni.",
+  "preset": "tense",
+  "speed": 1.0,
+  "pitch_st": 2.0,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "h6",
+  "text": "Shaking ruins a Negroni.",
+  "preset": "surprised",
+  "speed": 1.0,
+  "pitch_st": 2.0,
+  "voice": "bf_isabella"
+ }
+]

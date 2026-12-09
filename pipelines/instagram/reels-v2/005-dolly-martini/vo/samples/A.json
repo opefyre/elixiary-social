@@ -1,0 +1,33 @@
+[
+ {
+  "id": "A_b01",
+  "text": "There's tea in Dolly Parton's martini.",
+  "preset": "intrigued",
+  "speed": 0.95,
+  "voice": "af_heart",
+  "pitch_st": 0.5
+ },
+ {
+  "id": "A_b02",
+  "text": "A dirty martini is vodka, a splash of vermouth and salty olive brine.",
+  "preset": "neutral",
+  "speed": 0.9,
+  "voice": "af_heart"
+ },
+ {
+  "id": "A_b05",
+  "text": "Instead of olive brine, it uses brine from giardiniera, a jar of Italian pickled vegetables.",
+  "preset": "tense",
+  "speed": 0.88,
+  "voice": "af_heart",
+  "pitch_st": 0.5
+ },
+ {
+  "id": "A_b06",
+  "text": "So it still tastes like a dirty martini, but more sour and a little spicy.",
+  "preset": "satisfied",
+  "speed": 0.84,
+  "voice": "af_heart",
+  "pitch_st": -1.0
+ }
+]

@@ -1,0 +1,55 @@
+{
+  "video": "delivery/final.mp4",
+  "D1_format": {
+    "problems": [],
+    "size": "1080x1920",
+    "fps": 30.0,
+    "codec": "h264",
+    "profile": "High",
+    "pix_fmt": "yuv420p",
+    "color(prim,trc,matrix,range)": [
+      "bt709",
+      "bt709",
+      "bt709",
+      "tv"
+    ],
+    "video_mbps": 14.09,
+    "audio": [
+      "aac",
+      "48000",
+      "254882"
+    ],
+    "faststart": true,
+    "pass": true
+  },
+  "D3_decode": {
+    "errors": "",
+    "pass": true
+  },
+  "P0_length": {
+    "duration_s": 23.5,
+    "expected_s": 23.5,
+    "pass": true
+  },
+  "D7_dark_frames": {
+    "frames": 705,
+    "min_yavg": 66.12,
+    "dark_at_s": [],
+    "dark_count": 0,
+    "pass": true
+  },
+  "S1_loudness": {
+    "lufs": -13.9,
+    "pass": true
+  },
+  "S2_true_peak": {
+    "dbtp": -2.0,
+    "pass": true
+  },
+  "S5_silence": {
+    "silences": [],
+    "not_designed": [],
+    "pass": true
+  },
+  "all_pass": true
+}

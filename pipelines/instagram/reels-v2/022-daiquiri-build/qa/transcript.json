@@ -1,0 +1,11 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 71,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "Never put ice in a daiquiri glass. The cold comes from the shaker, not the glass. Pour two ounces of white rum, then three quarters of fresh lime. Add three quarters of simple syrup, then fill the tin with ice. Now shake it hard until the tin is ice cold. Then strain it, straight from the tin, into a chilled glass. The ice stays in the tin, never in the glass.",
+ "pass": true
+}

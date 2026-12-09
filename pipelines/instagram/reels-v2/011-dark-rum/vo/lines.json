@@ -1,0 +1,67 @@
+[
+ {
+  "id": "s01",
+  "text": "Dark rum is a made-up category.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 2.0,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "s02",
+  "text": "Rum laws define rum, never its colour. So what makes a rum dark?",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.5,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "s03",
+  "text": "You see a deep brown one and think it's older.",
+  "preset": "neutral",
+  "speed": 0.93,
+  "pitch_st": 0.0,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "s04",
+  "text": "But rum makers can add caramel to change the colour.",
+  "preset": "surprised",
+  "speed": 0.92,
+  "pitch_st": 1.0,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "s04b",
+  "text": "In the US, the label doesn't have to say so.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": 0.5,
+  "voice": "bf_isabella",
+  "take": "untrimmed: the s of US kept (owner 2026-10-27)"
+ },
+ {
+  "id": "s05",
+  "text": "That means a dark rum can be young, and a clear rum can be three years old.",
+  "preset": "neutral",
+  "speed": 0.88,
+  "pitch_st": -2.5,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "s06",
+  "text": "Ignore the colour, and look for an age on the label.",
+  "preset": "satisfied",
+  "speed": 0.9,
+  "pitch_st": -0.5,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "s07",
+  "text": "Send this to the friend who only buys dark rum.",
+  "preset": "warm",
+  "speed": 0.95,
+  "pitch_st": 0.0,
+  "voice": "bf_isabella"
+ }
+]

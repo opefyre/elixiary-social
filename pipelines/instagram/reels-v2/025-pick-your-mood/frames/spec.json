@@ -1,0 +1,148 @@
+[
+ {
+  "id": "frame0",
+  "plate": "assets/pl_noon.png",
+  "els": [
+   {
+    "src": "assets/el_negroni.png",
+    "x": 300,
+    "y": 560,
+    "w": 500
+   }
+  ],
+  "heads": [
+   {
+    "y": 240,
+    "x": 70,
+    "rows": [
+     {
+      "t": "NO NEGRONI",
+      "rot": -1.5,
+      "size": 92
+     },
+     {
+      "t": "BEFORE SUNSET",
+      "cls": "hot",
+      "rot": 1,
+      "size": 80
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "frame0-x",
+  "plate": "assets/pl_noon.png",
+  "els": [
+   {
+    "src": "assets/el_negroni.png",
+    "x": 300,
+    "y": 560,
+    "w": 500
+   },
+   {
+    "src": "assets/el_x.png",
+    "x": 215,
+    "y": 590,
+    "w": 670,
+    "rot": -4
+   }
+  ],
+  "heads": [
+   {
+    "y": 240,
+    "x": 70,
+    "rows": [
+     {
+      "t": "NO NEGRONI",
+      "rot": -1.5,
+      "size": 92
+     },
+     {
+      "t": "BEFORE SUNSET",
+      "cls": "hot",
+      "rot": 1,
+      "size": 80
+     }
+    ]
+   }
+  ],
+  "rails": [
+   {
+    "y": 1390,
+    "words": [
+     {
+      "t": "Never",
+      "rot": -1
+     },
+     {
+      "t": "drink",
+      "rot": 1
+     },
+     {
+      "t": "Negroni",
+      "rot": -0.5
+     },
+     {
+      "t": "at noon.",
+      "cls": "hot",
+      "rot": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "style",
+  "plate": "assets/pl_midnight.png",
+  "els": [
+   {
+    "src": "assets/el_gun.png",
+    "x": 30,
+    "y": 1030,
+    "w": 560
+   },
+   {
+    "src": "assets/el_confetti.png",
+    "x": 515,
+    "y": 590,
+    "w": 500,
+    "rot": -8
+   },
+   {
+    "src": "assets/el_f75.png",
+    "x": 690,
+    "y": 600,
+    "w": 340
+   }
+  ],
+  "heads": [
+   {
+    "y": 250,
+    "x": 70,
+    "rows": [
+     {
+      "t": "NAMED AFTER A",
+      "rot": -1.5,
+      "size": 84
+     },
+     {
+      "t": "WWI CANNON",
+      "cls": "hot",
+      "rot": 1,
+      "size": 96
+     }
+    ]
+   }
+  ],
+  "tabs": [
+   {
+    "t": "FRENCH 75",
+    "x": 700,
+    "y": 1400,
+    "size": 50,
+    "rot": 2
+   }
+  ]
+ }
+]

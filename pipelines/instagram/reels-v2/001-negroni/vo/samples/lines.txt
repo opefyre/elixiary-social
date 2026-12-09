@@ -1,0 +1,6 @@
+george|{voice=bm_george,speed=1.0}In nineteen twenty, a man was warned: no more than twenty of these a day. His name was Camillo Negroni. In Florence, they called him the Count.
+fable|{voice=bm_fable,speed=0.88}In nineteen twenty, a man was warned: no more than twenty of these a day. His name was Camillo Negroni. In Florence, they called him the Count.
+lewis|{voice=bm_lewis,speed=1.0}In nineteen twenty, a man was warned: no more than twenty of these a day. His name was Camillo Negroni. In Florence, they called him the Count.
+michael|{voice=am_michael,speed=1.0}In nineteen twenty, a man was warned: no more than twenty of these a day. His name was Camillo Negroni. In Florence, they called him the Count.
+heart|{voice=af_heart,speed=0.92}In nineteen twenty, a man was warned: no more than twenty of these a day. His name was Camillo Negroni. In Florence, they called him the Count.
+emma|{voice=bf_emma,speed=0.85}In nineteen twenty, a man was warned: no more than twenty of these a day. His name was Camillo Negroni. In Florence, they called him the Count.

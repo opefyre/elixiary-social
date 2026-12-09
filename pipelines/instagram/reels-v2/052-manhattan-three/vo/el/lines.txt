@@ -1,0 +1,9 @@
+[confident] A Manhattan is only three ingredients:
+[listing, clear] whiskey, sweet vermouth and bitters.
+[instructive] Pour fifty millilitres of rye whiskey into a glass of ice,
+[instructive] and twenty millilitres of sweet vermouth.
+[light] Add one dash of bitters.
+[firm] Then stir, don't shake: all three are clear,
+[explaining] and shaking would fill it with cloudy bubbles.
+[calm] Strain it into a chilled glass… and drop in a cherry.
+[rhythmic, satisfied] Three bottles. One stir. One Manhattan.

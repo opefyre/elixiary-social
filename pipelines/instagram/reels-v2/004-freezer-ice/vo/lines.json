@@ -1,0 +1,87 @@
+[
+ {
+  "id": "b01",
+  "text": "A picnic cooler makes clear ice.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael",
+  "pitch_st": 0.5
+ },
+ {
+  "id": "b02",
+  "text": "The cloud in your ice is trapped air.",
+  "preset": "curious",
+  "speed": 0.8,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ },
+ {
+  "id": "b03",
+  "text": "In your freezer, water freezes from every side at once,",
+  "preset": "neutral",
+  "speed": 0.88,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ },
+ {
+  "id": "b04",
+  "text": "so the air is pushed into the middle.",
+  "preset": "neutral",
+  "speed": 0.76,
+  "voice": "bm_lewis",
+  "donor": "am_michael",
+  "pitch_st": -1.0
+ },
+ {
+  "id": "b05",
+  "text": "But fill a small cooler with water and put it in your freezer, lid open.",
+  "preset": "tense",
+  "speed": 0.86,
+  "voice": "bm_lewis",
+  "donor": "am_michael",
+  "pitch_st": 2.5
+ },
+ {
+  "id": "b06",
+  "text": "The cooler's thick walls keep the cold out of the sides,",
+  "preset": "neutral",
+  "speed": 0.86,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ },
+ {
+  "id": "b06b",
+  "text": "so the ice grows from the top down.",
+  "preset": "neutral",
+  "speed": 0.76,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ },
+ {
+  "id": "b07",
+  "text": "This time, the air is pushed to the bottom.",
+  "preset": "satisfied",
+  "speed": 0.8,
+  "voice": "bm_lewis",
+  "donor": "am_michael",
+  "pitch_st": -2.5
+ },
+ {
+  "id": "b08",
+  "text": "Take the block out, cut off the cloudy part,",
+  "preset": "warm",
+  "speed": 0.82,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ },
+ {
+  "id": "b09",
+  "text": "and what's left is clear all the way through.",
+  "preset": "satisfied",
+  "speed": 0.76,
+  "voice": "bm_lewis",
+  "donor": "am_michael",
+  "pitch_st": -1.5
+ }
+]

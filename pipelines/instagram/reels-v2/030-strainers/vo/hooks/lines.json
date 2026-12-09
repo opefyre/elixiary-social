@@ -1,0 +1,58 @@
+[
+ {
+  "id": "h1",
+  "text": "Why do bartenders strain a Margarita twice?",
+  "preset": "curious",
+  "speed": 1.08,
+  "pitch_st": 1.0,
+  "voice": "am_michael"
+ },
+ {
+  "id": "h2",
+  "text": "Never strain a Margarita only once.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.0,
+  "voice": "am_michael"
+ },
+ {
+  "id": "h3",
+  "text": "Your Margarita needs two strainers.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.0,
+  "voice": "am_michael"
+ },
+ {
+  "id": "h4",
+  "text": "Always strain a Margarita twice.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.0,
+  "voice": "am_michael"
+ },
+ {
+  "id": "h5",
+  "text": "Ice chips are ruining your Margarita.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.0,
+  "voice": "am_michael"
+ },
+ {
+  "id": "h6",
+  "text": "A Margarita needs a double strain.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.0,
+  "voice": "am_michael"
+ },
+ {
+  "id": "h7",
+  "text": "Why strain a Margarita twice?",
+  "preset": "curious",
+  "speed": 1.08,
+  "pitch_st": 1.0,
+  "voice": "am_michael"
+ }
+]

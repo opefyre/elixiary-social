@@ -1,0 +1,10 @@
+s01|Guess the cocktail from its ingredients.
+s02|Number one: vodka, tomato juice and hot sauce.
+s03|It's a Bloody Mary.
+s04|Number two: rum, lime and fresh mint.
+s05|That's a Mojito.
+s06|Number three: whiskey, lemon juice and sugar.
+s07|It's a Whiskey Sour.
+s08|But number four is a trap: rum, lime and sugar.
+s09|It's a Daiquiri, the Mojito without the mint and soda.
+s10|If you got all four, you'd pass a bartender's test.

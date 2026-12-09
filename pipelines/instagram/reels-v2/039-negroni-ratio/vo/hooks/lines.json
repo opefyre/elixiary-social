@@ -1,0 +1,62 @@
+[
+ {
+  "id": "h1",
+  "text": "Every Negroni is one, one, one.",
+  "tts": "Every [Negroni](/nɛɡɹˈOni/) is one one one.",
+  "preset": "intrigued",
+  "speed": 1.22,
+  "pitch_st": 1.0,
+  "voice": "bm_george",
+  "donor": "am_michael"
+ },
+ {
+  "id": "h2",
+  "text": "Stop free-pouring your Negroni.",
+  "tts": "Stop free-pouring your [Negroni](/nɛɡɹˈOni/).",
+  "preset": "intrigued",
+  "speed": 1.22,
+  "pitch_st": 1.0,
+  "voice": "bm_george",
+  "donor": "am_michael"
+ },
+ {
+  "id": "h3",
+  "text": "One jigger makes the whole Negroni.",
+  "tts": "One jigger makes the whole [Negroni](/nɛɡɹˈOni/).",
+  "preset": "intrigued",
+  "speed": 1.22,
+  "pitch_st": 1.0,
+  "voice": "bm_george",
+  "donor": "am_michael"
+ },
+ {
+  "id": "h4",
+  "text": "Why is a Negroni one, one, one?",
+  "tts": "Why is a [Negroni](/nɛɡɹˈOni/) one, one, one?",
+  "preset": "intrigued",
+  "speed": 1.22,
+  "pitch_st": 1.0,
+  "voice": "bm_george",
+  "donor": "am_michael"
+ },
+ {
+  "id": "h5",
+  "text": "Never follow a Negroni recipe card.",
+  "tts": "Never follow a [Negroni](/nɛɡɹˈOni/) recipe card.",
+  "preset": "intrigued",
+  "speed": 1.22,
+  "pitch_st": 1.0,
+  "voice": "bm_george",
+  "donor": "am_michael"
+ },
+ {
+  "id": "h6",
+  "text": "Stop overthinking your Negroni.",
+  "tts": "Stop overthinking your [Negroni](/nɛɡɹˈOni/).",
+  "preset": "intrigued",
+  "speed": 1.22,
+  "pitch_st": 1.0,
+  "voice": "bm_george",
+  "donor": "am_michael"
+ }
+]

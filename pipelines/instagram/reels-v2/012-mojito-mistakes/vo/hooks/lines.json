@@ -1,0 +1,34 @@
+[
+ {
+  "id": "h1",
+  "text": "Mojitos die when you smash the mint.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "h2",
+  "text": "Your Mojito is bitter because you smashed the mint.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "h3",
+  "text": "Mojito mint is not for smashing.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "h4",
+  "text": "Never smash the mint in a Mojito.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "bf_emma"
+ }
+]

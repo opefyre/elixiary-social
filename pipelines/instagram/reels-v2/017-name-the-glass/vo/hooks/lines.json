@@ -1,0 +1,42 @@
+[
+ {
+  "id": "h1",
+  "text": "Can you name these four cocktails?",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "h2",
+  "text": "Name these four cocktails by the glass.",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "h3",
+  "text": "Only bartenders get all four of these.",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "h4",
+  "text": "Most people miss number four.",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "h5",
+  "text": "Four glasses. Name every cocktail.",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ }
+]

@@ -1,0 +1,79 @@
+#!/usr/bin/env python3
+"""Builds review/script.html (owner checkpoint for a NEW format: script + hook pick + beat sheet + look direction)
+from script.md, storyboard.md and review/audio/*.m4a."""
+import base64, html, os, re
+D = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+S = open(os.path.join(D, "script.md")).read(); B = open(os.path.join(D, "storyboard.md")).read()
+def audio(name):
+    b = base64.b64encode(open(os.path.join(D, "review", "audio", name + ".m4a"), "rb").read()).decode()
+    return f"<audio controls preload='metadata' src='data:audio/mp4;base64,{b}'></audio>"
+def inline(t):
+    t = html.escape(t); t = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", t); return re.sub(r"\*(.+?)\*", r"<b>\1</b>", t)
+def table(md, after, drop=()):
+    ls = md.split(after, 1)[1].splitlines(); rows = []
+    for l in ls:
+        if l.startswith("|"): rows.append([c.strip() for c in l.strip().strip("|").split("|")])
+        elif rows: break
+    head, body = rows[0], rows[2:]; keep = [i for i, h in enumerate(head) if h not in drop]
+    h = "".join(f"<th>{inline(head[i])}</th>" for i in keep)
+    b = "".join("<tr>" + "".join(f"<td>{inline(r[i]) if i < len(r) else ''}</td>" for i in keep) + "</tr>" for r in body)
+    return f"<div class='tw'><table><thead><tr>{h}</tr></thead><tbody>{b}</tbody></table></div>"
+para = " ".join(S.split("## Read as one paragraph", 1)[1].strip().split("\n\n")[0].split())
+HOOKS = [("H1", "recommended", "Why is there raw <b>egg</b> in a Whiskey Sour?", "RAW EGG?", "Ends 1.81 s", "The short-question form you approved for 014; “raw egg” is the jolt. The script reviewer's pick."),
+         ("H2", "", "Never skip the egg in a Whiskey <b>Sour</b>.", "NEVER SKIP<br>THE EGG", "Ends 1.90 s", "The house “Never…” order, but the script doesn't pay off “never skip”."),
+         ("H3", "", "Raw egg in your Whiskey Sour? Here's <b>why</b>.", "RAW EGG IN YOUR<br>WHISKEY SOUR?", "Ends 2.13 s", "Over 2 s; “here's why” is filler."),
+         ("H4", "", "A Whiskey Sour's secret is a raw <b>egg</b>.", "THE SECRET:<br>A RAW EGG", "Ends 2.16 s", "Over 2 s; gives the answer away."),
+         ("H5", "", "Why do bartenders crack eggs into <b>cocktails</b>?", "WHY EGGS<br>IN COCKTAILS?", "Ends 2.26 s", "Over 2 s and names no drink.")]
+hooks = "".join(f"""<div class='v{" rec" if tag else ""}'><p class='k'>Hook {k}{" · " + tag if tag else ""}</p>
+<div class='plate'>{txt}</div><p class='spoken'>“{line}”</p>{audio(k.lower())}<p class='m'><b>{t}</b></p><p class='m'>{why}</p></div>"""
+                for k, tag, line, txt, t, why in HOOKS)
+page = f"""<title>Egg White Script</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=IM+Fell+English:ital@1&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{{--bg:#F3EEE6;--panel:#FBF8F3;--fg:#24303A;--muted:#5F6A72;--accent:#C2572B;--amber:#C9962E;--olive:#4C7A5E;--line:#E2D9CC;--plate:#FBF8F3;--shadow:0 2px 0 #DCD2C3;color-scheme:light}}
+@media (prefers-color-scheme:dark){{:root:not([data-theme="light"]){{--bg:#161B20;--panel:#1E252B;--fg:#ECE6DC;--muted:#A9B2B9;--accent:#EB8259;--amber:#E5B85B;--olive:#8FC4A2;--line:#2F383F;--plate:#252D34;--shadow:0 2px 0 #0D1013;color-scheme:dark}}}}
+:root[data-theme="dark"]{{--bg:#161B20;--panel:#1E252B;--fg:#ECE6DC;--muted:#A9B2B9;--accent:#EB8259;--amber:#E5B85B;--olive:#8FC4A2;--line:#2F383F;--plate:#252D34;--shadow:0 2px 0 #0D1013;color-scheme:dark}}
+body{{background:var(--bg);color:var(--fg);font:16px/1.6 Inter,system-ui,sans-serif}}
+.wrap{{max-width:1100px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 64px;display:grid;gap:22px}}
+h1{{margin:0;font:800 clamp(28px,5vw,46px)/1.08 'Playfair Display',system-ui,sans-serif;text-wrap:balance}}h1 span{{color:var(--accent)}}
+.ey{{margin:0;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}}
+.card{{background:var(--panel);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:6px;padding:22px;display:grid;gap:12px;min-width:0}}
+h2{{margin:0;font:800 21px/1.2 'Playfair Display',system-ui,sans-serif}}p{{margin:0}}.m{{color:var(--muted);font-size:14px}}
+.para{{font:500 19px/1.65 'Playfair Display',system-ui,sans-serif;max-width:64ch}}
+.vs{{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}}
+.v{{display:grid;gap:8px;border:1px solid var(--line);border-radius:6px;padding:14px;align-content:start;min-width:0}}
+.v.rec{{border:2px solid var(--accent)}}audio{{width:100%}}
+.k{{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:600}}
+.plate{{color:var(--fg);background:var(--plate);border:1px solid var(--line);box-shadow:3px 5px 0 rgba(20,15,10,.25);border-radius:18px;padding:16px 12px;text-align:center;font:800 19px/1.2 'Playfair Display',system-ui,sans-serif;letter-spacing:.03em;transform:none}}
+.spoken{{font:700 17px/1.4 'Playfair Display',system-ui,sans-serif}}
+.frames{{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}}.frames img{{width:100%;max-width:100%;border-radius:4px;border:1px solid var(--line)}}
+.tw{{overflow-x:auto}}table{{border-collapse:collapse;font-size:13.5px;min-width:900px;width:100%}}
+th,td{{border-bottom:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}}th{{color:var(--muted);font-weight:600;font-size:12.5px}}td b{{color:var(--accent)}}
+ul{{margin:0;padding-left:18px;display:grid;gap:8px}}
+.flag{{border-left:4px solid var(--amber);padding-left:12px;list-style:none;margin-left:-18px}}
+.ask li{{list-style:none;margin-left:-18px;border-left:4px solid var(--olive);padding-left:12px}}
+</style>
+<div class="wrap">
+<header style="display:grid;gap:6px"><p class="ey">019 · Science of Taste No. 2 · Emma (approved) · Isometric diorama (approved, as 010) · ~23 s · 0 credits</p>
+<h1>Why is there raw egg <span>in a Whiskey Sour?</span></h1>
+<p class="m">A general drinks “why” with no app line, aimed at sends and saves. Only the egg white goes in, and it tastes of almost nothing. Shaken hard, it turns into a silky foam that softens the sour, which is why you never taste the egg: you feel it.</p></header>
+<section class="card"><h2>The script, read as one paragraph</h2><p class="para">{inline(para)}</p>
+<p class='k'>Draft read: Emma (bf_emma, approved), 22.6 s</p>{audio("draft")}</section>
+<section class="card"><h2>The hook: a short question that names the drink, under 2 s</h2><div class="vs">{hooks}</div></section>
+<section class="card"><h2>The look: Isometric diorama (approved, as 010 margarita salt)</h2><p class="m">These are frames from 010 for reference: a clean isometric bar top with soft studio light. After you approve, I'll make the props for free: an egg cracking over a sour glass, the shaker, a protein-and-bubble cutaway, the foamy sour. The mix uses the new music ride, so the narration stays on top.</p>
+<div class="frames">FRAMES</div></section>
+<section class="card"><h2>Lines</h2><p class="m">Bold is the stressed word. Every line has a claim id.</p>{table(S, "## Lines")}</section>
+<section class="card"><h2>Beat sheet</h2><p class="m">Peak 1 is the shake (“But shake it hard…”). The music swells in the gap before the last line, never under the voice, and the reel ends on “You feel it” and the logo.</p>{table(B, "Mix: the music ride (narration always on top; swells only in gaps).")}</section>
+<section class="card"><h2>Things you should know</h2><ul>
+<li class="flag"><b>An independent script review changed it (7.4 → 8.8 PASS).</b> v1's last line (“texture, not taste”) contradicted “softens the sour bite”, and line 2 said the same thing twice. Now: only the white goes in → shaking makes foam → silkier and less sour → how to make it → “You never taste the egg. You feel it.”</li>
+<li class="flag"><b>Sources (all opened):</b> the IBA official Whiskey Sour (egg white optional; shake harder), Wikipedia's Whiskey sour page (“Boston sour”), Mental Floss (egg white is basically tasteless and adds texture; dry shake, then shake with ice), and The Daily Meal quoting Liquor.com (the proteins unravel and trap air; the foam can soften sourness).</li>
+<li class="flag"><b>Safety stays out of the video</b> (house rule). The caption can mention fresh eggs.</li>
+<li class="flag"><b>Clip:</b> the plan allows one Kling clip, a slow foam pour (about 7.5 credits; 45 left). I plan 0 unless you want it.</li></ul></section>
+<section class="card ask"><h2>Your decisions</h2><ul><li><b>Hook:</b> H1 (recommended), H2, H3, H4 or H5?</li>
+<li><b>Approve the script and the beat sheet?</b> The voice and look are approved. Optional: the foam-pour clip (7.5 credits).</li></ul></section>
+</div>
+"""
+fr = "".join(f"<img src='data:image/jpeg;base64,{base64.b64encode(open(os.path.join(D, 'review', f), 'rb').read()).decode()}' alt='{f}'>" for f in sorted(os.listdir(os.path.join(D, "review"))) if f.startswith("frame_"))
+page = page.replace("FRAMES", fr)
+open(os.path.join(D, "review", "script.html"), "w").write(page); print(len(page))

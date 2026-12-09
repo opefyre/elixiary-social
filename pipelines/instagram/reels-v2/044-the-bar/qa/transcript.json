@@ -1,0 +1,16 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 70,
+ "errors": 1,
+ "wer": 0.0143,
+ "max_wer": 0.06,
+ "differences": [
+  [
+   "chilli",
+   "chili"
+  ]
+ ],
+ "heard": "Get a cocktail named after you in our bar. Here's how it goes. You drop your favorite ingredients in the comments. Say Mango Chili Tequila. We turn it into a real drink. Your name goes on it and you get a seat at the bar. Then the doors open. People vote every week. Top of the month. Your drink joins our recipe library under your name. So what's in yours?",
+ "pass": true
+}

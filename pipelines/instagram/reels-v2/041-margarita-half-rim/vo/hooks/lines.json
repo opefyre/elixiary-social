@@ -1,0 +1,8 @@
+[
+ {"id":"h1","text":"Why is a Margarita salted on half the rim?","preset":"intrigued","speed":1.15,"pitch_st":1.0,"voice":"af_heart"},
+ {"id":"h2","text":"Why does a Margarita get half a salt rim?","preset":"curious","speed":1.12,"pitch_st":1.0,"voice":"af_heart"},
+ {"id":"h3","text":"Why only half a salt rim on a Margarita?","preset":"intrigued","speed":1.12,"pitch_st":1.0,"voice":"af_heart"},
+ {"id":"h4","text":"Why is Margarita salt on half the rim?","preset":"curious","speed":1.1,"pitch_st":1.0,"voice":"af_heart"},
+ {"id":"h5","text":"Why salt just half a Margarita rim?","preset":"intrigued","speed":1.08,"pitch_st":1.0,"voice":"af_heart"},
+ {"id":"h6","text":"Never salt the whole Margarita rim.","preset":"tense","speed":1.08,"pitch_st":1.0,"voice":"af_heart"}
+]

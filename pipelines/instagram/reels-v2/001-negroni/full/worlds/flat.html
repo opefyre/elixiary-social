@@ -1,0 +1,41 @@
+<style>
+  @font-face { font-family: "PJS"; src: url("assets/PlusJakartaSans-latin.woff2") format("woff2"); font-weight: 200 900; font-display: block; }
+  :root { --bg: #1E273A; --fg: #FBF1E3; --hot: #F79A3E; --line: #FBF1E3; --lw: 12px; --campari: #D7372B; --vermouth: #7A2E2A;
+          --gin: #CFE3EA; --soda: #F3EBDD; --bubble: #FFFFFF; --paper: #FBF1E3; --badge: #2A3550; }
+  #root { font-family: "PJS", sans-serif; }
+  .cap { font-weight: 800; letter-spacing: -0.035em; text-shadow: 0 4px 22px rgba(20,25,45,.75), 0 1px 3px rgba(20,25,45,.5); }
+  .tag { font-weight: 700; padding: 10px 22px; background: var(--fg); color: var(--bg); border-radius: 14px; }
+  .tag.source { --srcbg: rgba(30,39,58,.82); --srcfg: var(--fg); font-weight: 500; }
+  .tag.year { background: none; color: var(--fg); padding: 0; font-weight: 800; }
+  .tag.year.hot { color: var(--hot); }
+  .tag.url { background: none; color: var(--fg); font-weight: 600; }
+  .tag.center { background: none; color: var(--fg); padding: 0; }
+  .tag.hot { background: var(--hot); color: var(--bg); }
+  .ratio { color: var(--hot); }
+  #grain { position: absolute; inset: -40px; opacity: .06; background-image: url("assets/grain.png"); mix-blend-mode: overlay; z-index: 40; }
+</style>
+<script>
+  window.THEME = {
+    plates: { count: "assets/img-flat-count.png", bar: "assets/img-flat-bar.png", hero: "assets/img-flat-glass.png" },
+    frames: {
+      count: [[540, 1000, 1.0], [560, 1000, 1.4], [540, 1300, 1.2]],
+      bar: [[540, 1250, 1.15], [570, 420, 1.5], [400, 1350, 1.5], [570, 430, 2.0]],
+      hero: [[540, 1140, 1.0], [540, 1180, 1.08]],
+    },
+    camEase: "power1.inOut",
+    // explainer motion: words rise with a spring overshoot; labels and diagrams scale up from their anchor
+    enter(tl, el, t, i, kind) {
+      if (kind === "diagram") return tl.fromTo(el, { scale: .85, y: 30 }, { scale: 1, y: 0, duration: 0.45, ease: "back.out(1.8)" }, t);
+      if (kind === "tag") return tl.fromTo(el, { opacity: 0, scale: .7 }, { opacity: 1, scale: 1, duration: 0.32, ease: "back.out(2.4)" }, t);
+      tl.fromTo(el, { opacity: 0, y: 40, scale: .9 }, { opacity: 1, y: 0, scale: 1, duration: 0.36, ease: "back.out(2.2)" }, t);
+    },
+    // cuts are carried by a quick iris from the centre of the next shot
+    cut(tl, t, p) { tl.fromTo(p, { clipPath: "circle(30% at 50% 52%)" }, { clipPath: "circle(120% at 50% 52%)", duration: 0.32, ease: "expo.out", immediateRender: false }, t); },
+    drops: { x: 800, y: 1080, s: 0.7 },
+    // Kling clip of the bartender pouring (first 3 s only: a duplicate bottle appears later in the clip)
+    clips: [{ id: "v-bar", keys: ["bar"], start: 20.02, dur: 3.0, frames: [[540, 1250, 1.15], [570, 420, 1.5], [400, 1350, 1.5], [570, 430, 2.0]] }],
+  };
+</script>
+<!--story--><video id="v-bar" class="clip clipv" src="assets/clip-flat-bar.mp4" data-start="20.02" data-duration="3.0" muted playsinline></video>
+<!--body-->
+  <div id="grain"></div>

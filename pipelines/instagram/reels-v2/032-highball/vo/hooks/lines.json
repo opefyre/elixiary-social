@@ -1,0 +1,56 @@
+[
+ {
+  "id": "h1",
+  "text": "Your Gin & Tonic has too much gin.",
+  "tts": "Your Gin and Tonic has too much gin.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "h2",
+  "text": "A Gin & Tonic is mostly tonic.",
+  "tts": "A Gin and Tonic is mostly tonic.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "h3",
+  "text": "Never pour a Gin & Tonic half and half.",
+  "tts": "Never pour a Gin and Tonic half and half.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "h4",
+  "text": "Stop pouring your Gin & Tonic so strong.",
+  "tts": "Stop pouring your Gin and Tonic so strong.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "h5",
+  "text": "A Gin & Tonic is one part gin, three parts tonic.",
+  "tts": "A Gin and Tonic is one part gin, three parts tonic.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "h6",
+  "text": "Most Gin & Tonics are poured wrong.",
+  "tts": "Most Gin and Tonics are poured wrong.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ }
+]

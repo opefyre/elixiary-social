@@ -1,0 +1,11 @@
+{
+ "audio": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/050-guess-the-ingredients/out/final.mp4",
+ "model": "small",
+ "ref_words": 69,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "Guess the cocktail from its ingredients! Number one, vodka, tomato juice, and hot sauce. It's a Bloody Mary! Number two, rum, lime, and fresh mint. That's a mojito. Number three, whiskey, lemon juice, and sugar. It's a whiskey sour! But number four is a trap. Rum, lime, and sugar. It's a daiquiri, the mojito without the mint and soda. If you got all four, you'd pass a bartender's test.",
+ "pass": true
+}

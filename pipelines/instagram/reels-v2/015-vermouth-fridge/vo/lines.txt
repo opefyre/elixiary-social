@@ -1,0 +1,7 @@
+s01|Stop storing vermouth like whiskey.
+s02|Vermouth is wine, with herbs and a little extra alcohol.
+s03|So once it's open, it goes stale, like any wine.
+s04|In a test kitchen, open bottles on the shelf tasted flat after one month.
+s05|But in the fridge, they stayed good for two months.
+s06|That's why the open bottle lives in the fridge.
+s07|So if your Martini tastes flat, blame the vermouth, not the gin.

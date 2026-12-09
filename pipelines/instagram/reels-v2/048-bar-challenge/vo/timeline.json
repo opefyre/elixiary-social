@@ -1,0 +1,519 @@
+{
+ "duration": 32.09,
+ "lines": [
+  {
+   "id": "c01",
+   "speaker": "Customer 1",
+   "voice": "ElevenLabs Jessica r1KmysJdVYZjJCm4mL3b",
+   "t": 0.02,
+   "file": "vo/c01.wav",
+   "speech": [
+    0.04,
+    2.39
+   ]
+  },
+  {
+   "id": "m01",
+   "speaker": "Marlow",
+   "voice": "ElevenLabs Daniel onwK4e9ZLuTAKqWW03F9",
+   "t": 3.06,
+   "file": "vo/m01.wav",
+   "speech": [
+    3.1,
+    3.82
+   ]
+  },
+  {
+   "id": "c02",
+   "speaker": "Customer 1",
+   "voice": "ElevenLabs Jessica r1KmysJdVYZjJCm4mL3b",
+   "t": 7.46,
+   "file": "vo/c02.wav",
+   "speech": [
+    7.5,
+    8.55
+   ]
+  },
+  {
+   "id": "c03",
+   "speaker": "Customer 2",
+   "voice": "ElevenLabs Callum N2lVS1w4EtoT3dr4eOWO",
+   "t": 8.96,
+   "file": "vo/c03.wav",
+   "speech": [
+    9.0,
+    10.55
+   ]
+  },
+  {
+   "id": "m02",
+   "speaker": "Marlow",
+   "voice": "ElevenLabs Daniel onwK4e9ZLuTAKqWW03F9",
+   "t": 10.63,
+   "file": "vo/m02.wav",
+   "speech": [
+    10.67,
+    11.37
+   ]
+  },
+  {
+   "id": "m03",
+   "speaker": "Marlow",
+   "voice": "ElevenLabs Daniel onwK4e9ZLuTAKqWW03F9",
+   "t": 13.36,
+   "file": "vo/m03.wav",
+   "speech": [
+    13.4,
+    17.23
+   ]
+  },
+  {
+   "id": "m04",
+   "speaker": "Marlow",
+   "voice": "ElevenLabs Daniel onwK4e9ZLuTAKqWW03F9",
+   "t": 17.66,
+   "file": "vo/m04.wav",
+   "speech": [
+    17.68,
+    21.26
+   ]
+  },
+  {
+   "id": "m05",
+   "speaker": "Marlow",
+   "voice": "ElevenLabs Daniel onwK4e9ZLuTAKqWW03F9",
+   "t": 21.42,
+   "file": "vo/m05.wav",
+   "speech": [
+    21.46,
+    23.8
+   ]
+  },
+  {
+   "id": "m06",
+   "speaker": "Marlow",
+   "voice": "ElevenLabs Daniel onwK4e9ZLuTAKqWW03F9",
+   "t": 24.21,
+   "file": "vo/m06.wav",
+   "speech": [
+    24.25,
+    25.78
+   ]
+  },
+  {
+   "id": "m07",
+   "speaker": "Marlow",
+   "voice": "ElevenLabs Daniel onwK4e9ZLuTAKqWW03F9",
+   "t": 26.04,
+   "file": "vo/m07.wav",
+   "speech": [
+    26.08,
+    30.76
+   ]
+  }
+ ],
+ "words": [
+  {
+   "w": "Got",
+   "s": 0.04,
+   "e": 0.14,
+   "line": "c01"
+  },
+  {
+   "w": "anything",
+   "s": 0.14,
+   "e": 0.34,
+   "line": "c01"
+  },
+  {
+   "w": "with",
+   "s": 0.34,
+   "e": 0.64,
+   "line": "c01"
+  },
+  {
+   "w": "vodka,",
+   "s": 0.64,
+   "e": 0.92,
+   "line": "c01"
+  },
+  {
+   "w": "beer,",
+   "s": 1.28,
+   "e": 1.48,
+   "line": "c01"
+  },
+  {
+   "w": "and",
+   "s": 1.74,
+   "e": 1.96,
+   "line": "c01"
+  },
+  {
+   "w": "Jägermeister?",
+   "s": 1.96,
+   "e": 2.34,
+   "line": "c01"
+  },
+  {
+   "w": "Say",
+   "s": 3.14,
+   "e": 3.32,
+   "line": "m01"
+  },
+  {
+   "w": "less.",
+   "s": 3.32,
+   "e": 3.7,
+   "line": "m01"
+  },
+  {
+   "w": "Okay,",
+   "s": 7.5,
+   "e": 7.8,
+   "line": "c02"
+  },
+  {
+   "w": "that's",
+   "s": 7.96,
+   "e": 8.28,
+   "line": "c02"
+  },
+  {
+   "w": "good.",
+   "s": 8.28,
+   "e": 8.5,
+   "line": "c02"
+  },
+  {
+   "w": "Peach",
+   "s": 9.14,
+   "e": 9.22,
+   "line": "c03"
+  },
+  {
+   "w": "and",
+   "s": 9.22,
+   "e": 10.02,
+   "line": "c03"
+  },
+  {
+   "w": "carrot.",
+   "s": 10.02,
+   "e": 10.42,
+   "line": "c03"
+  },
+  {
+   "w": "Say",
+   "s": 10.84,
+   "e": 10.9,
+   "line": "m02"
+  },
+  {
+   "w": "less.",
+   "s": 10.9,
+   "e": 11.28,
+   "line": "m02"
+  },
+  {
+   "w": "Every",
+   "s": 13.4,
+   "e": 13.62,
+   "line": "m03"
+  },
+  {
+   "w": "one",
+   "s": 13.62,
+   "e": 13.82,
+   "line": "m03"
+  },
+  {
+   "w": "of",
+   "s": 13.82,
+   "e": 13.92,
+   "line": "m03"
+  },
+  {
+   "w": "them",
+   "s": 13.92,
+   "e": 14.04,
+   "line": "m03"
+  },
+  {
+   "w": "ordered",
+   "s": 14.04,
+   "e": 14.42,
+   "line": "m03"
+  },
+  {
+   "w": "with",
+   "s": 14.42,
+   "e": 15.02,
+   "line": "m03"
+  },
+  {
+   "w": "one",
+   "s": 15.02,
+   "e": 15.48,
+   "line": "m03"
+  },
+  {
+   "w": "comment",
+   "s": 15.48,
+   "e": 16.0,
+   "line": "m03"
+  },
+  {
+   "w": "on",
+   "s": 16.0,
+   "e": 16.48,
+   "line": "m03"
+  },
+  {
+   "w": "our",
+   "s": 16.48,
+   "e": 16.74,
+   "line": "m03"
+  },
+  {
+   "w": "reel.",
+   "s": 16.74,
+   "e": 17.08,
+   "line": "m03"
+  },
+  {
+   "w": "Now",
+   "s": 17.72,
+   "e": 17.9,
+   "line": "m04"
+  },
+  {
+   "w": "they've",
+   "s": 17.9,
+   "e": 18.14,
+   "line": "m04"
+  },
+  {
+   "w": "got",
+   "s": 18.14,
+   "e": 18.24,
+   "line": "m04"
+  },
+  {
+   "w": "a",
+   "s": 18.24,
+   "e": 18.42,
+   "line": "m04"
+  },
+  {
+   "w": "drink",
+   "s": 18.42,
+   "e": 18.6,
+   "line": "m04"
+  },
+  {
+   "w": "with",
+   "s": 18.6,
+   "e": 18.82,
+   "line": "m04"
+  },
+  {
+   "w": "their",
+   "s": 18.82,
+   "e": 19.02,
+   "line": "m04"
+  },
+  {
+   "w": "name",
+   "s": 19.02,
+   "e": 19.42,
+   "line": "m04"
+  },
+  {
+   "w": "and",
+   "s": 19.42,
+   "e": 20.4,
+   "line": "m04"
+  },
+  {
+   "w": "a",
+   "s": 20.4,
+   "e": 20.54,
+   "line": "m04"
+  },
+  {
+   "w": "seat",
+   "s": 20.54,
+   "e": 20.78,
+   "line": "m04"
+  },
+  {
+   "w": "here.",
+   "s": 20.78,
+   "e": 21.22,
+   "line": "m04"
+  },
+  {
+   "w": "Most",
+   "s": 21.46,
+   "e": 21.66,
+   "line": "m05"
+  },
+  {
+   "w": "votes",
+   "s": 21.66,
+   "e": 21.96,
+   "line": "m05"
+  },
+  {
+   "w": "on",
+   "s": 21.96,
+   "e": 22.16,
+   "line": "m05"
+  },
+  {
+   "w": "Sunday",
+   "s": 22.16,
+   "e": 22.68,
+   "line": "m05"
+  },
+  {
+   "w": "wears",
+   "s": 22.68,
+   "e": 23.06,
+   "line": "m05"
+  },
+  {
+   "w": "the",
+   "s": 23.06,
+   "e": 23.3,
+   "line": "m05"
+  },
+  {
+   "w": "crown.",
+   "s": 23.3,
+   "e": 23.62,
+   "line": "m05"
+  },
+  {
+   "w": "So,",
+   "s": 24.26,
+   "e": 24.52,
+   "line": "m06"
+  },
+  {
+   "w": "what",
+   "s": 24.82,
+   "e": 25.12,
+   "line": "m06"
+  },
+  {
+   "w": "are",
+   "s": 25.12,
+   "e": 25.24,
+   "line": "m06"
+  },
+  {
+   "w": "you",
+   "s": 25.24,
+   "e": 25.32,
+   "line": "m06"
+  },
+  {
+   "w": "having?",
+   "s": 25.32,
+   "e": 25.68,
+   "line": "m06"
+  },
+  {
+   "w": "Comment",
+   "s": 25.68,
+   "e": 25.78,
+   "line": "m06"
+  },
+  {
+   "w": "yours,",
+   "s": 26.3,
+   "e": 26.66,
+   "line": "m07"
+  },
+  {
+   "w": "and",
+   "s": 27.08,
+   "e": 27.32,
+   "line": "m07"
+  },
+  {
+   "w": "I'll",
+   "s": 27.32,
+   "e": 27.46,
+   "line": "m07"
+  },
+  {
+   "w": "make",
+   "s": 27.46,
+   "e": 27.6,
+   "line": "m07"
+  },
+  {
+   "w": "you",
+   "s": 27.6,
+   "e": 27.8,
+   "line": "m07"
+  },
+  {
+   "w": "a",
+   "s": 27.8,
+   "e": 27.92,
+   "line": "m07"
+  },
+  {
+   "w": "recipe",
+   "s": 27.92,
+   "e": 28.18,
+   "line": "m07"
+  },
+  {
+   "w": "with",
+   "s": 28.18,
+   "e": 28.46,
+   "line": "m07"
+  },
+  {
+   "w": "your",
+   "s": 28.46,
+   "e": 28.66,
+   "line": "m07"
+  },
+  {
+   "w": "name",
+   "s": 28.66,
+   "e": 28.94,
+   "line": "m07"
+  },
+  {
+   "w": "in",
+   "s": 28.94,
+   "e": 29.56,
+   "line": "m07"
+  },
+  {
+   "w": "our",
+   "s": 29.56,
+   "e": 29.76,
+   "line": "m07"
+  },
+  {
+   "w": "virtual",
+   "s": 29.76,
+   "e": 30.18,
+   "line": "m07"
+  },
+  {
+   "w": "bar.",
+   "s": 30.18,
+   "e": 30.62,
+   "line": "m07"
+  }
+ ]
+}

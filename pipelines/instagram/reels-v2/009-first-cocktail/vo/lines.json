@@ -1,0 +1,82 @@
+[
+ {
+  "id": "s01",
+  "text": "The Old Fashioned is the oldest cocktail on earth.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael",
+  "pitch_st": 0.5,
+  "take": "vo/hooks2/keep_g3.wav"
+ },
+ {
+  "id": "s02",
+  "text": "It has four ingredients, and its name tells you how it's made.",
+  "preset": "curious",
+  "speed": 0.88,
+  "voice": "bm_lewis",
+  "donor": "am_michael",
+  "pitch_st": 1.0
+ },
+ {
+  "id": "s03",
+  "text": "A newspaper listed all four in 1806: spirits, sugar, water and bitters.",
+  "preset": "neutral",
+  "speed": 0.86,
+  "voice": "bm_lewis",
+  "donor": "am_michael",
+  "pitch_st": -0.5
+ },
+ {
+  "id": "s04",
+  "text": "Made with whiskey, it was called a whiskey cocktail.",
+  "preset": "neutral",
+  "speed": 0.88,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ },
+ {
+  "id": "s05",
+  "text": "But bartenders started making it fancier, with orange liqueur and absinthe.",
+  "preset": "tense",
+  "speed": 0.88,
+  "voice": "bm_lewis",
+  "donor": "am_michael",
+  "pitch_st": 2.5
+ },
+ {
+  "id": "s06",
+  "text": "So drinkers who wanted the plain one asked for it the old way.",
+  "preset": "neutral",
+  "speed": 0.84,
+  "voice": "bm_lewis",
+  "donor": "am_michael",
+  "pitch_st": -0.5
+ },
+ {
+  "id": "s06b",
+  "text": "They ordered an old-fashioned whiskey cocktail.",
+  "preset": "neutral",
+  "speed": 0.86,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ },
+ {
+  "id": "s07",
+  "text": "That's how the Old Fashioned got its name.",
+  "preset": "satisfied",
+  "speed": 0.8,
+  "voice": "bm_lewis",
+  "donor": "am_michael",
+  "pitch_st": -1.0
+ },
+ {
+  "id": "s08",
+  "text": "Send this to a friend who orders one.",
+  "preset": "warm",
+  "speed": 0.92,
+  "voice": "bm_lewis",
+  "donor": "am_michael",
+  "pitch_st": 0.5
+ }
+]

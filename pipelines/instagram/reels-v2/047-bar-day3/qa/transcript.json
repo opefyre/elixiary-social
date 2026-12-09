@@ -1,0 +1,11 @@
+{
+ "audio": "delivery/final.mp4",
+ "model": "small.en",
+ "ref_words": 59,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "This bar lives on the internet. Everyone sitting here is a real person. Each one left a comment on our reel. Marlow made them a drink with their name and gave them a seat. Comment on this reel and your seat shows up here. On Sunday, the most votes wears the crown. Your seat's still empty. What's in yours?",
+ "pass": true
+}

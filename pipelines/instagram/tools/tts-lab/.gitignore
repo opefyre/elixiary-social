@@ -1,0 +1,4 @@
+# Local TTS lab: environments, third-party repo + 8 GB of model weights, logs. Keep scripts/, refs/, samples/ only.
+.venv-*/
+vendor/
+*.log

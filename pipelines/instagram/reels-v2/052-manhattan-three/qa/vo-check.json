@@ -1,0 +1,207 @@
+[
+ {
+  "line": "s01",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/052-manhattan-three/vo/s01.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.47,
+  "onset": 0.03,
+  "offset": 2.4,
+  "pauses": [],
+  "head_db": -88.1,
+  "tail_db": -82.8,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "A Manhattan is only three ingredients:",
+  "heard": "A Manhattan is only three ingredients.",
+  "wps": 2.53,
+  "t_speech": [
+   0.1,
+   2.47
+  ]
+ },
+ {
+  "line": "s02",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/052-manhattan-three/vo/s02.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.46,
+  "onset": 0.04,
+  "offset": 2.39,
+  "pauses": [],
+  "head_db": -99.2,
+  "tail_db": -83.7,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "whiskey, sweet vermouth and bitters.",
+  "heard": "Whiskey, sweet vermouth, and bitters.",
+  "wps": 2.13,
+  "t_speech": [
+   2.72,
+   5.07
+  ]
+ },
+ {
+  "line": "s03",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/052-manhattan-three/vo/s03.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.48,
+  "onset": 0.04,
+  "offset": 3.41,
+  "pauses": [],
+  "head_db": -98.7,
+  "tail_db": -85.0,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.7,
+  "text": "Pour fifty millilitres of rye whiskey into a glass of ice,",
+  "heard": "Pour 50 milliliters of rye whiskey into a glass of ice.",
+  "wps": 3.26,
+  "t_speech": [
+   5.47,
+   8.84
+  ]
+ },
+ {
+  "line": "s04",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/052-manhattan-three/vo/s04.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.27,
+  "onset": 0.04,
+  "offset": 2.19,
+  "pauses": [],
+  "head_db": -109.7,
+  "tail_db": -82.0,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.7,
+  "text": "and twenty millilitres of sweet vermouth.",
+  "heard": "and 20 milliliters of sweet vermouth.",
+  "wps": 2.79,
+  "t_speech": [
+   9.1,
+   11.25
+  ]
+ },
+ {
+  "line": "s05",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/052-manhattan-three/vo/s05.wav",
+  "fail": [],
+  "warn": [
+   "V6 pace 3.45 words/s"
+  ],
+  "dur": 1.57,
+  "onset": 0.05,
+  "offset": 1.5,
+  "pauses": [],
+  "head_db": -105.5,
+  "tail_db": -83.7,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.7,
+  "text": "Add one dash of bitters.",
+  "heard": "Add one dash of bitters.",
+  "wps": 3.45,
+  "t_speech": [
+   11.62,
+   13.07
+  ]
+ },
+ {
+  "line": "s06",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/052-manhattan-three/vo/s06.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.27,
+  "onset": 0.04,
+  "offset": 3.2,
+  "pauses": [
+   [
+    1.84,
+    0.26
+   ]
+  ],
+  "head_db": -99.2,
+  "tail_db": -44.3,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.9,
+  "text": "Then stir, don't shake: all three are clear,",
+  "heard": "Then stir, don't shake, all three are clear.",
+  "wps": 2.53,
+  "t_speech": [
+   13.52,
+   16.68
+  ]
+ },
+ {
+  "line": "s07",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/052-manhattan-three/vo/s07.wav",
+  "fail": [],
+  "warn": [
+   "V6 pace 3.57 words/s"
+  ],
+  "dur": 2.35,
+  "onset": 0.04,
+  "offset": 2.28,
+  "pauses": [],
+  "head_db": -59.5,
+  "tail_db": -81.8,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "and shaking would fill it with cloudy bubbles.",
+  "heard": "and shaking would fill it with cloudy bubbles.",
+  "wps": 3.57,
+  "t_speech": [
+   16.93,
+   19.17
+  ]
+ },
+ {
+  "line": "s08",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/052-manhattan-three/vo/s08.wav",
+  "fail": [],
+  "warn": [
+   "V6 pace 3.58 words/s"
+  ],
+  "dur": 3.18,
+  "onset": 0.04,
+  "offset": 3.11,
+  "pauses": [],
+  "head_db": -91.6,
+  "tail_db": -83.3,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "Strain it into a chilled glass and drop in a cherry.",
+  "heard": "Strain it into a chilled glass and drop in a cherry.",
+  "wps": 3.58,
+  "t_speech": [
+   19.63,
+   22.7
+  ]
+ },
+ {
+  "line": "s09",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/052-manhattan-three/vo/s09.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.11,
+  "onset": 0.05,
+  "offset": 3.04,
+  "pauses": [
+   [
+    1.8,
+    0.31
+   ]
+  ],
+  "head_db": -72.6,
+  "tail_db": -78.8,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.0,
+  "text": "Three bottles. One stir. One Manhattan.",
+  "heard": "Three bottles, one stir, one Manhattan.",
+  "wps": 2.01,
+  "t_speech": [
+   23.25,
+   26.24
+  ]
+ }
+]

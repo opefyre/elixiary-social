@@ -1,0 +1,43 @@
+[
+ {
+  "voice": "bm_george",
+  "id": "s01",
+  "text": "Why three beans on an Espresso Martini?",
+  "preset": "surprised",
+  "speed": 1.12,
+  "pitch_st": 1.0
+ },
+ {
+  "voice": "bm_george",
+  "id": "s02",
+  "text": "The official recipe asks for three, and Italians put three on sambuca too.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bm_george",
+  "id": "s03",
+  "text": "That shot is called con la mosca: with the fly.",
+  "preset": "playful",
+  "speed": 0.92,
+  "pitch_st": 0.0,
+  "tts": "That shot is called con la [mosca](/mˈɒskɑː/): with the fly."
+ },
+ {
+  "voice": "bm_george",
+  "id": "s04",
+  "text": "But in your Espresso Martini, they are wishes: health, wealth and happiness.",
+  "preset": "warm",
+  "speed": 0.86,
+  "pitch_st": -2.5
+ },
+ {
+  "voice": "bm_george",
+  "id": "s05",
+  "text": "So every glass gets three: one wish each.",
+  "preset": "warm",
+  "speed": 0.9,
+  "pitch_st": 0.0
+ }
+]

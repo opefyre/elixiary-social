@@ -1,0 +1,7 @@
+s01|{voice=bf_isabella,speed=1.1}Stop free-pouring your Margarita.
+s02|{voice=bf_isabella,speed=0.95}It only takes three numbers: two, one, one.
+s03|{voice=bf_isabella,speed=0.95}Two parts tequila, one part triple sec, one part lime juice.
+s04|{voice=bf_isabella,speed=0.95}But skip the recipe card: a jigger has two sides.
+s05|{voice=bf_isabella,speed=0.92}One side holds one ounce, the other holds two.
+s06|{voice=bf_isabella,speed=0.9}Use the big side for tequila, the small side for triple sec and lime.
+s07|{voice=bf_isabella,speed=0.85}Shake it with ice, and it's two, one, one every time.

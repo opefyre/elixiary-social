@@ -1,0 +1,32 @@
+{
+ "hA": {
+  "text": "The first cocktail: four ingredients.",
+  "heard": "The first cocktail, four ingredients.",
+  "stress_start": 1.48,
+  "end": 2.27
+ },
+ "hB": {
+  "text": "The Old Fashioned came first.",
+  "heard": "The old -fashioned came first.",
+  "stress_start": 1.17,
+  "end": 1.61
+ },
+ "hC": {
+  "text": "Angry drinkers named the Old Fashioned.",
+  "heard": "Angry drinkers named the old -fashioned.",
+  "stress_start": 2.02,
+  "end": 2.43
+ },
+ "hD": {
+  "text": "You've ordered the first cocktail.",
+  "heard": "You've ordered the first cocktail.",
+  "stress_start": 1.1,
+  "end": 1.6
+ },
+ "hE": {
+  "text": "A newspaper wrote the first cocktail.",
+  "heard": "A newspaper wrote the first cocktail.",
+  "stress_start": 1.56,
+  "end": 2.05
+ }
+}

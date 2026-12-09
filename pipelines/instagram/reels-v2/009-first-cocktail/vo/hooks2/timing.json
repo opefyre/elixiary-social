@@ -1,0 +1,62 @@
+{
+ "g1": {
+  "text": "The Old Fashioned was the very first cocktail in history.",
+  "heard": "The Old Fashioned was the very first cocktail in history.",
+  "stress": 3.07,
+  "end": 3.49
+ },
+ "g2": {
+  "text": "The Old Fashioned was the very first cocktail.",
+  "heard": "The old -fashioned was the very first cocktail.",
+  "stress": 1.89,
+  "end": 2.81
+ },
+ "g3": {
+  "text": "The Old Fashioned is the oldest cocktail on earth.",
+  "heard": "The Old Fashioned is the oldest cocktail on Earth.",
+  "stress": 1.49,
+  "end": 2.87
+ },
+ "g4": {
+  "text": "The Old Fashioned is where every cocktail began.",
+  "heard": "The old -fashioned is where every cocktail began.",
+  "stress": 1.6,
+  "end": 2.88
+ },
+ "g5": {
+  "text": "The Old Fashioned is the original cocktail.",
+  "heard": "The Old -Fashioned is the original cocktail.",
+  "stress": 1.57,
+  "end": 2.59
+ },
+ "g6": {
+  "text": "The Old Fashioned was the first cocktail ever made.",
+  "heard": "The old -fashioned was the first cocktail ever made.",
+  "stress": 1.59,
+  "end": 2.99
+ },
+ "k1": {
+  "text": "The Old Fashioned was the first cocktail.",
+  "heard": "The Old -Fashioned was the first cocktail.",
+  "stress": 1.55,
+  "end": 2.36
+ },
+ "k2": {
+  "text": "Old Fashioned: the world's first cocktail.",
+  "heard": "Old -fashioned, the world's first cocktail.",
+  "stress": 1.68,
+  "end": 2.42
+ },
+ "k3": {
+  "text": "The Old Fashioned is history's first cocktail.",
+  "heard": "The old -fashioned is history's first cocktail.",
+  "stress": 1.91,
+  "end": 2.61
+ },
+ "k4": {
+  "text": "The Old Fashioned is the first cocktail ever.",
+  "heard": "The Old -Fashioned is the first cocktail ever.",
+  "stress": 1.55,
+  "end": 2.72
+ }
+}

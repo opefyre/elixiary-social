@@ -1,0 +1,90 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name these four spirits.",
+  "preset": "intrigued",
+  "speed": 1.22,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s02",
+  "text": "Each one starts as a plant.",
+  "preset": "neutral",
+  "speed": 1.0,
+  "pitch_st": 0.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s03",
+  "text": "Number one: a spiky blue plant with a giant heart.",
+  "preset": "neutral",
+  "speed": 1.02,
+  "pitch_st": 0.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s04",
+  "text": "Tequila: only blue agave can make it.",
+  "preset": "satisfied",
+  "speed": 0.95,
+  "pitch_st": 0.5,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s05",
+  "text": "Number two: a tall grass, full of sweet juice.",
+  "preset": "neutral",
+  "speed": 1.02,
+  "pitch_st": 0.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s06",
+  "text": "Rum: it's made from sugarcane juice or molasses.",
+  "preset": "satisfied",
+  "speed": 0.95,
+  "pitch_st": 0.5,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s07",
+  "text": "Number three: a bunch of white grapes.",
+  "preset": "neutral",
+  "speed": 1.02,
+  "pitch_st": 0.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s08",
+  "text": "Brandy: Cognac is distilled white wine.",
+  "preset": "satisfied",
+  "speed": 0.95,
+  "pitch_st": 0.5,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s09",
+  "text": "But number four is a trap: juniper berries.",
+  "preset": "neutral",
+  "speed": 0.98,
+  "pitch_st": -1.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s10",
+  "text": "Gin? Close, but gin isn't made from juniper: it's a plain spirit, flavoured with the berries.",
+  "preset": "satisfied",
+  "speed": 0.92,
+  "pitch_st": -0.5,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s11",
+  "text": "If you caught the trap, you're a real bartender.",
+  "preset": "neutral",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ }
+]

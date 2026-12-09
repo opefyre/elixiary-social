@@ -1,0 +1,11 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 70,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "Never order whisky straight up. At two bars, it can get you two different drinks. One bartender hears neat, poured from the bottle room temperature. The other hears up, chilled with ice, served with no ice. If you want ice in your glass, say on the rocks. So skip straight up and ask for one of these. Neat up or on the rocks. Save this for your next bar order.",
+ "pass": true
+}

@@ -1,0 +1,7 @@
+s01|Your cocktail order says who you are.
+s02|Aperol Spritz: you took a photo before the first sip.
+s03|Negroni: bitter, strong, and so are you.
+s04|Margarita: salt on the rim, and you start the dancing.
+s05|Old Fashioned: same drink, same bar stool, ten years running.
+s06|Espresso Martini: vodka and coffee, and you never go home.
+s07|Send this to the friend you thought of.

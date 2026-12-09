@@ -1,0 +1,51 @@
+[
+ {
+  "id": "h1",
+  "text": "Why twist orange peel over a Negroni?",
+  "preset": "surprised",
+  "speed": 1.15,
+  "pitch_st": 1.0,
+  "voice": "bm_george"
+ },
+ {
+  "id": "h2",
+  "text": "Why do bartenders twist orange peel over a Negroni?",
+  "preset": "surprised",
+  "speed": 1.22,
+  "pitch_st": 1.0,
+  "voice": "bm_george"
+ },
+ {
+  "id": "h3",
+  "text": "Never skip the orange peel on a Negroni.",
+  "preset": "intrigued",
+  "speed": 1.22,
+  "pitch_st": 1.0,
+  "voice": "bm_george"
+ },
+ {
+  "id": "h4",
+  "text": "A Negroni's orange peel isn't decoration.",
+  "preset": "intrigued",
+  "speed": 1.24,
+  "pitch_st": 1.0,
+  "voice": "bm_george",
+  "tts": "[A](/\u028c/) Negroni's orange peel isn't decoration."
+ },
+ {
+  "id": "h5",
+  "text": "Smell your Negroni before you sip it.",
+  "preset": "intrigued",
+  "speed": 1.22,
+  "pitch_st": 1.0,
+  "voice": "bm_george"
+ },
+ {
+  "id": "h6",
+  "text": "One squeeze changes a Negroni.",
+  "preset": "intrigued",
+  "speed": 1.22,
+  "pitch_st": 1.0,
+  "voice": "bm_george"
+ }
+]

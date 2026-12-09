@@ -1,0 +1,16 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 58,
+ "errors": 1,
+ "wer": 0.0172,
+ "max_wer": 0.06,
+ "differences": [
+  [
+   "pit",
+   "pitch"
+  ]
+ ],
+ "heard": "Every margarita hides a mezcal. Its tequila is one. Mezcal means any agave spirit. Mezcal uses over 30 agaves, mostly from Oaxaca, pitch roasted, so it's smoky. But tequila uses only one, blue agave, mostly from Jalisco. Its hearts are usually steamed, so there's no smoke. So every margarita hides a mezcal, but not every mezcal is tequila.",
+ "pass": true
+}

@@ -1,0 +1,16 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 100,
+ "errors": 1,
+ "wer": 0.01,
+ "max_wer": 0.06,
+ "differences": [
+  [
+   "whisky",
+   "whiskey"
+  ]
+ ],
+ "heard": "Never drink Negroni at noon. Every drink has its hour, so pick your mood and I'll tell you why. A sunny afternoon calls for a spritz. Mostly bubbles over ice. A slow evening is a Negroni. Gin, vermouth, and Campari. Bitter enough to sip slowly. A big night out means an espresso martini. Vodka with a shot of espresso. Good news at midnight gets a French 75. Champagne and gin. Named after a cannon. A rainy night in is a hot toddy. Whiskey and honey in hot water. Mood not on the list. Tell elixiary and it makes your drink.",
+ "pass": true
+}

@@ -1,0 +1,161 @@
+[
+ {
+  "line": "s01",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/055-pina-colada-three/vo/s01.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.74,
+  "onset": 0.04,
+  "offset": 2.67,
+  "pauses": [],
+  "head_db": -91.4,
+  "tail_db": -84.4,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "A Pi\u00f1a Colada is only three ingredients:",
+  "heard": "A pina colada is only three ingredients.",
+  "wps": 3.04,
+  "t_speech": [
+   0.1,
+   2.73
+  ]
+ },
+ {
+  "line": "s02",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/055-pina-colada-three/vo/s02.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.99,
+  "onset": 0.05,
+  "offset": 2.92,
+  "pauses": [],
+  "head_db": -92.2,
+  "tail_db": -83.2,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "white rum, pineapple juice and coconut cream.",
+  "heard": "white rum, pineapple juice, and coconut cream.",
+  "wps": 2.44,
+  "t_speech": [
+   2.98,
+   5.85
+  ]
+ },
+ {
+  "line": "s03",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/055-pina-colada-three/vo/s03.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.92,
+  "onset": 0.04,
+  "offset": 2.85,
+  "pauses": [],
+  "head_db": -96.7,
+  "tail_db": -85.0,
+  "peak_dbfs": -1.74,
+  "rms_db": -16.6,
+  "text": "The official recipe is fifty millilitres of rum,",
+  "heard": "The official recipe is 50 milliliters of rum.",
+  "wps": 2.85,
+  "t_speech": [
+   6.25,
+   9.06
+  ]
+ },
+ {
+  "line": "s04",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/055-pina-colada-three/vo/s04.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.32,
+  "onset": 0.03,
+  "offset": 3.25,
+  "pauses": [],
+  "head_db": -59.2,
+  "tail_db": -83.7,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "fifty of pineapple juice, and thirty of coconut cream.",
+  "heard": "50 of pineapple juice, and 30 of coconut cream.",
+  "wps": 2.8,
+  "t_speech": [
+   9.32,
+   12.54
+  ]
+ },
+ {
+  "line": "s05",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/055-pina-colada-three/vo/s05.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 4.8,
+  "onset": 0.04,
+  "offset": 4.73,
+  "pauses": [],
+  "head_db": -102.5,
+  "tail_db": -83.7,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.7,
+  "text": "Coconut cream is thick and sweet, so blend everything with ice until it's smooth.",
+  "heard": "Coconut cream is thick and sweet, so blend everything with ice until it's smooth.",
+  "wps": 2.99,
+  "t_speech": [
+   12.99,
+   17.68
+  ]
+ },
+ {
+  "line": "s06",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/055-pina-colada-three/vo/s06.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.61,
+  "onset": 0.05,
+  "offset": 2.54,
+  "pauses": [
+   [
+    0.68,
+    0.28
+   ]
+  ],
+  "head_db": -82.3,
+  "tail_db": -82.8,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.7,
+  "text": "No blender? Shake it hard with ice instead.",
+  "heard": "No blender? Shake it hard with ice instead!",
+  "wps": 3.21,
+  "t_speech": [
+   18.08,
+   20.57
+  ]
+ },
+ {
+  "line": "s07",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/055-pina-colada-three/vo/s07.wav",
+  "fail": [],
+  "warn": [
+   "V6 pace 3.56 words/s"
+  ],
+  "dur": 4.04,
+  "onset": 0.05,
+  "offset": 3.98,
+  "pauses": [
+   [
+    2.98,
+    0.29
+   ]
+  ],
+  "head_db": -97.5,
+  "tail_db": -76.8,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "Pour it into a big glass, with a slice of pineapple and a cherry.",
+  "heard": "Pour it into a big glass with a slice of pineapple and a cherry.",
+  "wps": 3.56,
+  "t_speech": [
+   21.12,
+   25.05
+  ]
+ }
+]

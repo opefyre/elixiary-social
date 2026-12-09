@@ -1,0 +1,14 @@
+b01|Vodka, tea and pickle juice.
+b01b|That's a dirty martini, from country singer Dolly Parton's cookbook.
+b02|A normal one is vodka, a splash of vermouth and salty olive brine.
+b03|Her recipe swaps two of those.
+b04|Unsweetened tea goes in where the vermouth would be,
+b04b|and gives the drink a bitter taste.
+b05|Instead of olive brine, it uses brine from giardiniera,
+b05b|a jar of Italian pickled vegetables.
+b06|So it still tastes like a dirty martini, but more sour and a little spicy.
+b07|To make it, stir equal parts vodka and tea with ice,
+b07a|plus a spoonful of that brine.
+b07b|Then strain it over fresh ice,
+b08|and finish it with an olive, and a few pieces from the jar.
+b09|Send it to the friend who orders their martini dirty.

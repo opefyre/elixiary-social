@@ -1,0 +1,42 @@
+[
+ {
+  "id": "h1",
+  "text": "Margarita salt is the most important ingredient.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "af_bella"
+ },
+ {
+  "id": "h2",
+  "text": "Margarita salt tricks your tongue.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "af_bella"
+ },
+ {
+  "id": "h3",
+  "text": "Your margarita is more bitter without salt.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "af_bella"
+ },
+ {
+  "id": "h4",
+  "text": "Margarita salt isn't there to make it salty.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "af_bella"
+ },
+ {
+  "id": "h5",
+  "text": "Margarita salt switches off bitterness.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "af_bella"
+ }
+]

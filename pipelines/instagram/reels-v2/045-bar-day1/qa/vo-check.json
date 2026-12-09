@@ -1,0 +1,172 @@
+[
+ {
+  "line": "s01",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/045-bar-day1/vo/s01.wav",
+  "fail": [],
+  "warn": [
+   "V6 pace 3.76 words/s"
+  ],
+  "dur": 3.75,
+  "onset": 0.43,
+  "offset": 3.09,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -103.5,
+  "peak_dbfs": -8.32,
+  "rms_db": -26.3,
+  "text": "Every person in this bar got here with one comment.",
+  "heard": "Every person in this bar got here with one comment.",
+  "wps": 3.76,
+  "t_speech": [
+   0.07,
+   2.73
+  ]
+ },
+ {
+  "line": "s02",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/045-bar-day1/vo/s02.wav",
+  "fail": [],
+  "warn": [
+   "V6 pace 3.54 words/s"
+  ],
+  "dur": 2.825,
+  "onset": 0.35,
+  "offset": 2.33,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -98.8,
+  "peak_dbfs": -9.32,
+  "rms_db": -27.0,
+  "text": "They told our bartender what they love...",
+  "heard": "They told our bartender what they love.",
+  "wps": 3.54,
+  "t_speech": [
+   3.01,
+   4.99
+  ]
+ },
+ {
+  "line": "s03",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/045-bar-day1/vo/s03.wav",
+  "fail": [],
+  "warn": [
+   "V6 pace 4.32 words/s"
+  ],
+  "dur": 4.325,
+  "onset": 0.51,
+  "offset": 3.52,
+  "pauses": [
+   [
+    2.28,
+    0.29
+   ]
+  ],
+  "head_db": -108.1,
+  "tail_db": -98.8,
+  "peak_dbfs": -7.21,
+  "rms_db": -25.4,
+  "text": "...and Marlow made each of them a drink, with their name on it.",
+  "heard": "And Marlowe made each of them a drink, with their name on it.",
+  "wps": 4.32,
+  "t_speech": [
+   5.13,
+   8.14
+  ]
+ },
+ {
+  "line": "s04",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/045-bar-day1/vo/s04.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 4.125,
+  "onset": 0.32,
+  "offset": 3.61,
+  "pauses": [
+   [
+    1.28,
+    0.37
+   ]
+  ],
+  "head_db": -105.9,
+  "tail_db": -111.1,
+  "peak_dbfs": -9.03,
+  "rms_db": -26.5,
+  "text": "Now they're competing. Most votes this week wears the crown.",
+  "heard": "Now they're competing. Most votes this week wears the crown.",
+  "wps": 3.04,
+  "t_speech": [
+   8.52,
+   11.81
+  ]
+ },
+ {
+  "line": "s05",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/045-bar-day1/vo/s05.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 7.15,
+  "onset": 0.4,
+  "offset": 6.49,
+  "pauses": [
+   [
+    4.18,
+    0.52
+   ]
+  ],
+  "head_db": -108.1,
+  "tail_db": -107.9,
+  "peak_dbfs": -7.49,
+  "rms_db": -26.1,
+  "text": "Top of the month wins a free year of our top Elixiary subscription, and their drink joins our library.",
+  "heard": "Top of the Month wins a free year of our top elixir -y subscription, and their drink joins our library.",
+  "wps": 3.12,
+  "t_speech": [
+   12.14,
+   18.23
+  ]
+ },
+ {
+  "line": "s06",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/045-bar-day1/vo/s06.wav",
+  "fail": [],
+  "warn": [
+   "V6 pace 3.57 words/s"
+  ],
+  "dur": 2.25,
+  "onset": 0.32,
+  "offset": 1.72,
+  "pauses": [],
+  "head_db": -106.2,
+  "tail_db": -99.3,
+  "peak_dbfs": -8.19,
+  "rms_db": -27.1,
+  "text": "This seat is still empty.",
+  "heard": "This seat is still empty.",
+  "wps": 3.57,
+  "t_speech": [
+   18.68,
+   20.08
+  ]
+ },
+ {
+  "line": "s07",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/045-bar-day1/vo/s07.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.3,
+  "onset": 0.4,
+  "offset": 1.64,
+  "pauses": [],
+  "head_db": -106.8,
+  "tail_db": -98.3,
+  "peak_dbfs": -9.88,
+  "rms_db": -26.3,
+  "text": "So... what's in yours?",
+  "heard": "So, what's in yours?",
+  "wps": 3.23,
+  "t_speech": [
+   20.52,
+   21.76
+  ]
+ }
+]

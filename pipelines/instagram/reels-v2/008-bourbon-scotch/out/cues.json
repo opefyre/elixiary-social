@@ -1,0 +1,214 @@
+[
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/008-bourbon-scotch/vo/s01.wav",
+  "t": -0.26,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/008-bourbon-scotch/vo/s02.wav",
+  "t": 1.72,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/008-bourbon-scotch/vo/s03.wav",
+  "t": 5.24,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/008-bourbon-scotch/vo/s04.wav",
+  "t": 9.14,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/008-bourbon-scotch/vo/s05.wav",
+  "t": 12.85,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/008-bourbon-scotch/vo/s06.wav",
+  "t": 17.15,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/008-bourbon-scotch/vo/s07.wav",
+  "t": 20.18,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/music/t1-explainer-warm.mp3",
+  "t": 2.06,
+  "from": 13.97,
+  "dur": 3.42,
+  "vol": -19,
+  "fade_in": 0.05,
+  "fade_out": 0.08,
+  "bus": "music"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/music/t1-explainer-warm.mp3",
+  "t": 5.4,
+  "from": 17.31,
+  "dur": 3.95,
+  "vol": -17,
+  "fade_in": 0.08,
+  "fade_out": 0.08,
+  "bus": "music"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/music/t1-explainer-warm.mp3",
+  "t": 9.27,
+  "from": 21.18,
+  "dur": 3.69,
+  "vol": -22,
+  "fade_in": 0.08,
+  "fade_out": 0.08,
+  "bus": "music"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/music/t1-explainer-warm.mp3",
+  "t": 12.88,
+  "from": 24.79,
+  "dur": 4.24,
+  "vol": -14,
+  "fade_in": 0.08,
+  "fade_out": 0.08,
+  "bus": "music"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/music/t1-explainer-warm.mp3",
+  "t": 17.04,
+  "from": 28.95,
+  "dur": 0.41,
+  "vol": -24,
+  "fade_in": 0.08,
+  "fade_out": 0.08,
+  "bus": "music"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/music/t1-explainer-warm.mp3",
+  "t": 17.37,
+  "from": 29.28,
+  "dur": 2.86,
+  "vol": -16,
+  "fade_in": 0.08,
+  "fade_out": 0.08,
+  "bus": "music"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/music/t1-explainer-warm.mp3",
+  "t": 20.15,
+  "from": 32.06,
+  "dur": 0.44,
+  "vol": -28,
+  "fade_in": 0.08,
+  "fade_out": 0.08,
+  "bus": "music"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/music/t1-explainer-warm.mp3",
+  "t": 20.51,
+  "from": 32.42,
+  "dur": 3.17,
+  "vol": -3,
+  "fade_in": 0.08,
+  "fade_out": 0.04,
+  "bus": "music"
+ },
+ {
+  "file": "/Users/aboshifb/.claude/skills/brag/assets/sfx/impact/impactWood_light_002.ogg",
+  "t": 0.04,
+  "vol": -18.3,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/.claude/skills/brag/assets/sfx/impact/impactPlank_medium_001.ogg",
+  "t": 1.36,
+  "vol": -18.3,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/.claude/skills/brag/assets/sfx/impact/impactWood_light_000.ogg",
+  "t": 2.17,
+  "vol": -24.3,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/.claude/skills/brag/assets/sfx/impact/impactWood_light_003.ogg",
+  "t": 2.36,
+  "vol": -24.3,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/.claude/skills/brag/assets/sfx/impact/impactWood_light_001.ogg",
+  "t": 3.89,
+  "vol": -24.3,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/.claude/skills/brag/assets/sfx/impact/impactWood_light_004.ogg",
+  "t": 4.24,
+  "vol": -24.3,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/sizzle.wav",
+  "t": 8.0,
+  "vol": -24.3,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-rubber-stamp.wav",
+  "t": 10.9,
+  "vol": -14.3,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-waves.wav",
+  "t": 11.58,
+  "vol": -37.7,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/.claude/skills/brag/assets/sfx/impact/impactWood_heavy_001.ogg",
+  "t": 13.12,
+  "vol": -19.9,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-bottle-set.wav",
+  "t": 15.75,
+  "vol": -18.3,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/.claude/skills/brag/assets/sfx/impact/impactGlass_light_002.ogg",
+  "t": 17.41,
+  "vol": -22.1,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-ice-clink.wav",
+  "t": 20.92,
+  "vol": -18.3,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/.claude/skills/brag/assets/sfx/impact/impactGlass_light_001.ogg",
+  "t": 22.48,
+  "vol": -20.3,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/brand-sound/logo-a-clink.wav",
+  "t": 23.68,
+  "vol": -4,
+  "bus": "sfx"
+ }
+]

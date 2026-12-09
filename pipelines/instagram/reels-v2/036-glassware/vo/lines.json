@@ -1,0 +1,66 @@
+[
+ {
+  "id": "s01",
+  "text": "One rule picks every cocktail's glass.",
+  "preset": "intrigued",
+  "speed": 1.34,
+  "pitch_st": 1.0,
+  "voice": "bm_george",
+  "donor": "am_michael"
+ },
+ {
+  "id": "s02",
+  "text": "Is there ice in the glass?",
+  "preset": "curious",
+  "speed": 1.12,
+  "pitch_st": 0.5,
+  "voice": "bm_george",
+  "donor": "am_michael"
+ },
+ {
+  "id": "s03",
+  "text": "An Espresso Martini has no ice, so it gets a stem: hands can't warm it.",
+  "preset": "neutral",
+  "speed": 1.15,
+  "pitch_st": 0.0,
+  "voice": "bm_george",
+  "donor": "am_michael"
+ },
+ {
+  "id": "s04",
+  "text": "But a Negroni sits on ice, so it goes in a short rocks glass.",
+  "preset": "tense",
+  "speed": 1.1,
+  "pitch_st": 1.0,
+  "voice": "bm_george",
+  "donor": "am_michael"
+ },
+ {
+  "id": "s05",
+  "text": "Add a fizzy mixer, like a Gin and Tonic, and it goes tall: a highball.",
+  "preset": "intrigued",
+  "speed": 1.15,
+  "pitch_st": 0.5,
+  "voice": "bm_george",
+  "donor": "am_michael"
+ },
+ {
+  "id": "s06",
+  "text": "And an Aperol Spritz, wine on ice, gets a big wine glass.",
+  "preset": "satisfied",
+  "speed": 1.07,
+  "pitch_st": -1.5,
+  "voice": "bm_george",
+  "donor": "am_michael",
+  "tts": "And an [Aperol](/ˈɑːpəɹɒl/) Spritz, wine on ice, gets a big wine glass."
+ },
+ {
+  "id": "s07",
+  "text": "So check the ice first, and the glass picks itself.",
+  "preset": "warm",
+  "speed": 1.12,
+  "pitch_st": -1.0,
+  "voice": "bm_george",
+  "donor": "am_michael"
+ }
+]

@@ -1,0 +1,17 @@
+<style>
+  @font-face { font-family: "Archivo"; src: url("assets/Archivo.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: block; }
+  :root { --bg:#2a1f18;--fg:#2B211C;--hot:#B8322A;--line:#2B211C;--lw:10px;--campari:#B8322A;--vermouth:#6A2A20;--gin:#E6EEE8;--soda:#F5ECDD;--bubble:#FFFFFF;--paper:#F5ECDD;--badge:#F5ECDD;--srcbg:#F5ECDD;--srcfg:#2B211C; }
+  .cap{font-family:Archivo;font-weight:800;letter-spacing:-.02em;line-height:1.12;color:var(--fg)}
+  .cap .w{margin:6px;padding:2px 20px 8px;background:#F5ECDD;border-radius:3px;box-shadow:0 2px 0 rgba(0,0,0,.08),8px 14px 18px rgba(30,15,5,.35)}
+  .cap .w.hot{background:var(--hot);color:#F5ECDD}
+  .tag{font-family:Archivo;font-weight:700;background:#F5ECDD;color:var(--fg);padding:6px 18px;border-radius:3px;box-shadow:8px 12px 16px rgba(30,15,5,.3)}
+  .tag.hot{background:var(--hot);color:#F5ECDD} .tag.url{background:none;box-shadow:none;color:#F5ECDD} .tag.center{background:none;box-shadow:none;color:#F5ECDD}
+  .tag.year{background:#F5ECDD} .dim{background:#3a2a20}
+</style>
+<script>
+  window.THEME = {"plates": {"count": "assets/img-cutpaper-count.png", "bar": "assets/img-cutpaper-bar.png", "hero": "assets/img-cutpaper.png"}, "frames": {"count": [[540, 1000, 1.0], [540, 1000, 1.4], [500, 1250, 1.25]], "bar": [[540, 1000, 1.0], [760, 850, 1.5], [300, 1200, 1.5], [810, 780, 2.0]], "hero": [[540, 1450, 1.7], [540, 1480, 2.0]]}, "camEase": "sine.inOut", "style": "tab", "drops": {"x": 800, "y": 1080, "s": 0.7}, "clips": [{"id": "v-bar", "file": "cutpaper-bar.mp4", "keys": ["bar"], "start": 20.02, "dur": 5.04, "frames": [[540, 1000, 1.0], [760, 850, 1.5], [300, 1200, 1.5], [810, 780, 2.0]]}]};
+</script>
+<!--story--><video id="v-bar" class="clip clipv" src="assets/clip-cutpaper-bar.mp4" data-start="20.02" data-duration="5.04" muted playsinline></video>
+<!--body-->
+  
+  <div id="grain" style="position:absolute;inset:-40px;opacity:0.08;background-image:url(assets/grain.png);mix-blend-mode:overlay;z-index:40"></div>

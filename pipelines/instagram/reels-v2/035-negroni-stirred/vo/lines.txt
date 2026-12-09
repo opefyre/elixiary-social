@@ -1,0 +1,6 @@
+s01|Why is a Negroni stirred, not shaken?
+s02|Every drop in it is alcohol: gin, Campari and sweet vermouth.
+s03|Shaking whips tiny air bubbles into a drink, so it turns frothy and cloudy.
+s04|That froth suits lemon juice, but a Negroni should stay smooth, with no bubbles.
+s05|So stir on ice: it chills with less water and stays clear and silky.
+s06|If every drop is alcohol, stir it, never shake it.

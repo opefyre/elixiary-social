@@ -1,0 +1,20 @@
+[
+ {
+  "post_id": "post_0mw97fn4593t9p2zqmxt3",
+  "account": "sandbox",
+  "scheduled_at": "2026-11-18T18:00:00Z",
+  "status": "draft",
+  "valid": true,
+  "video_sha": "e1e285a85bd0",
+  "owner_yes": null
+ },
+ {
+  "post_id": "post_0mw97g26uig8zp93tdxqw",
+  "account": "elixiary.ai",
+  "scheduled_at": "2026-11-18T18:00:00Z",
+  "status": "scheduled",
+  "valid": true,
+  "video_sha": "e1e285a85bd0",
+  "owner_yes": "Post / yes, Wed 18 Nov 18:00, trial reel with performance switch (owner, 2026-11-09, via ask tool)"
+ }
+]

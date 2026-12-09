@@ -1,0 +1,4 @@
+usage: arc_check.py [-h] --mix MIX --cues CUES --root ROOT [--lines LINES]
+                    [--timeline TIMELINE] [--reveal REVEAL] [--speed-arc]
+                    [--json JSON]
+arc_check.py: error: argument --json: expected one argument

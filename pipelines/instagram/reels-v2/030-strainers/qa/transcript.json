@@ -1,0 +1,11 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 65,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "Why strain a margarita twice? Because each strainer catches something different. The spring strainer holds back the ice cubes, but tiny ice shards and lime pulp slip through, so a fine mesh strainer underneath catches the rest. That's a double strain. A silky margarita with no ice chips watering down your first sip. Do it for any shaken drink, especially one served with no ice.",
+ "pass": true
+}

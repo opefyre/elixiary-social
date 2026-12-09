@@ -1,0 +1,90 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can sort these four cocktails.",
+  "preset": "intrigued",
+  "speed": 1.2,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s02",
+  "text": "Sour, highball, or spirit-forward?",
+  "preset": "curious",
+  "speed": 1.0,
+  "pitch_st": 0.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s03",
+  "text": "Number one: a Gin and Tonic.",
+  "preset": "neutral",
+  "speed": 1.0,
+  "pitch_st": 0.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s04",
+  "text": "Highball: a spirit, topped with a fizzy mixer.",
+  "preset": "satisfied",
+  "speed": 0.95,
+  "pitch_st": 0.5,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s05",
+  "text": "Number two: an Old Fashioned.",
+  "preset": "neutral",
+  "speed": 1.0,
+  "pitch_st": 0.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s06",
+  "text": "Spirit-forward: whiskey, sugar and bitters, no juice.",
+  "preset": "satisfied",
+  "speed": 0.95,
+  "pitch_st": 0.5,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s07",
+  "text": "Number three: a Margarita.",
+  "preset": "neutral",
+  "speed": 1.0,
+  "pitch_st": 0.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s08",
+  "text": "Sour: tequila, lime juice and orange liqueur.",
+  "preset": "satisfied",
+  "speed": 0.95,
+  "pitch_st": 0.5,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s09",
+  "text": "But number four is a trap: a Manhattan, in the Margarita's glass.",
+  "preset": "tense",
+  "speed": 0.98,
+  "pitch_st": -1.0,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s10",
+  "text": "Spirit-forward: whiskey and vermouth, and not a drop of juice.",
+  "preset": "surprised",
+  "speed": 0.9,
+  "pitch_st": -0.5,
+  "voice": "am_adam"
+ },
+ {
+  "id": "s11",
+  "text": "If you got all four, you think like a bartender.",
+  "preset": "warm",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "am_adam"
+ }
+]

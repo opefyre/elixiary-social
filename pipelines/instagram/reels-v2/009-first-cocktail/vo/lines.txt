@@ -1,0 +1,9 @@
+s01|The Old Fashioned is the oldest cocktail on earth.
+s02|It has four ingredients, and its name tells you how it's made.
+s03|A newspaper listed all four in 1806: spirits, sugar, water and bitters.
+s04|Made with whiskey, it was called a whiskey cocktail.
+s05|But bartenders started making it fancier, with orange liqueur and absinthe.
+s06|So drinkers who wanted the plain one asked for it the old way.
+s06b|They ordered an old-fashioned whiskey cocktail.
+s07|That's how the Old Fashioned got its name.
+s08|Send this to a friend who orders one.

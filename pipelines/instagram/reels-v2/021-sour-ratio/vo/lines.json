@@ -1,0 +1,58 @@
+[
+ {
+  "id": "s01",
+  "text": "Stop following Whiskey Sour recipes.",
+  "preset": "intrigued",
+  "speed": 1.13,
+  "pitch_st": 1.5,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "s02",
+  "text": "You only need three numbers: two, one, one.",
+  "preset": "playful",
+  "speed": 0.95,
+  "pitch_st": 0.5,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "s03",
+  "text": "Two parts whiskey, one part sugar syrup, one part lemon juice.",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "s04",
+  "text": "But swap the parts: tequila, triple sec and lime make a Margarita.",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 1.5,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "s05",
+  "text": "So rum, sugar and lime give you a Daiquiri.",
+  "preset": "playful",
+  "speed": 0.93,
+  "pitch_st": 0.5,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "s06",
+  "text": "If it's too sweet, use less syrup.",
+  "preset": "warm",
+  "speed": 0.9,
+  "pitch_st": -2.0,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "s07",
+  "text": "Two, one, one: that's every sour you'll ever need.",
+  "preset": "warm",
+  "speed": 0.85,
+  "pitch_st": -2.5,
+  "voice": "bf_emma"
+ }
+]

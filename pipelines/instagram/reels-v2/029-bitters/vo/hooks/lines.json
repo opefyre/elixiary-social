@@ -1,0 +1,8 @@
+[
+ {"id":"h1","text":"Why does an Old Fashioned need bitters?","preset":"intrigued","speed":1.08,"pitch_st":1.5,"voice":"bf_emma"},
+ {"id":"h2","text":"An Old Fashioned without bitters is sweet whiskey.","preset":"intrigued","speed":1.08,"pitch_st":1.5,"voice":"bf_emma"},
+ {"id":"h3","text":"Never skip the bitters in an Old Fashioned.","preset":"intrigued","speed":1.08,"pitch_st":1.5,"voice":"bf_emma"},
+ {"id":"h4","text":"Old Fashioned bitters are cocktail salt.","preset":"intrigued","speed":1.08,"pitch_st":1.5,"voice":"bf_emma"},
+ {"id":"h5","text":"Two dashes make an Old Fashioned.","preset":"intrigued","speed":1.08,"pitch_st":1.5,"voice":"bf_emma"},
+ {"id":"h6","text":"What are bitters in an Old Fashioned?","preset":"curious","speed":1.08,"pitch_st":1.5,"voice":"bf_emma"}
+]

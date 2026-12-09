@@ -1,0 +1,241 @@
+[
+ {
+  "line": "c01",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/048-bar-challenge/vo/c01.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.388,
+  "onset": 0.02,
+  "offset": 2.37,
+  "pauses": [],
+  "head_db": -82.0,
+  "tail_db": -49.2,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.6,
+  "text": "Got anything with vodka, beer... and J\u00e4germeister?",
+  "heard": "Got anything with vodka, beer, and Jagermeister?",
+  "wps": 3.4,
+  "t_speech": [
+   0.04,
+   2.39
+  ]
+ },
+ {
+  "line": "m01",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/048-bar-challenge/vo/m01.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.79,
+  "onset": 0.04,
+  "offset": 0.76,
+  "pauses": [],
+  "head_db": -180.0,
+  "tail_db": -64.4,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.7,
+  "text": "...Say less.",
+  "heard": "Say less.",
+  "wps": 2.78,
+  "t_speech": [
+   3.1,
+   3.82
+  ]
+ },
+ {
+  "line": "c02",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/048-bar-challenge/vo/c02.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.13,
+  "onset": 0.04,
+  "offset": 1.09,
+  "pauses": [],
+  "head_db": -180.0,
+  "tail_db": -85.5,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.8,
+  "text": "...okay, that's good.",
+  "heard": "Okay, that's good.",
+  "wps": 2.86,
+  "t_speech": [
+   7.5,
+   8.55
+  ]
+ },
+ {
+  "line": "c03",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/048-bar-challenge/vo/c03.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.62,
+  "onset": 0.04,
+  "offset": 1.59,
+  "pauses": [
+   [
+    0.52,
+    0.34
+   ]
+  ],
+  "head_db": -180.0,
+  "tail_db": -53.8,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.8,
+  "text": "Peach. And carrot.",
+  "heard": "Peach and Carrot",
+  "wps": 1.94,
+  "t_speech": [
+   9.0,
+   10.55
+  ]
+ },
+ {
+  "line": "m02",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/048-bar-challenge/vo/m02.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.77,
+  "onset": 0.04,
+  "offset": 0.74,
+  "pauses": [],
+  "head_db": -178.2,
+  "tail_db": -55.6,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.0,
+  "text": "Say less.",
+  "heard": "Say less.",
+  "wps": 2.86,
+  "t_speech": [
+   10.67,
+   11.37
+  ]
+ },
+ {
+  "line": "m03",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/048-bar-challenge/vo/m03.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.9,
+  "onset": 0.05,
+  "offset": 3.87,
+  "pauses": [
+   [
+    1.16,
+    0.4
+   ]
+  ],
+  "head_db": -180.0,
+  "tail_db": -49.5,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.7,
+  "text": "Every one of them ordered with one comment on our reel.",
+  "heard": "Every one of them ordered with one comment on our reel.",
+  "wps": 2.88,
+  "t_speech": [
+   13.41,
+   17.23
+  ]
+ },
+ {
+  "line": "m04",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/048-bar-challenge/vo/m04.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.632,
+  "onset": 0.02,
+  "offset": 3.6,
+  "pauses": [
+   [
+    1.91,
+    0.74
+   ]
+  ],
+  "head_db": -121.0,
+  "tail_db": -53.9,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.9,
+  "text": "Now they've got a drink with their name, and a seat here.",
+  "heard": "Now they've got a drink with their name and a seat here.",
+  "wps": 3.35,
+  "t_speech": [
+   17.68,
+   21.26
+  ]
+ },
+ {
+  "line": "m05",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/048-bar-challenge/vo/m05.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.41,
+  "onset": 0.04,
+  "offset": 2.38,
+  "pauses": [],
+  "head_db": -180.0,
+  "tail_db": -46.1,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.2,
+  "text": "Most votes on Sunday wears the crown.",
+  "heard": "Most votes on Sunday wears the crown.",
+  "wps": 2.99,
+  "t_speech": [
+   21.46,
+   23.8
+  ]
+ },
+ {
+  "line": "m06",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/048-bar-challenge/vo/m06.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.603,
+  "onset": 0.05,
+  "offset": 1.57,
+  "pauses": [
+   [
+    0.37,
+    0.44
+   ]
+  ],
+  "head_db": -180.0,
+  "tail_db": -55.8,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "So. What are you having?",
+  "heard": "So, what are you having?",
+  "wps": 3.29,
+  "t_speech": [
+   24.26,
+   25.78
+  ]
+ },
+ {
+  "line": "m07",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/048-bar-challenge/vo/m07.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 4.75,
+  "onset": 0.05,
+  "offset": 4.72,
+  "pauses": [
+   [
+    0.81,
+    0.38
+   ],
+   [
+    3.08,
+    0.36
+   ]
+  ],
+  "head_db": -180.0,
+  "tail_db": -46.9,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.7,
+  "text": "Comment yours, and I'll make you a recipe with your name, in our virtual bar.",
+  "heard": "Comment yours and I'll make you a recipe with your name in our virtual bar.",
+  "wps": 3.21,
+  "t_speech": [
+   26.09,
+   30.76
+  ]
+ }
+]

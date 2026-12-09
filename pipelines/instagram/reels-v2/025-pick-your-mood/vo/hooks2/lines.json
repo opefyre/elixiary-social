@@ -1,0 +1,8 @@
+[
+ {"id":"h6","text":"Never drink Negroni before sunset.","preset":"surprised","speed":1.0,"pitch_st":1.0,"voice":"af_heart"},
+ {"id":"h7","text":"Never drink Negroni at noon.","preset":"surprised","speed":1.0,"pitch_st":1.0,"voice":"af_heart"},
+ {"id":"h8","text":"Negroni at noon is a crime.","preset":"surprised","speed":1.0,"pitch_st":1.0,"voice":"af_heart"},
+ {"id":"h9","text":"Never order Espresso Martinis before dark.","preset":"surprised","speed":1.0,"pitch_st":1.0,"voice":"af_heart"},
+ {"id":"h10","text":"Never drink Negroni before sunset, unless it's a Spritz.","preset":"surprised","speed":1.0,"pitch_st":1.0,"voice":"af_heart"},
+ {"id":"h6t","text":"Never drink Negroni before sunset.","preset":"tense","speed":1.0,"pitch_st":1.0,"voice":"af_heart"}
+]

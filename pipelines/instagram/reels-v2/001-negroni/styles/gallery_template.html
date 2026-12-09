@@ -1,0 +1,55 @@
+<title>Negroni Look Book</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700&family=Instrument+Sans:wght@400;600&display=swap">
+<style>
+/* Layout: a contact-sheet of large 9:16 frames, each with its spec beside it; quiet chrome so the frames do the talking */
+:root{--bg:#f3efe9;--fg:#1c1714;--muted:#6d625a;--line:#ddd3c8;--accent:#a3261f;--card:#fbf8f4;
+--display:"Fraunces",Georgia,"Times New Roman",serif;--body:"Instrument Sans",system-ui,-apple-system,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141110;--fg:#efe7df;--muted:#a69a90;--line:#2c2623;--accent:#e2574c;--card:#1c1816;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141110;--fg:#efe7df;--muted:#a69a90;--line:#2c2623;--accent:#e2574c;--card:#1c1816;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 var(--body)}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 80px}
+header{display:grid;gap:10px;margin-bottom:36px;max-width:68ch}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0}
+h1{font:700 clamp(32px,5vw,52px)/1.05 var(--display);margin:0;text-wrap:balance}
+header p{margin:0;color:var(--muted)}
+.hook{font-family:var(--display);font-style:italic;color:var(--fg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:28px}
+.card{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:20px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+figure{margin:0}
+figure img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:8px;display:block;cursor:zoom-in}
+.info{min-width:0;display:grid;align-content:start;gap:8px}
+.fam{margin:0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+h2{margin:0;font:700 26px/1.15 var(--display)}
+.n{color:var(--accent);font-variant-numeric:tabular-nums;font-size:.7em;vertical-align:.25em;margin-right:4px}
+.desc{margin:0}
+dl{margin:6px 0 0;display:grid;gap:4px}
+dt{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+dd{margin:0}
+footer{margin-top:40px;color:var(--muted);max-width:70ch}
+footer a{color:var(--accent)}
+dialog{border:none;padding:0;background:transparent;max-width:min(92vw,560px)}
+dialog img{width:100%;border-radius:10px;display:block}
+dialog::backdrop{background:rgba(0,0,0,.8)}
+@media (max-width:620px){.card{grid-template-columns:1fr}}
+</style>
+<div class="wrap">
+<header>
+  <p class="eyebrow">Elixiary · sample reel 001 · pick a look</p>
+  <h1>Twelve looks for the Negroni reel</h1>
+  <p>Every frame shows the same opening moment, <span class="hook">“no more than 20 a day”</span>, so you can compare the looks directly. These are stills straight from the image model (its lettering is rough; the real reel sets the type in code). Tap a frame to see it bigger. Pick one or two and I’ll animate the first five seconds with Emma’s voice.</p>
+</header>
+<main class="grid">
+<!--CARDS-->
+</main>
+<footer>
+  <p>Want to see these styles in motion first? The AI Style Atlas shows each one as a short animated explainer: <a href="https://www.futurepedia.io/resources/ai-style-atlas" target="_blank" rel="noopener">futurepedia.io/resources/ai-style-atlas</a> (look for Editorial Essay Collage, Flat-Vector Science, Soft 3D Clay, Cut-Paper Diorama, Risograph Zine, Botanical Plate, Claymation Set, Isometric Pastel, International Typographic Style, Neon Sign at Night, Papercraft Models).</p>
+</footer>
+</div>
+<dialog id="zoom"><img alt=""></dialog>
+<script>
+const dlg=document.getElementById('zoom'),zi=dlg.querySelector('img');
+document.querySelectorAll('figure img').forEach(i=>i.addEventListener('click',()=>{zi.src=i.src;zi.alt=i.alt;dlg.showModal()}));
+dlg.addEventListener('click',()=>dlg.close());
+</script>

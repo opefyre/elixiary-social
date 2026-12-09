@@ -1,0 +1,284 @@
+[
+ {
+  "line": "b01",
+  "file": "vo/b01.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -23.7 dB RMS (target -16.5 +-1.5)",
+   "V6 pace 4.42 words/s"
+  ],
+  "dur": 2.95,
+  "onset": 0.39,
+  "offset": 2.2,
+  "pauses": [],
+  "head_db": -108.1,
+  "tail_db": -101.2,
+  "peak_dbfs": -7.1,
+  "rms_db": -23.7,
+  "text": "Gin is vodka with a tree in it.",
+  "heard": "Gin is vodka with a tree in it.",
+  "wps": 4.42
+ },
+ {
+  "line": "b02",
+  "file": "vo/b02.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.1 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 4.425,
+  "onset": 0.27,
+  "offset": 3.64,
+  "pauses": [
+   [
+    1.9,
+    0.3
+   ]
+  ],
+  "head_db": -106.5,
+  "tail_db": -109.5,
+  "peak_dbfs": -6.18,
+  "rms_db": -24.1,
+  "text": "Both start as the same spirit: clear and almost tasteless.",
+  "heard": "Both start as the same spirit, clear and almost tasteless.",
+  "wps": 2.97
+ },
+ {
+  "line": "b03",
+  "file": "vo/b03.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.6 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 3.425,
+  "onset": 0.27,
+  "offset": 2.65,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -109.9,
+  "peak_dbfs": -6.55,
+  "rms_db": -24.6,
+  "text": "Bottle it as it is, and that's vodka.",
+  "heard": "Bottle it as it is, and that's vodka.",
+  "wps": 3.36
+ },
+ {
+  "line": "b04",
+  "file": "vo/b04.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.2 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 3.5,
+  "onset": 0.27,
+  "offset": 2.68,
+  "pauses": [],
+  "head_db": -108.1,
+  "tail_db": -107.3,
+  "peak_dbfs": -4.69,
+  "rms_db": -24.2,
+  "text": "To make gin, you add plants to it.",
+  "heard": "To make gin, you add plants to it.",
+  "wps": 3.32
+ },
+ {
+  "line": "b05",
+  "file": "vo/b05.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.1 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 5.325,
+  "onset": 0.3,
+  "offset": 4.53,
+  "pauses": [
+   [
+    3.58,
+    0.36
+   ]
+  ],
+  "head_db": -109.5,
+  "tail_db": -111.1,
+  "peak_dbfs": -7.18,
+  "rms_db": -24.1,
+  "text": "Makers choose which ones, but by law, one must taste strongest: juniper.",
+  "heard": "Makers choose which ones but by law one must taste strongest, Juniper.",
+  "wps": 2.84
+ },
+ {
+  "line": "b06",
+  "file": "vo/b06.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.7 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 2.475,
+  "onset": 0.25,
+  "offset": 1.78,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -99.7,
+  "peak_dbfs": -3.82,
+  "rms_db": -24.7,
+  "text": "It's an evergreen tree.",
+  "heard": "It's an evergreen tree.",
+  "wps": 2.61
+ },
+ {
+  "line": "b07",
+  "file": "vo/b07.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -23.8 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 3.2,
+  "onset": 0.52,
+  "offset": 2.38,
+  "pauses": [],
+  "head_db": -108.1,
+  "tail_db": -100.2,
+  "peak_dbfs": -5.52,
+  "rms_db": -23.8,
+  "text": "Its blue berries are tiny cones.",
+  "heard": "Its blueberries are tiny cones.",
+  "wps": 3.23
+ },
+ {
+  "line": "b08",
+  "file": "vo/b08.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.4 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 3.8,
+  "onset": 0.28,
+  "offset": 2.99,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -111.1,
+  "peak_dbfs": -5.02,
+  "rms_db": -24.4,
+  "text": "Crush one, and it smells like a pine forest.",
+  "heard": "Crush one and it smells like a pine forest.",
+  "wps": 3.32
+ },
+ {
+  "line": "b09",
+  "file": "vo/b09.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.3 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 3.325,
+  "onset": 0.34,
+  "offset": 2.48,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -104.7,
+  "peak_dbfs": -4.49,
+  "rms_db": -24.3,
+  "text": "That's the taste of every gin.",
+  "heard": "That's the taste of every gin.",
+  "wps": 2.8
+ },
+ {
+  "line": "b10",
+  "file": "vo/b10.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.1 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 4.325,
+  "onset": 0.28,
+  "offset": 3.55,
+  "pauses": [
+   [
+    2.18,
+    0.3
+   ]
+  ],
+  "head_db": -106.5,
+  "tail_db": -109.5,
+  "peak_dbfs": -7.34,
+  "rms_db": -24.1,
+  "text": "So yes, gin is flavoured vodka: flavoured with a tree.",
+  "heard": "So yes, gin is flavored vodka flavored with a tree",
+  "wps": 3.06
+ },
+ {
+  "line": "b11",
+  "file": "vo/b11.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.2 dB RMS (target -16.5 +-1.5)",
+   "V6 pace 3.54 words/s"
+  ],
+  "dur": 5.2,
+  "onset": 0.4,
+  "offset": 4.35,
+  "pauses": [
+   [
+    1.62,
+    0.45
+   ]
+  ],
+  "head_db": -109.5,
+  "tail_db": -111.1,
+  "peak_dbfs": -7.05,
+  "rms_db": -24.2,
+  "text": "Love it or hate it? Tell the Elixiary app, and it builds your drink.",
+  "heard": "Love it or hate it, tell the Elixiri app and it builds your drink.",
+  "wps": 3.54
+ },
+ {
+  "line": "master",
+  "file": "vo/master.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -23.2 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 33.73,
+  "onset": 0.1,
+  "offset": 32.39,
+  "pauses": [
+   [
+    3.73,
+    0.3
+   ],
+   [
+    8.04,
+    0.38
+   ],
+   [
+    14.29,
+    0.36
+   ],
+   [
+    15.23,
+    0.39
+   ],
+   [
+    21.99,
+    0.38
+   ],
+   [
+    24.51,
+    0.49
+   ],
+   [
+    26.9,
+    0.3
+   ],
+   [
+    29.66,
+    0.45
+   ]
+  ],
+  "head_db": -90.7,
+  "tail_db": -180.0,
+  "peak_dbfs": -3.82,
+  "rms_db": -23.2,
+  "text": "",
+  "heard": "Gin is vodka with a tree in it. Both start as the same spirit, clear and almost tasteless. Bottle it as it is, and that's vodka. To make gin, you add plants to it. Makers choose which ones but by law one must taste strongest. Juniper. It's an evergreen tree. Its blueberries are tiny cones. Crush one and it smells like a pine forest. That's the taste of every gin. So yes, gin is flavoured vodka, flavoured with a tree. Love it or hate it, tell the elixiry app and it builds your drink."
+ }
+]

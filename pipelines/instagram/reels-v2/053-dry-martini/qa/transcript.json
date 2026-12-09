@@ -1,0 +1,16 @@
+{
+ "audio": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/053-dry-martini/delivery/final.mp4",
+ "model": "small.en",
+ "ref_words": 74,
+ "errors": 1,
+ "wer": 0.0135,
+ "max_wer": 0.06,
+ "differences": [
+  [
+   "then",
+   "and"
+  ]
+ ],
+ "heard": "What does a dry martini actually mean? Dry means one thing, less vermouth. A martini is gin and vermouth stirred with ice. About a hundred years ago, bartenders poured twice as much gin as vermouth. And drinkers kept asking for it drier, so the vermouth kept shrinking. Today's official recipe is 60 milliliters of gin and only 10 of vermouth. Order it extra dry and you get even less vermouth, or none at all.",
+ "pass": true
+}

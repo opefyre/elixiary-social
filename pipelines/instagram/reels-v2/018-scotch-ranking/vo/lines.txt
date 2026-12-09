@@ -1,0 +1,6 @@
+s01|{voice=bm_george,speed=1.2}Why is Johnnie Walker the biggest Scotch?
+s02|{voice=bm_george,speed=0.95}Eight of its bottles sell every second: over twenty million cases a year.
+s03|{voice=bm_george,speed=0.93}But number two, Ballantine's, sold nine million: less than half of that.
+s04|{voice=bm_george,speed=0.95}So stack numbers three and four on top, and the pile is still shorter.
+s05|{voice=bm_george,speed=0.88}It takes the next four brands together to finally pass it.
+s06|{voice=bm_george,speed=1.0}Is your Scotch in the top ten?

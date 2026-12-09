@@ -1,0 +1,11 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 71,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "Margarita salt isn't there to make it salty. It changes how everything else in the glass tastes. The orange liqueur adds a little bitterness. But salt turns that bitterness down right on your tongue so the sweet and the sour stand out more. You don't even need the rim. A small pinch of salt in the shaker does the same job. Save this for your next margarita and skip the rim.",
+ "pass": true
+}

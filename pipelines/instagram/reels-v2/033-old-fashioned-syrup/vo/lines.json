@@ -1,0 +1,59 @@
+[
+ {
+  "id": "s01",
+  "text": "Never cut your Old Fashioned syrup in half.",
+  "preset": "intrigued",
+  "speed": 1.2,
+  "pitch_st": 1.0,
+  "voice": "af_heart",
+  "take": "vo/hooks/h3.wav (recommended hook take)"
+ },
+ {
+  "id": "s02",
+  "text": "Simple syrup is one to one: equal sugar and water.",
+  "preset": "neutral",
+  "speed": 1.02,
+  "pitch_st": 0.5,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s03",
+  "text": "Rich syrup is two to one: double the sugar.",
+  "preset": "neutral",
+  "speed": 1.02,
+  "pitch_st": 0.5,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s04",
+  "text": "But rich isn't twice as sweet, so don't cut the pour in half.",
+  "preset": "surprised",
+  "speed": 1.03,
+  "pitch_st": 0.5,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s05",
+  "text": "Two ounces of bourbon, two dashes of bitters.",
+  "preset": "neutral",
+  "speed": 1.0,
+  "pitch_st": 0.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s06",
+  "text": "Then a quarter ounce of simple, or one teaspoon of rich.",
+  "preset": "satisfied",
+  "speed": 0.96,
+  "pitch_st": -1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s07",
+  "text": "Stir it on ice, add an orange peel. Same sweetness either way.",
+  "preset": "warm",
+  "speed": 1.0,
+  "pitch_st": 0.0,
+  "voice": "af_heart"
+ }
+]

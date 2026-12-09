@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Why does a Guinness take two minutes to pour?",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael",
+  "take": "vo/hooks/h1.wav (recommended H1)"
+ },
+ {
+  "id": "s02",
+  "text": "The pause is what builds its creamy head.",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ },
+ {
+  "id": "s03",
+  "text": "Guinness pours with mostly nitrogen, so its bubbles are tiny.",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": -1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ },
+ {
+  "id": "s04",
+  "text": "But small bubbles rise slowly, so the pint surges like a storm first.",
+  "preset": "surprised",
+  "speed": 0.95,
+  "pitch_st": 1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ },
+ {
+  "id": "s05",
+  "text": "That's why it's filled three-quarters at an angle, then left to settle.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": 0.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ },
+ {
+  "id": "s06",
+  "text": "Fill it to the brim: a creamy head in one hundred nineteen and a half seconds.",
+  "preset": "satisfied",
+  "speed": 0.88,
+  "pitch_st": -1.0,
+  "voice": "bm_lewis",
+  "donor": "am_michael"
+ }
+]

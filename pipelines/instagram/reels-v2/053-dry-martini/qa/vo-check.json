@@ -1,0 +1,167 @@
+[
+ {
+  "line": "s01",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/053-dry-martini/vo/s01.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.62,
+  "onset": 0.05,
+  "offset": 2.55,
+  "pauses": [],
+  "head_db": -62.8,
+  "tail_db": -61.5,
+  "peak_dbfs": -2.25,
+  "rms_db": -18.3,
+  "text": "",
+  "heard": "What does a dry martini actually mean?",
+  "t_speech": [
+   0.1,
+   2.6
+  ]
+ },
+ {
+  "line": "s02",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/053-dry-martini/vo/s02.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.91,
+  "onset": 0.04,
+  "offset": 2.83,
+  "pauses": [
+   [
+    1.48,
+    0.36
+   ]
+  ],
+  "head_db": -92.8,
+  "tail_db": -95.7,
+  "peak_dbfs": -1.01,
+  "rms_db": -19.2,
+  "text": "",
+  "heard": "Dry means one thing, less for moof.",
+  "t_speech": [
+   2.9,
+   5.69
+  ]
+ },
+ {
+  "line": "s03",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/053-dry-martini/vo/s03.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.378,
+  "onset": 0.03,
+  "offset": 3.3,
+  "pauses": [],
+  "head_db": -90.4,
+  "tail_db": -76.1,
+  "peak_dbfs": -1.4,
+  "rms_db": -17.8,
+  "text": "",
+  "heard": "A martini is gin and vermouth, stirred with ice.",
+  "t_speech": [
+   6.04,
+   9.31
+  ]
+ },
+ {
+  "line": "s04",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/053-dry-martini/vo/s04.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 4.59,
+  "onset": 0.04,
+  "offset": 4.52,
+  "pauses": [
+   [
+    1.31,
+    0.29
+   ]
+  ],
+  "head_db": -92.6,
+  "tail_db": -89.8,
+  "peak_dbfs": -1.01,
+  "rms_db": -18.9,
+  "text": "",
+  "heard": "About a hundred years ago, bartenders poured twice as much gin as the moof.",
+  "t_speech": [
+   9.61,
+   14.09
+  ]
+ },
+ {
+  "line": "s05",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/053-dry-martini/vo/s05.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 4.213,
+  "onset": 0.03,
+  "offset": 4.14,
+  "pauses": [
+   [
+    2.2,
+    0.37
+   ]
+  ],
+  "head_db": -97.4,
+  "tail_db": -69.0,
+  "peak_dbfs": -1.0,
+  "rms_db": -19.7,
+  "text": "",
+  "heard": "Then drinkers kept asking for it drier, so the vermouth kept shrinking.",
+  "t_speech": [
+   14.38,
+   18.49
+  ]
+ },
+ {
+  "line": "s06",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/053-dry-martini/vo/s06.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 5.323,
+  "onset": 0.04,
+  "offset": 5.28,
+  "pauses": [
+   [
+    3.26,
+    0.28
+   ]
+  ],
+  "head_db": -114.8,
+  "tail_db": -80.6,
+  "peak_dbfs": -1.77,
+  "rms_db": -18.8,
+  "text": "",
+  "heard": "Today's official recipe is 60 ml of gin and only 10 of vermouth.",
+  "t_speech": [
+   19.49,
+   24.73
+  ]
+ },
+ {
+  "line": "s07",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/053-dry-martini/vo/s07.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 4.107,
+  "onset": 0.04,
+  "offset": 4.02,
+  "pauses": [
+   [
+    2.88,
+    0.36
+   ]
+  ],
+  "head_db": -104.1,
+  "tail_db": -78.1,
+  "peak_dbfs": -1.04,
+  "rms_db": -19.7,
+  "text": "",
+  "heard": "order it extra dry and you get even less for moose, or none at all.",
+  "t_speech": [
+   25.13,
+   29.11
+  ]
+ }
+]

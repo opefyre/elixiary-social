@@ -1,0 +1,49 @@
+[
+ {
+  "id": "s01",
+  "text": "What does a dry Martini actually mean?",
+  "voice": "ElevenLabs Daniel",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Dry means one thing: less vermouth.",
+  "voice": "ElevenLabs Daniel",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "A Martini is gin and vermouth, stirred with ice.",
+  "voice": "ElevenLabs Daniel",
+  "take": "el/take1",
+  "pitch_st": 0.5
+ },
+ {
+  "id": "s04",
+  "text": "About a hundred years ago, bartenders poured twice as much gin as vermouth.",
+  "voice": "ElevenLabs Daniel",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "Then drinkers kept asking for it drier, so the vermouth kept shrinking.",
+  "voice": "ElevenLabs Daniel",
+  "take": "el/take1",
+  "pitch_st": 0.8
+ },
+ {
+  "id": "s06",
+  "text": "Today's official recipe is sixty millilitres of gin and only ten of vermouth.",
+  "voice": "ElevenLabs Daniel",
+  "take": "el/take1",
+  "pitch_st": -3.0,
+  "gain_ramp": "-3.5 dB at the start rising to 0 dB by 2.5 s (AU4: the line builds into the numbers)"
+ },
+ {
+  "id": "s07",
+  "text": "Order it extra dry, and you get even less vermouth, or none at all.",
+  "voice": "ElevenLabs Daniel",
+  "take": "el/take1",
+  "pitch_st": -0.8
+ }
+]

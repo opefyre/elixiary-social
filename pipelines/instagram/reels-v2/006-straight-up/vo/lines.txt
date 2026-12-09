@@ -1,0 +1,8 @@
+c01|Never order whisky "straight up".
+c02|At two bars, it can get you two different drinks.
+c03|One bartender hears "neat": poured from the bottle, room temperature.
+c04|The other hears "up": chilled with ice, served with no ice.
+c05|If you want ice in your glass, say "on the rocks".
+c06|So skip "straight up" and ask for one of these:
+c07|neat, up or on the rocks.
+c08|Save this for your next bar order.

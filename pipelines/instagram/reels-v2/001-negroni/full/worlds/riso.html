@@ -1,0 +1,20 @@
+<style>
+  @font-face { font-family: "Brico"; src: url("assets/BricolageGrotesque.woff2") format("woff2"); font-weight: 200 800; font-stretch: 75% 100%; font-display: block; }
+  :root { --bg:#F3EEE4;--fg:#0078BF;--hot:#FF48B0;--line:#0078BF;--lw:10px;--campari:#FF48B0;--vermouth:#7A3D8F;--gin:#BFE1F2;--soda:#F3EEE4;--bubble:#0078BF;--paper:#F3EEE4;--badge:#F3EEE4;--srcbg:#F3EEE4;--srcfg:#0078BF; }
+  .cap{font-family:Brico;font-weight:800;font-stretch:78%;text-transform:uppercase;letter-spacing:-.02em;line-height:.95}
+  .cap .row{display:block} .cap .w{background:var(--bg);padding:0 .1em}
+  .w b{font-weight:inherit;mix-blend-mode:multiply} .w b.p{color:#FF48B0} .w b.c{color:#0078BF;position:absolute;left:.1em;top:0}
+  .tag{font-family:Brico;font-weight:800;font-stretch:85%;text-transform:uppercase;background:var(--bg);color:#0078BF;padding:6px 18px;border:4px solid #FF48B0}
+  .tag b{font-weight:inherit;mix-blend-mode:multiply} .tag b.p{color:#FF48B0} .tag b.c{color:#0078BF;position:absolute;left:18px;top:6px}
+  .tag.year b.c,.tag.url b.c,.tag.center b.c{left:0} .tag{position:absolute}
+  .tag.hot{color:#FF48B0;border-color:#0078BF} .tag.year,.tag.url,.tag.center{border:0;background:none}
+  #dots{position:absolute;inset:0;z-index:39;pointer-events:none;opacity:.5;mix-blend-mode:multiply;background-image:radial-gradient(circle,rgba(60,40,80,.10) 1.1px,transparent 1.6px);background-size:7px 7px}
+</style>
+<script>
+  window.THEME = {"plates": {"count": "assets/img-riso-count.png", "bar": "assets/img-riso-bar.png", "hero": "assets/img-riso.png"}, "frames": {"count": [[540, 1000, 1.0], [620, 950, 1.35], [500, 1250, 1.2]], "bar": [[540, 1150, 1.2], [560, 950, 1.5], [700, 1350, 1.4], [570, 800, 1.9]], "hero": [[840, 990, 1.6], [840, 1000, 2.0]]}, "camEase": "none", "style": "stamp", "drops": {"x": 800, "y": 1080, "s": 0.7}};
+  window.THEME.wrap = w => `<b class="p">${w}</b><b class="c">${w}</b>`;
+</script>
+<!--story-->
+<!--body-->
+  <div id="dots"></div>
+  <div id="grain" style="position:absolute;inset:-40px;opacity:0.1;background-image:url(assets/grain.png);mix-blend-mode:multiply;z-index:40"></div>

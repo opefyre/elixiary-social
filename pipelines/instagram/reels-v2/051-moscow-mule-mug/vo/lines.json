@@ -1,0 +1,50 @@
+[
+ {
+  "id": "s01",
+  "text": "Why is a Moscow Mule served in a copper mug?",
+  "voice": "ElevenLabs Daniel",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Because it started as a sales trick, around 1941.",
+  "voice": "ElevenLabs Daniel",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "A vodka seller couldn't sell his Smirnoff.",
+  "voice": "ElevenLabs Daniel",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "A bar owner couldn't sell his ginger beer.",
+  "voice": "ElevenLabs Daniel",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "So they mixed the two with lime, in a copper mug.",
+  "voice": "ElevenLabs Daniel",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Then the vodka seller photographed bartenders holding the mug and his bottle,",
+  "voice": "ElevenLabs Daniel",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "and showed the photos at the next bar.",
+  "voice": "ElevenLabs Daniel",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "To make one: vodka, lime and ginger beer over ice, in that copper mug.",
+  "voice": "ElevenLabs Daniel",
+  "take": "el/take1"
+ }
+]

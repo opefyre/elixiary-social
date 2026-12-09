@@ -1,0 +1,370 @@
+[
+ {
+  "line": "b01",
+  "file": "vo/b01.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -26.1 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 2.7,
+  "onset": 0.41,
+  "offset": 2.11,
+  "pauses": [],
+  "head_db": -108.1,
+  "tail_db": -100.6,
+  "peak_dbfs": -6.39,
+  "rms_db": -26.1,
+  "text": "Vodka, tea and pickle juice.",
+  "wps": 2.94
+ },
+ {
+  "line": "b01b",
+  "file": "vo/b01b.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -26.4 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 4.725,
+  "onset": 0.32,
+  "offset": 4.18,
+  "pauses": [
+   [
+    1.72,
+    0.37
+   ]
+  ],
+  "head_db": -107.4,
+  "tail_db": -111.1,
+  "peak_dbfs": -8.66,
+  "rms_db": -26.4,
+  "text": "That's a dirty martini, from country singer Dolly Parton's cookbook.",
+  "wps": 2.59
+ },
+ {
+  "line": "b02",
+  "file": "vo/b02.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -26.2 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 5.225,
+  "onset": 0.34,
+  "offset": 4.67,
+  "pauses": [
+   [
+    1.75,
+    0.44
+   ]
+  ],
+  "head_db": -106.7,
+  "tail_db": -111.1,
+  "peak_dbfs": -6.39,
+  "rms_db": -26.2,
+  "text": "A normal one is vodka, a splash of vermouth and salty olive brine.",
+  "wps": 3.0
+ },
+ {
+  "line": "b03",
+  "file": "vo/b03.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -26.7 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 3.1,
+  "onset": 0.35,
+  "offset": 2.54,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -103.2,
+  "peak_dbfs": -9.29,
+  "rms_db": -26.7,
+  "text": "Her recipe swaps two of those.",
+  "wps": 2.74
+ },
+ {
+  "line": "b04",
+  "file": "vo/b04.wav",
+  "fail": [
+   "V2 1 pauses for 0 clause breaks: [(1.39, 0.26)]"
+  ],
+  "warn": [
+   "V5 level -26.3 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 3.675,
+  "onset": 0.35,
+  "offset": 3.11,
+  "pauses": [
+   [
+    1.39,
+    0.26
+   ]
+  ],
+  "head_db": -106.5,
+  "tail_db": -103.1,
+  "peak_dbfs": -5.87,
+  "rms_db": -26.3,
+  "text": "Unsweetened tea goes in where the vermouth would be,",
+  "wps": 3.26
+ },
+ {
+  "line": "b04b",
+  "file": "vo/b04b.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -27.0 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 3.2,
+  "onset": 0.36,
+  "offset": 2.61,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -102.2,
+  "peak_dbfs": -6.78,
+  "rms_db": -27.0,
+  "text": "and gives the drink a bitter taste.",
+  "wps": 3.11
+ },
+ {
+  "line": "b05",
+  "file": "vo/b05.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -26.7 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 4.55,
+  "onset": 0.35,
+  "offset": 3.96,
+  "pauses": [
+   [
+    1.71,
+    0.4
+   ]
+  ],
+  "head_db": -108.1,
+  "tail_db": -111.1,
+  "peak_dbfs": -7.33,
+  "rms_db": -26.7,
+  "text": "Instead of olive brine, it uses brine from giardiniera,",
+  "wps": 2.49
+ },
+ {
+  "line": "b05b",
+  "file": "vo/b05b.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -27.0 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 3.2,
+  "onset": 0.36,
+  "offset": 2.66,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -103.0,
+  "peak_dbfs": -9.54,
+  "rms_db": -27.0,
+  "text": "a jar of Italian pickled vegetables.",
+  "wps": 2.61
+ },
+ {
+  "line": "b06",
+  "file": "vo/b06.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -26.2 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 5.725,
+  "onset": 0.33,
+  "offset": 5.12,
+  "pauses": [
+   [
+    2.64,
+    0.51
+   ]
+  ],
+  "head_db": -106.7,
+  "tail_db": -111.1,
+  "peak_dbfs": -9.18,
+  "rms_db": -26.2,
+  "text": "So it still tastes like a dirty martini, but more sour and a little spicy.",
+  "wps": 3.13
+ },
+ {
+  "line": "b07",
+  "file": "vo/b07.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -26.4 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 4.725,
+  "onset": 0.39,
+  "offset": 4.17,
+  "pauses": [
+   [
+    1.03,
+    0.28
+   ]
+  ],
+  "head_db": -106.5,
+  "tail_db": -111.1,
+  "peak_dbfs": -8.18,
+  "rms_db": -26.4,
+  "text": "To make it, stir equal parts vodka and tea with ice,",
+  "wps": 2.91
+ },
+ {
+  "line": "b07a",
+  "file": "vo/b07a.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -27.0 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 2.95,
+  "onset": 0.37,
+  "offset": 2.37,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -102.1,
+  "peak_dbfs": -6.51,
+  "rms_db": -27.0,
+  "text": "plus a spoonful of that brine.",
+  "wps": 3.0
+ },
+ {
+  "line": "b07b",
+  "file": "vo/b07b.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -27.0 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 3.3,
+  "onset": 0.42,
+  "offset": 2.61,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -103.6,
+  "peak_dbfs": -8.52,
+  "rms_db": -27.0,
+  "text": "Then strain it over fresh ice,",
+  "wps": 2.74
+ },
+ {
+  "line": "b08",
+  "file": "vo/b08.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -26.5 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 4.825,
+  "onset": 0.34,
+  "offset": 4.19,
+  "pauses": [
+   [
+    2.09,
+    0.37
+   ]
+  ],
+  "head_db": -108.1,
+  "tail_db": -111.1,
+  "peak_dbfs": -8.69,
+  "rms_db": -26.5,
+  "text": "and finish it with an olive, and a few pieces from the jar.",
+  "wps": 3.38
+ },
+ {
+  "line": "b09",
+  "file": "vo/b09.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -25.8 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 4.225,
+  "onset": 0.42,
+  "offset": 3.47,
+  "pauses": [],
+  "head_db": -108.1,
+  "tail_db": -106.9,
+  "peak_dbfs": -7.82,
+  "rms_db": -25.8,
+  "text": "Send it to the friend who orders their martini dirty.",
+  "wps": 3.28
+ },
+ {
+  "line": "master",
+  "file": "vo/master.wav",
+  "fail": [],
+  "warn": [
+   "V2 pauses [(3.42, 0.38), (5.89, 0.29), (7.59, 0.44), (10.51, 0.26), (12.96, 0.34), (14.34, 0.26), (18.45, 0.38), (20.19, 0.4), (24.92, 0.34), (27.57, 0.51), (30.05, 0.4), (31.09, 0.28), (36.43, 0.34), (40.89, 0.37), (42.99, 0.38)] (no text given to judge them)",
+   "V5 level -25.8 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 47.81,
+  "onset": 0.1,
+  "offset": 46.42,
+  "pauses": [
+   [
+    3.42,
+    0.38
+   ],
+   [
+    5.89,
+    0.29
+   ],
+   [
+    7.59,
+    0.44
+   ],
+   [
+    10.51,
+    0.26
+   ],
+   [
+    12.96,
+    0.34
+   ],
+   [
+    14.34,
+    0.26
+   ],
+   [
+    18.45,
+    0.38
+   ],
+   [
+    20.19,
+    0.4
+   ],
+   [
+    24.92,
+    0.34
+   ],
+   [
+    27.57,
+    0.51
+   ],
+   [
+    30.05,
+    0.4
+   ],
+   [
+    31.09,
+    0.28
+   ],
+   [
+    36.43,
+    0.34
+   ],
+   [
+    40.89,
+    0.37
+   ],
+   [
+    42.99,
+    0.38
+   ]
+  ],
+  "head_db": -87.0,
+  "tail_db": -180.0,
+  "peak_dbfs": -5.87,
+  "rms_db": -25.8,
+  "text": ""
+ }
+]

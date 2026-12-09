@@ -1,0 +1,11 @@
+{
+ "audio": "delivery/final.mp4",
+ "model": "small.en",
+ "ref_words": 67,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "Your Aperol spritz is too bitter because it has too much Aperol. Aperol's own recipe uses more Prosecco than Aperol. Fill a big wine glass with ice and pour the Prosecco first, 75 milliliters. Then add 50 milliliters of Aperol, less than the Prosecco. Top it with a splash of soda and a slice of orange. More bubbles, less bitter. That's how Aperol makes its own spritz.",
+ "pass": true
+}

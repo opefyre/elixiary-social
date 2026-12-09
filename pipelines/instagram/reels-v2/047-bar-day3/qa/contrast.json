@@ -1,0 +1,7 @@
+{
+ "cream #FFF4E4": 11.65,
+ "amber #FFB65C": 7.29,
+ "label #E8D9C6": 9.15,
+ "note": "glass rgba(16,11,9,.84) composited over white (255) = worst case; caption rail is .86 (darker)",
+ "pass_7to1": true
+}

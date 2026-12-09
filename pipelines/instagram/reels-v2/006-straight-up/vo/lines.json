@@ -1,0 +1,63 @@
+[
+ {
+  "id": "c01",
+  "text": "Never order whisky \"straight up\".",
+  "preset": "intrigued",
+  "speed": 0.95,
+  "voice": "bf_emma",
+  "pitch_st": 1.0
+ },
+ {
+  "id": "c02",
+  "text": "At two bars, it can get you two different drinks.",
+  "preset": "neutral",
+  "speed": 0.8,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "c03",
+  "text": "One bartender hears \"neat\": poured from the bottle, room temperature.",
+  "preset": "neutral",
+  "speed": 0.88,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "c04",
+  "text": "The other hears \"up\": chilled with ice, served with no ice.",
+  "preset": "tense",
+  "speed": 0.88,
+  "voice": "bf_emma",
+  "pitch_st": 1.0
+ },
+ {
+  "id": "c05",
+  "text": "If you want ice in your glass, say \"on the rocks\".",
+  "preset": "neutral",
+  "speed": 0.8,
+  "voice": "bf_emma",
+  "pitch_st": -1.0
+ },
+ {
+  "id": "c06",
+  "text": "So skip \"straight up\" and ask for one of these:",
+  "preset": "satisfied",
+  "speed": 0.8,
+  "voice": "bf_emma",
+  "pitch_st": -2.0
+ },
+ {
+  "id": "c07",
+  "text": "neat, up or on the rocks.",
+  "preset": "neutral",
+  "speed": 0.86,
+  "voice": "bf_emma"
+ },
+ {
+  "id": "c08",
+  "text": "Save this for your next bar order.",
+  "preset": "warm",
+  "speed": 0.84,
+  "voice": "bf_emma",
+  "pitch_st": 0.5
+ }
+]

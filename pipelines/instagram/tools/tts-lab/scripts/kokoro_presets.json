@@ -1,0 +1,10 @@
+{
+ "neutral":   {"speed": 0.85, "f0_k": 1.0,  "f0_st": 0.0,  "end_st": 0.0,  "n_k": 1.0},
+ "curious":   {"speed": 0.90, "f0_k": 1.35, "f0_st": 1.0,  "end_st": 0.0,  "n_k": 1.1},
+ "intrigued": {"speed": 0.84, "f0_k": 1.2,  "f0_st": 0.5,  "end_st": 1.0,  "n_k": 1.0},
+ "tense":     {"speed": 0.80, "f0_k": 0.75, "f0_st": -1.0, "end_st": 0.5,  "n_k": 0.9, "n_db": -0.1},
+ "surprised": {"speed": 0.90, "f0_k": 1.6,  "f0_st": 2.0,  "end_st": 0.0,  "n_k": 1.2},
+ "satisfied": {"speed": 0.82, "f0_k": 1.1,  "f0_st": -1.5, "end_st": -1.5, "n_k": 1.0},
+ "playful":   {"speed": 0.93, "f0_k": 1.5,  "f0_st": 1.5,  "end_st": 0.0,  "n_k": 1.15},
+ "warm":      {"speed": 0.88, "f0_k": 1.2,  "f0_st": 0.8,  "end_st": -0.5, "n_k": 1.05}
+}

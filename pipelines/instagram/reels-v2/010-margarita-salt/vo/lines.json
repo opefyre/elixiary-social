@@ -1,0 +1,66 @@
+[
+ {
+  "id": "s01",
+  "text": "Margarita salt isn't there to make it salty.",
+  "preset": "intrigued",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "af_bella"
+ },
+ {
+  "id": "s02",
+  "text": "It changes how everything else in the glass tastes.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": 0.5,
+  "voice": "af_bella"
+ },
+ {
+  "id": "s03",
+  "text": "The orange liqueur adds a little bitterness.",
+  "preset": "neutral",
+  "speed": 0.9,
+  "pitch_st": 0.0,
+  "voice": "af_bella"
+ },
+ {
+  "id": "s04",
+  "text": "But salt turns that bitterness down, right on your tongue.",
+  "preset": "surprised",
+  "speed": 0.86,
+  "pitch_st": 1.0,
+  "voice": "af_bella"
+ },
+ {
+  "id": "s05",
+  "text": "So the sweet and the sour stand out more.",
+  "preset": "neutral",
+  "speed": 0.88,
+  "pitch_st": 0.0,
+  "voice": "af_bella"
+ },
+ {
+  "id": "s06",
+  "text": "You don't even need the rim.",
+  "preset": "neutral",
+  "speed": 0.9,
+  "pitch_st": 0.5,
+  "voice": "af_bella"
+ },
+ {
+  "id": "s06b",
+  "text": "A small pinch of salt in the shaker does the same job.",
+  "preset": "satisfied",
+  "speed": 0.82,
+  "pitch_st": -0.5,
+  "voice": "af_bella"
+ },
+ {
+  "id": "s07",
+  "text": "Save this for your next margarita, and skip the rim.",
+  "preset": "warm",
+  "speed": 0.93,
+  "pitch_st": 0.5,
+  "voice": "af_bella"
+ }
+]

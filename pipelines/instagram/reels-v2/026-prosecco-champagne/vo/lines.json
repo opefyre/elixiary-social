@@ -1,0 +1,68 @@
+[
+ {
+  "id": "s01",
+  "text": "Never make an Aperol Spritz with Champagne.",
+  "preset": "intrigued",
+  "speed": 1.08,
+  "pitch_st": 2.5,
+  "voice": "af_bella",
+  "tts": "Never make an [Aperol](/ɑpˈɛɹOl/) Spritz with Champagne."
+ },
+ {
+  "id": "s02",
+  "text": "It all comes down to where the bubbles are made.",
+  "preset": "playful",
+  "speed": 0.97,
+  "pitch_st": -0.5,
+  "voice": "af_bella"
+ },
+ {
+  "id": "s03",
+  "text": "French Champagne makes its bubbles inside each bottle, then rests on the yeast for over a year.",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": -1.5,
+  "voice": "af_bella"
+ },
+ {
+  "id": "s04",
+  "text": "So it tastes of bread and toast.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": -1.0,
+  "voice": "af_bella"
+ },
+ {
+  "id": "s05",
+  "text": "But Italian Prosecco makes its bubbles in one big steel tank, fast.",
+  "preset": "intrigued",
+  "speed": 0.97,
+  "pitch_st": 2.5,
+  "voice": "af_bella"
+ },
+ {
+  "id": "s06",
+  "text": "So it tastes fresh, like pear and apple.",
+  "preset": "playful",
+  "speed": 0.95,
+  "pitch_st": -0.5,
+  "voice": "af_bella"
+ },
+ {
+  "id": "s07",
+  "text": "That's why an Aperol Spritz is three parts Prosecco.",
+  "preset": "neutral",
+  "speed": 0.88,
+  "pitch_st": -2.5,
+  "voice": "af_bella",
+  "tts": "That's why an [Aperol](/ɑpˈɛɹOl/) Spritz is three parts Prosecco."
+ },
+ {
+  "id": "s08",
+  "text": "Save the Champagne for the toast.",
+  "preset": "playful",
+  "speed": 0.95,
+  "pitch_st": 1.5,
+  "voice": "af_bella"
+ }
+]

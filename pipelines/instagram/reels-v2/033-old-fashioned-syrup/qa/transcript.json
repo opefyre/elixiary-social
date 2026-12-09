@@ -1,0 +1,11 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 71,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "Never cut your old-fashioned syrup in half. Simple syrup is one-to-one. Equal sugar and water. Rich syrup is two-to-one. Double the sugar. But rich isn't twice as sweet. So don't cut the pour in half. Two ounces of bourbon. Two dashes of bitters. Then a quarter ounce of simple. Or one teaspoon of rich. Stir it on ice. Add an orange peel. Same sweetness either way.",
+ "pass": true
+}

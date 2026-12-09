@@ -1,0 +1,58 @@
+[
+ {
+  "id": "s01",
+  "text": "Tequila isn't made from cactus.",
+  "preset": "surprised",
+  "speed": 1.0,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s02",
+  "text": "It's made from blue agave, a spiky plant that only looks like one.",
+  "preset": "neutral",
+  "speed": 0.97,
+  "pitch_st": 0.5,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s03",
+  "text": "But agave isn't even in the cactus family.",
+  "preset": "playful",
+  "speed": 0.95,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s04",
+  "text": "Farmers wait at least seven years, then cut out its heart.",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": -0.5,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s05",
+  "text": "That heart can weigh up to ninety kilos.",
+  "preset": "surprised",
+  "speed": 0.93,
+  "pitch_st": 0.5,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s06",
+  "text": "It's cooked, crushed, fermented, then distilled at least twice.",
+  "preset": "neutral",
+  "speed": 0.97,
+  "pitch_st": 0.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s07",
+  "text": "So every shot of tequila took at least seven years to grow.",
+  "preset": "warm",
+  "speed": 0.86,
+  "pitch_st": -2.0,
+  "voice": "af_heart"
+ }
+]

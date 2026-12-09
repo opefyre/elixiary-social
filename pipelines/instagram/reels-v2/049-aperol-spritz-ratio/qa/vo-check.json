@@ -1,0 +1,140 @@
+[
+ {
+  "line": "s01",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/049-aperol-spritz-ratio/vo/s01.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 4.34,
+  "onset": 0.05,
+  "offset": 4.28,
+  "pauses": [
+   [
+    2.17,
+    0.28
+   ]
+  ],
+  "head_db": -87.0,
+  "tail_db": -80.3,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.9,
+  "text": "Your Aperol Spritz is too bitter because it has too much Aperol.",
+  "heard": "Your Aperol Spritz is too bitter, because it has too much Aperol.",
+  "wps": 2.84,
+  "t_speech": [
+   0.1,
+   4.33
+  ]
+ },
+ {
+  "line": "s02",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/049-aperol-spritz-ratio/vo/s02.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.34,
+  "onset": 0.04,
+  "offset": 3.3,
+  "pauses": [],
+  "head_db": -102.7,
+  "tail_db": -60.2,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "Aperol's own recipe uses more Prosecco than Aperol.",
+  "heard": "Aperol's own recipe uses more Prosecco than Aperol.",
+  "wps": 2.45,
+  "t_speech": [
+   4.68,
+   7.94
+  ]
+ },
+ {
+  "line": "s03",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/049-aperol-spritz-ratio/vo/s03.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 5.21,
+  "onset": 0.04,
+  "offset": 5.14,
+  "pauses": [],
+  "head_db": -85.8,
+  "tail_db": -83.6,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "Fill a big wine glass with ice, and pour the Prosecco first: seventy-five millilitres.",
+  "heard": "Fill a big wine glass with ice and pour the Prosecco first, 75 milliliters.",
+  "wps": 2.94,
+  "t_speech": [
+   8.35,
+   13.45
+  ]
+ },
+ {
+  "line": "s04",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/049-aperol-spritz-ratio/vo/s04.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.77,
+  "onset": 0.04,
+  "offset": 3.7,
+  "pauses": [],
+  "head_db": -107.5,
+  "tail_db": -84.6,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.7,
+  "text": "Then add fifty millilitres of Aperol, less than the Prosecco.",
+  "heard": "Then add 50 milliliters of Aperol, less than the Prosecco.",
+  "wps": 2.73,
+  "t_speech": [
+   13.8,
+   17.46
+  ]
+ },
+ {
+  "line": "s05",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/049-aperol-spritz-ratio/vo/s05.wav",
+  "fail": [],
+  "warn": [
+   "V6 pace 4.18 words/s"
+  ],
+  "dur": 2.99,
+  "onset": 0.05,
+  "offset": 2.92,
+  "pauses": [],
+  "head_db": -97.5,
+  "tail_db": -82.9,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.1,
+  "text": "Top it with a splash of soda and a slice of orange.",
+  "heard": "Top it with a splash of soda and a slice of orange.",
+  "wps": 4.18,
+  "t_speech": [
+   17.86,
+   20.73
+  ]
+ },
+ {
+  "line": "s06",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/049-aperol-spritz-ratio/vo/s06.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 4.46,
+  "onset": 0.04,
+  "offset": 4.39,
+  "pauses": [
+   [
+    1.77,
+    0.31
+   ]
+  ],
+  "head_db": -112.4,
+  "tail_db": -81.9,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.9,
+  "text": "More bubbles, less bitter: that's how Aperol makes its own Spritz.",
+  "heard": "More bubbles, less bitter. That's how Aperol makes its own spritz.",
+  "wps": 2.53,
+  "t_speech": [
+   21.33,
+   25.68
+  ]
+ }
+]

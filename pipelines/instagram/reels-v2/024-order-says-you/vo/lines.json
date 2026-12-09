@@ -1,0 +1,9 @@
+[
+ {"id":"s01","text":"Your cocktail order says who you are.","preset":"playful","speed":1.1,"pitch_st":1.5,"voice":"bf_isabella"},
+ {"id":"s02","text":"Aperol Spritz: you took a photo before the first sip.","tts":"[Aperol](/ɑpˈɛɹOl/) Spritz: you took a photo before the first sip.","preset":"playful","speed":1.05,"pitch_st":0.5,"voice":"bf_isabella","take":"v1"},
+ {"id":"s03","text":"Negroni: bitter, strong, and so are you.","preset":"neutral","speed":1.0,"pitch_st":-0.5,"voice":"bf_isabella","take":"v1"},
+ {"id":"s04","text":"Margarita: salt on the rim, and you start the dancing.","preset":"surprised","speed":1.08,"pitch_st":1.0,"voice":"bf_isabella","take":"v1"},
+ {"id":"s05","text":"Old Fashioned: same drink, same bar stool, ten years running.","preset":"warm","speed":1.0,"pitch_st":-1.0,"voice":"bf_isabella","take":"v1"},
+ {"id":"s06","text":"Espresso Martini: vodka and coffee, and you never go home.","preset":"satisfied","speed":1.0,"pitch_st":-1.0,"voice":"bf_isabella"},
+ {"id":"s07","text":"Send this to the friend you thought of.","preset":"playful","speed":1.05,"pitch_st":0.5,"voice":"bf_isabella","take":"v1"}
+]

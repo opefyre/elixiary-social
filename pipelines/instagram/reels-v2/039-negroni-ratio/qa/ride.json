@@ -1,0 +1,7 @@
+{
+ "voice_median_lufs": -27.5,
+ "under_lu": 15.0,
+ "gap_lu": 6.0,
+ "max_cut_db": -26.3,
+ "talk_share": 1.0
+}

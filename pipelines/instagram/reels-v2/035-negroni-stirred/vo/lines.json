@@ -1,0 +1,52 @@
+[
+ {
+  "id": "s01",
+  "text": "Why is a Negroni stirred, not shaken?",
+  "preset": "intrigued",
+  "speed": 1.12,
+  "pitch_st": 2.0,
+  "voice": "bf_isabella",
+  "tts": "Why is a [Negroni](/nɛɡɹˈOni/) stirred, not shaken?"
+ },
+ {
+  "id": "s02",
+  "text": "Every drop in it is alcohol: gin, Campari and sweet vermouth.",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.5,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "s03",
+  "text": "Shaking whips tiny air bubbles into a drink, so it turns frothy and cloudy.",
+  "preset": "tense",
+  "speed": 0.95,
+  "pitch_st": 1.0,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "s04",
+  "text": "That froth suits lemon juice, but a Negroni should stay smooth, with no bubbles.",
+  "preset": "surprised",
+  "speed": 0.93,
+  "pitch_st": 0.5,
+  "voice": "bf_isabella",
+  "tts": "That froth suits lemon juice, but a [Negroni](/nɛɡɹˈOni/) should stay smooth, with no bubbles."
+ },
+ {
+  "id": "s05",
+  "text": "So stir on ice: it chills with less water and stays clear and silky.",
+  "preset": "satisfied",
+  "speed": 0.88,
+  "pitch_st": -1.5,
+  "voice": "bf_isabella"
+ },
+ {
+  "id": "s06",
+  "text": "If every drop is alcohol, stir it, never shake it.",
+  "preset": "warm",
+  "speed": 0.95,
+  "pitch_st": 0.0,
+  "voice": "bf_isabella"
+ }
+]

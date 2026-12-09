@@ -1,0 +1,20 @@
+[
+ {
+  "post_id": "post_0mw99ezlyyhw1k8738o7s",
+  "account": "sandbox",
+  "scheduled_at": "2026-11-19T18:00:00Z",
+  "status": "draft",
+  "valid": true,
+  "video_sha": "7364f51adad9",
+  "owner_yes": null
+ },
+ {
+  "post_id": "post_0mw99f9z5xad92uep15rk",
+  "account": "elixiary.ai",
+  "scheduled_at": "2026-11-19T18:00:00Z",
+  "status": "scheduled",
+  "valid": true,
+  "video_sha": "7364f51adad9",
+  "owner_yes": "Post / yes, Thu 19 Nov 18:00, trial (owner, 2026-11-09, via ask tool)"
+ }
+]

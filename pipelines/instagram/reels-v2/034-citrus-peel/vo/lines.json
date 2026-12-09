@@ -1,0 +1,60 @@
+[
+ {
+  "id": "s01",
+  "text": "A Negroni's orange peel isn't decoration.",
+  "preset": "intrigued",
+  "speed": 1.24,
+  "pitch_st": 1.0,
+  "voice": "bm_george",
+  "tts": "[A](/\u028c/) Negroni's orange peel isn't decoration.",
+  "owner_chosen": "H4 2026-11-09"
+ },
+ {
+  "id": "s02",
+  "text": "Its skin is full of fragrant oil.",
+  "preset": "curious",
+  "speed": 1.0,
+  "pitch_st": 0.5,
+  "voice": "bm_george"
+ },
+ {
+  "id": "s03",
+  "text": "Squeeze the peel, skin side down, and a fine mist hits the drink.",
+  "preset": "neutral",
+  "speed": 1.02,
+  "pitch_st": 0.0,
+  "voice": "bm_george"
+ },
+ {
+  "id": "s04",
+  "text": "But the oil doesn't sink: it floats right under your nose.",
+  "preset": "intrigued",
+  "speed": 0.98,
+  "pitch_st": 1.0,
+  "voice": "bm_george"
+ },
+ {
+  "id": "s05",
+  "text": "So you smell orange before you sip, and smell does much of the tasting.",
+  "preset": "satisfied",
+  "speed": 0.93,
+  "pitch_st": -1.5,
+  "voice": "bm_george"
+ },
+ {
+  "id": "s06",
+  "text": "Keep the white side toward you: it's bitter.",
+  "preset": "playful",
+  "speed": 0.97,
+  "pitch_st": 0.0,
+  "voice": "bm_george"
+ },
+ {
+  "id": "s07",
+  "text": "One squeeze, and your Negroni tastes brighter.",
+  "preset": "warm",
+  "speed": 0.9,
+  "pitch_st": -2.0,
+  "voice": "bm_george"
+ }
+]

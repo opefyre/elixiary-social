@@ -1,0 +1,16 @@
+<style>
+  @font-face { font-family: "PJS"; src: url("assets/PlusJakartaSans-latin.woff2") format("woff2"); font-weight: 200 900; font-display: block; }
+  @font-face { font-family: "Inter"; src: url("assets/Inter-latin.woff2") format("woff2"); font-weight: 100 900; font-display: block; }
+  :root { --bg:#E8EEF0;--fg:#1F2A30;--hot:#2F7A57;--line:#1F2A30;--lw:8px;--campari:#D8433A;--vermouth:#7A3328;--gin:#D7ECF3;--soda:#FFFFFF;--bubble:#9CC3D0;--paper:#FCFEFD;--badge:#FCFEFD;--srcbg:#FCFEFD;--srcfg:#1F2A30; }
+  .cap{font-family:PJS;font-weight:800;letter-spacing:-.03em;color:var(--fg)}
+  .tag{font-family:Inter;font-weight:600;font-size:38px;letter-spacing:.08em;text-transform:uppercase;padding:12px 20px;background:#FCFEFD;color:var(--fg);border-radius:10px;box-shadow:0 6px 18px rgba(20,30,40,.14)}
+  .tag.big{font-size:46px} .tag.hot{background:var(--hot);color:#fff} .tag.year{background:none;box-shadow:none;font-size:50px}
+  .tag.url,.tag.center{background:none;box-shadow:none;text-transform:none;letter-spacing:0} .ratio .w{color:var(--hot)}
+</style>
+<script>
+  window.THEME = {"plates": {"count": "assets/img-iso-count.png", "bar": "assets/img-iso-bar.png", "hero": "assets/img-iso-counter-clean.png"}, "frames": {"count": [[540, 1080, 1.0], [400, 1150, 1.8], [600, 700, 1.4]], "bar": [[540, 1050, 1.0], [500, 1000, 1.7], [330, 1380, 1.6], [510, 940, 2.3]], "hero": [[330, 1250, 1.6], [300, 1300, 2.1]]}, "camEase": "none", "style": "pop", "drops": {"x": 800, "y": 1080, "s": 0.7}, "clips": [{"id": "v-bar", "file": "iso-bar.mp4", "keys": ["bar"], "start": 20.02, "dur": 5.04, "frames": [[540, 1050, 1.0], [500, 1000, 1.7], [330, 1380, 1.6], [330, 1380, 1.6]]}]};
+</script>
+<!--story--><video id="v-bar" class="clip clipv" src="assets/clip-iso-bar.mp4" data-start="20.02" data-duration="5.04" muted playsinline></video>
+<!--body-->
+  
+  <div id="grain" style="position:absolute;inset:-40px;opacity:0.04;background-image:url(assets/grain.png);mix-blend-mode:overlay;z-index:40"></div>

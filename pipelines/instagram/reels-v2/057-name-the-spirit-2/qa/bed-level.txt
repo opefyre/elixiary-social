@@ -1,0 +1,4 @@
+while speaking: voice -22.8, music -35.5 -> music 12.7 dB under (energy average)
+momentary music minus voice while speaking: median -11.5, p95 0.5, max 8.3 dB at 11.8 s
+music bed momentary over the whole reel: p10 -42.7, median -35.3, p90 -33.8
+while words sound (voice within 10 dB of its median): music minus voice median -12.0, p95 -2.6, max -0.5 dB at 39.0 s

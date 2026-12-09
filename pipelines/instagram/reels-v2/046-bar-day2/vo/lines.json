@@ -1,0 +1,61 @@
+[
+ {
+  "id": "s01",
+  "text": "Someone ordered peach and carrot.",
+  "preset": "intrigued",
+  "speed": 0.95,
+  "pitch_st": 1.5,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s02",
+  "text": "Marlow didn't say no.",
+  "preset": "playful",
+  "speed": 0.9,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s03",
+  "text": "Then came vodka, beer and Jägermeister.",
+  "preset": "surprised",
+  "speed": 0.9,
+  "pitch_st": 1.0,
+  "voice": "af_heart",
+  "tts": "Then came vodka, beer and [Jägermeister](/jˈAɡəɹmˌIstəɹ/)."
+ },
+ {
+  "id": "s04",
+  "text": "And apple, tequila, cinnamon... and salt.",
+  "preset": "playful",
+  "speed": 0.88,
+  "pitch_st": 1.5,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s05",
+  "text": "Every one of them got a drink with their name, and a seat at this bar.",
+  "preset": "satisfied",
+  "speed": 0.75,
+  "pitch_st": -1.0,
+  "voice": "af_heart",
+  "tts": "Every one of them got a drink with their name... and a seat at this bar."
+ },
+ {
+  "id": "s06",
+  "text": "On Sunday, the most votes wears the crown.",
+  "preset": "tense",
+  "speed": 0.92,
+  "pitch_st": 0.5,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s07",
+  "text": "So go on. Try to surprise him.",
+  "preset": "warm",
+  "speed": 0.83,
+  "pitch_st": 2.0,
+  "voice": "af_heart",
+  "tts": "So go on... Try to surprise him."
+ }
+]

@@ -1,0 +1,10 @@
+gates for pipelines/instagram/reels-v2/009-first-cocktail/out/final.mp4
+gate             result numbers
+D1_format        PASS   {"problems": [], "size": "1080x1920", "fps": 30.0, "codec": "h264", "profile": "High", "pix_fmt": "yuv420p", "color(prim,trc,matrix,range)": ["bt709", "bt709", "bt709", "tv"], "video_mbps": 16.86, "audio": ["aac", "48000", "263241"], "fasts
+D3_decode        PASS   {"errors": ""}
+P0_length        PASS   {"duration_s": 36.3, "expected_s": 36.29}
+D7_dark_frames   PASS   {"frames": 1089, "min_yavg": 48.23, "dark_at_s": [], "dark_count": 0}
+S1_loudness      PASS   {"lufs": -13.9}
+S2_true_peak     PASS   {"dbtp": -1.4}
+S5_silence       PASS   {"silences": [], "not_designed": []}
+ALL PASS

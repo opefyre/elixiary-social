@@ -1,0 +1,18 @@
+<style>
+  @font-face { font-family: "Anton"; src: url("assets/Anton.woff2") format("woff2"); font-weight: 400; font-display: block; }
+  @font-face { font-family: "Playfair"; src: url("assets/PlayfairDisplay-800.woff2") format("woff2"); font-weight: 800; font-display: block; }
+  @font-face { font-family: "Archivo"; src: url("assets/Archivo.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: block; }
+  :root { --bg:#EFE6D6;--fg:#151313;--hot:#C9281F;--line:#151313;--lw:10px;--campari:#C9281F;--vermouth:#5E1F18;--gin:#DCE5E8;--soda:#FFFFFF;--bubble:#151313;--paper:#EFE6D6;--badge:#EFE6D6;--srcbg:#151313;--srcfg:#EFE6D6; }
+  .cap{line-height:1.15} .cap .w{margin:6px;padding:4px 20px 8px;box-shadow:6px 8px 0 rgba(20,15,10,.22);background:#151313;color:#EFE6D6;font-family:Anton;text-transform:uppercase}
+  .cap .w:nth-child(2n){background:#EFE6D6;color:#151313;font-family:Playfair;font-weight:800;text-transform:none}
+  .cap .w.hot{background:#C9281F;color:#EFE6D6;font-family:Archivo;font-weight:800;text-transform:uppercase}
+  .tag{font-family:Archivo;font-weight:800;text-transform:uppercase;background:#EFE6D6;color:#151313;padding:6px 18px;box-shadow:5px 7px 0 rgba(20,15,10,.25);transform:rotate(-2deg)}
+  .tag.hot{background:#C9281F;color:#EFE6D6} .tag.year{background:#151313;color:#EFE6D6} .tag.url{background:none;box-shadow:none;transform:none} .tag.center{background:none;box-shadow:none}
+</style>
+<script>
+  window.THEME = {"plates": {"count": "assets/img-collage-count.png", "bar": "assets/img-collage-bar.png", "hero": "assets/img-collage-hero.png"}, "frames": {"count": [[470, 1000, 1.15], [520, 1000, 1.5], [470, 1250, 1.3]], "bar": [[540, 1000, 1.0], [640, 850, 1.4], [500, 1300, 1.3], [690, 760, 1.9]], "hero": [[285, 1550, 1.6], [300, 1580, 2.0]]}, "camEase": "steps(30)", "style": "scrap", "drops": {"x": 800, "y": 1080, "s": 0.7}};
+</script>
+<!--story-->
+<!--body-->
+  
+  <div id="grain" style="position:absolute;inset:-40px;opacity:0.1;background-image:url(assets/grain.png);mix-blend-mode:multiply;z-index:40"></div>

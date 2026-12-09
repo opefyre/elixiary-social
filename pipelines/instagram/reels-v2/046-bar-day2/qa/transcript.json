@@ -1,0 +1,11 @@
+{
+ "audio": "delivery/final.mp4",
+ "model": "small.en",
+ "ref_words": 53,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "Someone ordered peach and carrot. Marlow didn't say no. Then came vodka, beer and J\u00e4germeister, and apple tequila cinnamon and salt. Every one of them got a drink with their name, and a seat at this bar. On Sunday, the most votes wears the crown. So go on, try to surprise him.",
+ "pass": true
+}

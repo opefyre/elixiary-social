@@ -1,0 +1,16 @@
+{
+ "audio": "delivery/final.mp4",
+ "model": "small.en",
+ "ref_words": 68,
+ "errors": 2,
+ "wer": 0.0294,
+ "max_wer": 0.06,
+ "differences": [
+  [
+   "pi a",
+   "pina"
+  ]
+ ],
+ "heard": "A pina colada is only three ingredients, white rum, pineapple juice, and coconut cream. The official recipe is 50 milliliters of rum, 50 of pineapple juice, and 30 of coconut cream. Coconut cream is thick and sweet, so blend everything with ice until it's smooth. No blender? Shake it hard with ice instead. Pour it into a big glass with a slice of pineapple and a cherry.",
+ "pass": true
+}

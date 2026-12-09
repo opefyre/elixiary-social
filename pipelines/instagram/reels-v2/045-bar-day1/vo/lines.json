@@ -1,0 +1,59 @@
+[
+ {
+  "id": "s01",
+  "text": "Every person in this bar got here with one comment.",
+  "preset": "intrigued",
+  "speed": 0.95,
+  "pitch_st": 1.5,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s02",
+  "text": "They told our bartender what they love...",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": 0.5,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s03",
+  "text": "...and Marlow made each of them a drink, with their name on it.",
+  "tts": "and Marlow made each of them a drink, with their name on it.",
+  "preset": "playful",
+  "speed": 0.9,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s04",
+  "text": "Now they're competing. Most votes this week wears the crown.",
+  "preset": "tense",
+  "speed": 0.95,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s05",
+  "text": "Top of the month wins a free year of our top Elixiary subscription, and their drink joins our library.",
+  "preset": "satisfied",
+  "speed": 0.9,
+  "pitch_st": -1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s06",
+  "text": "This seat is still empty.",
+  "preset": "neutral",
+  "speed": 0.88,
+  "pitch_st": -0.5,
+  "voice": "af_heart"
+ },
+ {
+  "id": "s07",
+  "text": "So... what's in yours?",
+  "preset": "warm",
+  "speed": 0.92,
+  "pitch_st": 2.0,
+  "voice": "af_heart"
+ }
+]

@@ -1,0 +1,10 @@
+s01|Only bartenders can name all four cocktails.
+s02|Number one is bright orange in a wine glass, with an orange slice.
+s03|It's an Aperol Spritz.
+s04|Number two is dark coffee with three beans on top.
+s05|That's an Espresso Martini.
+s06|Number three is creamy white, with pineapple and a cherry.
+s07|That's a Piña Colada.
+s08|But number four is hard: rum and lime on crushed ice, with mint and a pineapple spear.
+s09|It's a Mai Tai, and the real one has no pineapple juice.
+s10|If you got all four, you could work behind a bar.

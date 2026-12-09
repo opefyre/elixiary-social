@@ -1,0 +1,50 @@
+[
+ {
+  "id": "s01",
+  "text": "Why is Johnnie Walker the biggest Scotch?",
+  "preset": "intrigued",
+  "speed": 1.2,
+  "pitch_st": 1.0,
+  "voice": "bm_george"
+ },
+ {
+  "id": "s02",
+  "text": "Eight of its bottles sell every second: over twenty million cases a year.",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.0,
+  "voice": "bm_george"
+ },
+ {
+  "id": "s03",
+  "text": "But number two, Ballantine's, sold nine million: less than half of that.",
+  "preset": "tense",
+  "speed": 0.93,
+  "pitch_st": 1.0,
+  "voice": "bm_george"
+ },
+ {
+  "id": "s04",
+  "text": "So stack numbers three and four on top, and the pile is still shorter.",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.0,
+  "voice": "bm_george"
+ },
+ {
+  "id": "s05",
+  "text": "It takes the next four brands together to finally pass it.",
+  "preset": "satisfied",
+  "speed": 0.88,
+  "pitch_st": -1.5,
+  "voice": "bm_george"
+ },
+ {
+  "id": "s06",
+  "text": "Is your Scotch in the top ten?",
+  "preset": "curious",
+  "speed": 1.0,
+  "pitch_st": 0.5,
+  "voice": "bm_george"
+ }
+]

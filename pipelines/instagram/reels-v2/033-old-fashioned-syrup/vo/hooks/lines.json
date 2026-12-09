@@ -1,0 +1,50 @@
+[
+ {
+  "id": "h1",
+  "text": "Simple or rich syrup in an Old Fashioned?",
+  "preset": "intrigued",
+  "speed": 1.1,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "h2",
+  "text": "Stop eyeballing your Old Fashioned syrup.",
+  "preset": "intrigued",
+  "speed": 1.1,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "h3",
+  "text": "Never cut your Old Fashioned syrup in half.",
+  "preset": "intrigued",
+  "speed": 1.2,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "h4",
+  "text": "Old Fashioned rich syrup isn't twice as sweet.",
+  "preset": "intrigued",
+  "speed": 1.1,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "h5",
+  "text": "One Old Fashioned, two syrups, two pours.",
+  "preset": "intrigued",
+  "speed": 1.1,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ },
+ {
+  "id": "h6",
+  "text": "Your Old Fashioned syrup changes the pour.",
+  "preset": "intrigued",
+  "speed": 1.1,
+  "pitch_st": 1.0,
+  "voice": "af_heart"
+ }
+]

@@ -1,0 +1,7 @@
+s01|{voice=af_heart,speed=0.95}Someone ordered peach and carrot.
+s02|{voice=af_heart,speed=0.9}Marlow didn't say no.
+s03|{voice=af_heart,speed=0.9}Then came vodka, beer and Jägermeister.
+s04|{voice=af_heart,speed=0.88}And apple, tequila, cinnamon... and salt.
+s05|{voice=af_heart,speed=0.75}Every one of them got a drink with their name, and a seat at this bar.
+s06|{voice=af_heart,speed=0.92}On Sunday, the most votes wears the crown.
+s07|{voice=af_heart,speed=0.83}So go on. Try to surprise him.

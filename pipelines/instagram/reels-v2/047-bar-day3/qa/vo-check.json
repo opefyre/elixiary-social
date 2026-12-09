@@ -1,0 +1,159 @@
+[
+ {
+  "line": "s01",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/047-bar-day3/vo/s01.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.05,
+  "onset": 0.43,
+  "offset": 2.31,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -100.8,
+  "peak_dbfs": -9.54,
+  "rms_db": -26.6,
+  "text": "This bar lives on the internet.",
+  "heard": "This bar lives on the internet.",
+  "wps": 3.19,
+  "t_speech": [
+   0.07,
+   1.95
+  ]
+ },
+ {
+  "line": "s02",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/047-bar-day3/vo/s02.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.2,
+  "onset": 0.35,
+  "offset": 2.66,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -102.6,
+  "peak_dbfs": -6.81,
+  "rms_db": -26.5,
+  "text": "Everyone sitting here is a real person.",
+  "heard": "Everyone sitting here is a real person.",
+  "wps": 3.03,
+  "t_speech": [
+   2.23,
+   4.54
+  ]
+ },
+ {
+  "line": "s03",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/047-bar-day3/vo/s03.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.475,
+  "onset": 0.43,
+  "offset": 2.84,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -102.8,
+  "peak_dbfs": -9.75,
+  "rms_db": -27.4,
+  "text": "Each one left a comment on our reel.",
+  "heard": "Each one left a comment on our reel.",
+  "wps": 3.32,
+  "t_speech": [
+   4.82,
+   7.23
+  ]
+ },
+ {
+  "line": "s04",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/047-bar-day3/vo/s04.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 5.175,
+  "onset": 0.41,
+  "offset": 4.48,
+  "pauses": [
+   [
+    2.8,
+    0.43
+   ]
+  ],
+  "head_db": -108.1,
+  "tail_db": -107.5,
+  "peak_dbfs": -7.82,
+  "rms_db": -26.4,
+  "text": "Marlow made them a drink with their name, and gave them a seat.",
+  "heard": "Marlow made them a drink with their name and gave them a seat.",
+  "wps": 3.19,
+  "t_speech": [
+   7.96,
+   12.03
+  ]
+ },
+ {
+  "line": "s05",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/047-bar-day3/vo/s05.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 4.65,
+  "onset": 0.59,
+  "offset": 3.71,
+  "pauses": [
+   [
+    1.81,
+    0.3
+   ]
+  ],
+  "head_db": -108.1,
+  "tail_db": -103.3,
+  "peak_dbfs": -9.94,
+  "rms_db": -25.4,
+  "text": "Comment on this reel, and your seat shows up here.",
+  "heard": "Comment on this reel and your seat shows up here.",
+  "wps": 3.21,
+  "t_speech": [
+   12.46,
+   15.58
+  ]
+ },
+ {
+  "line": "s06",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/047-bar-day3/vo/s06.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.35,
+  "onset": 0.34,
+  "offset": 2.79,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -107.3,
+  "peak_dbfs": -9.32,
+  "rms_db": -26.7,
+  "text": "On Sunday, the most votes wears the crown.",
+  "heard": "On Sunday, the most votes wears the crown.",
+  "wps": 3.27,
+  "t_speech": [
+   15.97,
+   18.42
+  ]
+ },
+ {
+  "line": "s07",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/047-bar-day3/vo/s07.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.575,
+  "onset": 0.43,
+  "offset": 2.85,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -102.7,
+  "peak_dbfs": -5.47,
+  "rms_db": -25.9,
+  "text": "Your seat's still empty. What's in yours?",
+  "heard": "Your seat's still empty. What's in yours?",
+  "wps": 2.89,
+  "t_speech": [
+   18.91,
+   21.33
+  ]
+ }
+]

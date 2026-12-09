@@ -1,0 +1,52 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can guess these four spirits from what they're made of.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: a field of corn.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "Bourbon: by law, at least half of it is corn.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: a basket of apples.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "Calvados: apple brandy from Normandy.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: barley, soaked until it sprouts.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "Scotch malt whisky.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "But number four is a trap: a sack of potatoes.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "Vodka? Most vodka is actually made from grain, not potatoes.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "If you caught the trap, you're a real bartender.",
+  "take": "el/take1"
+ }
+]

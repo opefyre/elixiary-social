@@ -1,0 +1,27 @@
+[
+ {
+  "id": "s01",
+  "text": "Count the beans on an Espresso Martini. It's always three.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "That's the official recipe, and Italians do the same with sambuca.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "In Italy, sambuca is served with coffee beans floating on top. They call it \"with the fly\".",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "But on your Espresso Martini, each bean is a wish: health, wealth and happiness.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "So every glass gets exactly three.",
+  "take": "el/take1"
+ }
+]
