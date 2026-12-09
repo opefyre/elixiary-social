@@ -102,3 +102,12 @@ output/
 *.mp4
 *.mov
 *.webm
+
+# Media stays off git (owner 2026-12-09)
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.wav
+*.m4a
+*.mp3
