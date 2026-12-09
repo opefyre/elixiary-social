@@ -6,7 +6,7 @@
     python3 pipelines/pinterest/schedule_pins.py --queue             # queue everything not yet queued
 
 Order: Christmas pins first (before 25 Dec), New Year's drinks in the last days of December, then the rest
-with a collection every 8th slot. Slots: 14:00Z (09:00 US Eastern) and 00:00Z (19:00 US Eastern).
+with a collection every 8th slot. Slots: 12:00Z and 21:00Z (owner 2026-12-09: noon and evening Lisbon, morning and afternoon New York).
 Results go to schedule.json, so a rerun never queues a pin twice (the idempotency key is the pin name too).
 Owner approved scheduling all pins on 2026-12-09.
 """
@@ -35,7 +35,7 @@ def pins():
 def slots(start):
     t = start
     while True:
-        for h in (0, 14):
+        for h in (12, 21):
             s = t.replace(hour=h, minute=0, second=0, microsecond=0)
             if s > start + dt.timedelta(minutes=20):
                 yield s
