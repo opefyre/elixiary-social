@@ -1,0 +1,52 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders know the spirit inside all four of these.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: a Mojito.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "Rum.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: a Moscow Mule.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "Vodka.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: a Margarita.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "Tequila.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "But number four is a trap: a Caipirinha.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "Not rum. It's cacha\u00e7a, made from fresh sugarcane juice.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Four out of four? Real bartender.",
+  "take": "el/take1"
+ }
+]

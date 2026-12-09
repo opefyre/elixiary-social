@@ -1,0 +1,16 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 59,
+ "errors": 1,
+ "wer": 0.0169,
+ "max_wer": 0.06,
+ "differences": [
+  [
+   "margarita",
+   "margherita"
+  ]
+ ],
+ "heard": "Only bartenders can name these cocktails from the garnish alone. Number one, a stick of celery. Bloody Mary. Number two, a salt rim. Margherita. Number three, three coffee beans. Espresso martini. But number four is a trap. A tiny pickled onion. Not a martini. With an onion, it's called a gibson. Four out of four, you know your bar.",
+ "pass": true
+}

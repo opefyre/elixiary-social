@@ -1,0 +1,227 @@
+[
+ {
+  "line": "s01",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/063-name-the-country/vo/s01.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.372,
+  "onset": 0.03,
+  "offset": 3.29,
+  "pauses": [],
+  "head_db": -44.2,
+  "tail_db": -67.8,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.1,
+  "text": "",
+  "heard": "Only bartenders know where all four of these cocktails were born.",
+  "t_speech": [
+   0.05,
+   3.31
+  ]
+ },
+ {
+  "line": "s02",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/063-name-the-country/vo/s02.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.71,
+  "onset": 0.06,
+  "offset": 1.63,
+  "pauses": [
+   [
+    0.63,
+    0.38
+   ]
+  ],
+  "head_db": -66.5,
+  "tail_db": -68.8,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "",
+  "heard": "Number 1. The Mojito",
+  "t_speech": [
+   3.66,
+   5.23
+  ]
+ },
+ {
+  "line": "s03",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/063-name-the-country/vo/s03.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.55,
+  "onset": 0.07,
+  "offset": 0.47,
+  "pauses": [],
+  "head_db": -65.8,
+  "tail_db": -66.0,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.7,
+  "text": "",
+  "heard": "Cuba.",
+  "t_speech": [
+   7.8,
+   8.2
+  ]
+ },
+ {
+  "line": "s04",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/063-name-the-country/vo/s04.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.71,
+  "onset": 0.07,
+  "offset": 1.62,
+  "pauses": [],
+  "head_db": -73.3,
+  "tail_db": -69.4,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.6,
+  "text": "",
+  "heard": "Number 2, the Kyporinha",
+  "t_speech": [
+   8.66,
+   10.21
+  ]
+ },
+ {
+  "line": "s05",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/063-name-the-country/vo/s05.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.57,
+  "onset": 0.07,
+  "offset": 0.5,
+  "pauses": [],
+  "head_db": -70.1,
+  "tail_db": -64.2,
+  "peak_dbfs": -1.78,
+  "rms_db": -16.6,
+  "text": "",
+  "heard": "Brazil",
+  "t_speech": [
+   12.78,
+   13.21
+  ]
+ },
+ {
+  "line": "s06",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/063-name-the-country/vo/s06.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.37,
+  "onset": 0.05,
+  "offset": 2.29,
+  "pauses": [
+   [
+    0.71,
+    0.34
+   ]
+  ],
+  "head_db": -71.0,
+  "tail_db": -73.0,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "",
+  "heard": "Number 3 The Aperol Spritz",
+  "t_speech": [
+   13.67,
+   15.91
+  ]
+ },
+ {
+  "line": "s07",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/063-name-the-country/vo/s07.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.53,
+  "onset": 0.06,
+  "offset": 0.46,
+  "pauses": [],
+  "head_db": -66.6,
+  "tail_db": -65.4,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "",
+  "heard": "Italy",
+  "t_speech": [
+   18.47,
+   18.87
+  ]
+ },
+ {
+  "line": "s08",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/063-name-the-country/vo/s08.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.07,
+  "onset": 0.06,
+  "offset": 2.99,
+  "pauses": [
+   [
+    1.73,
+    0.59
+   ]
+  ],
+  "head_db": -67.8,
+  "tail_db": -70.2,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.7,
+  "text": "",
+  "heard": "But number four is a trap, the Mai Tai.",
+  "t_speech": [
+   19.38,
+   22.31
+  ]
+ },
+ {
+  "line": "s09",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/063-name-the-country/vo/s09.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.17,
+  "onset": 0.06,
+  "offset": 3.09,
+  "pauses": [
+   [
+    0.94,
+    0.43
+   ]
+  ],
+  "head_db": -70.5,
+  "tail_db": -72.0,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.9,
+  "text": "",
+  "heard": "Not Hawaii. It was invented in California.",
+  "t_speech": [
+   24.87,
+   27.9
+  ]
+ },
+ {
+  "line": "s10",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/063-name-the-country/vo/s10.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.29,
+  "onset": 0.05,
+  "offset": 3.22,
+  "pauses": [
+   [
+    0.73,
+    0.33
+   ]
+  ],
+  "head_db": -75.1,
+  "tail_db": -73.1,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "",
+  "heard": "Got all four? You could travel the world by the glass.",
+  "t_speech": [
+   28.46,
+   31.63
+  ]
+ }
+]

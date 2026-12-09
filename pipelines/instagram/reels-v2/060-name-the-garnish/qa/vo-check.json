@@ -1,0 +1,222 @@
+[
+ {
+  "line": "s01",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/060-name-the-garnish/vo/s01.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.469,
+  "onset": 0.06,
+  "offset": 3.38,
+  "pauses": [],
+  "head_db": -68.5,
+  "tail_db": -68.8,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.6,
+  "text": "",
+  "heard": "Only bartenders can name these cocktails from the garnish alone.",
+  "t_speech": [
+   0.03,
+   3.35
+  ]
+ },
+ {
+  "line": "s02",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/060-name-the-garnish/vo/s02.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.17,
+  "onset": 0.06,
+  "offset": 2.08,
+  "pauses": [],
+  "head_db": -73.9,
+  "tail_db": -68.6,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "",
+  "heard": "Number one, a stick of celery.",
+  "t_speech": [
+   3.71,
+   5.73
+  ]
+ },
+ {
+  "line": "s03",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/060-name-the-garnish/vo/s03.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.85,
+  "onset": 0.05,
+  "offset": 0.77,
+  "pauses": [],
+  "head_db": -71.6,
+  "tail_db": -66.6,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.4,
+  "text": "",
+  "heard": "Bloody Mary",
+  "t_speech": [
+   8.29,
+   9.01
+  ]
+ },
+ {
+  "line": "s04",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/060-name-the-garnish/vo/s04.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.79,
+  "onset": 0.06,
+  "offset": 1.72,
+  "pauses": [],
+  "head_db": -71.8,
+  "tail_db": -64.2,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "",
+  "heard": "Number two, a salt rim.",
+  "t_speech": [
+   9.47,
+   11.13
+  ]
+ },
+ {
+  "line": "s05",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/060-name-the-garnish/vo/s05.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.83,
+  "onset": 0.06,
+  "offset": 0.75,
+  "pauses": [],
+  "head_db": -71.0,
+  "tail_db": -67.1,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.7,
+  "text": "",
+  "heard": "Margarita",
+  "t_speech": [
+   13.69,
+   14.38
+  ]
+ },
+ {
+  "line": "s06",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/060-name-the-garnish/vo/s06.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.17,
+  "onset": 0.05,
+  "offset": 2.09,
+  "pauses": [
+   [
+    0.62,
+    0.27
+   ]
+  ],
+  "head_db": -73.9,
+  "tail_db": -71.1,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.1,
+  "text": "",
+  "heard": "Number 3 \u2013 3 Coffee Beans",
+  "t_speech": [
+   14.83,
+   16.87
+  ]
+ },
+ {
+  "line": "s07",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/060-name-the-garnish/vo/s07.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.47,
+  "onset": 0.06,
+  "offset": 1.39,
+  "pauses": [],
+  "head_db": -70.9,
+  "tail_db": -69.9,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.6,
+  "text": "",
+  "heard": "Espresso Martini",
+  "t_speech": [
+   19.43,
+   20.76
+  ]
+ },
+ {
+  "line": "s08",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/060-name-the-garnish/vo/s08.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.87,
+  "onset": 0.06,
+  "offset": 3.8,
+  "pauses": [
+   [
+    1.57,
+    0.56
+   ]
+  ],
+  "head_db": -67.0,
+  "tail_db": -66.4,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.9,
+  "text": "",
+  "heard": "But number four is a trap, a tiny pickled onion.",
+  "t_speech": [
+   21.27,
+   25.01
+  ]
+ },
+ {
+  "line": "s09",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/060-name-the-garnish/vo/s09.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.41,
+  "onset": 0.07,
+  "offset": 3.31,
+  "pauses": [
+   [
+    1.08,
+    0.37
+   ]
+  ],
+  "head_db": -74.2,
+  "tail_db": -69.2,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "",
+  "heard": "Not an martini, with an onion it's called a gibson.",
+  "t_speech": [
+   27.61,
+   30.85
+  ]
+ },
+ {
+  "line": "s10",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/060-name-the-garnish/vo/s10.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.4,
+  "onset": 0.09,
+  "offset": 2.32,
+  "pauses": [
+   [
+    0.97,
+    0.42
+   ]
+  ],
+  "head_db": -74.2,
+  "tail_db": -70.2,
+  "peak_dbfs": -2.05,
+  "rms_db": -16.5,
+  "text": "",
+  "heard": "Four out of four, you know your bar.",
+  "t_speech": [
+   31.45,
+   33.68
+  ]
+ }
+]

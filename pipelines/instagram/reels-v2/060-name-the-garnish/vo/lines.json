@@ -1,0 +1,52 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name these cocktails from the garnish alone.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: a stick of celery.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "Bloody Mary.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: a salt rim.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "Margarita.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: three coffee beans.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "Espresso Martini.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "But number four is a trap: a tiny pickled onion.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "Not a Martini. With an onion, it's called a Gibson.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Four out of four? You know your bar.",
+  "take": "el/take1"
+ }
+]

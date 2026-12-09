@@ -1,0 +1,16 @@
+{
+ "voice_lufs": -16.7,
+ "music_lufs": -20.5,
+ "sfx_lufs": -30.9,
+ "music_below_voice_lu_before_ducking": 3.8,
+ "A1_sfx_below_voice_lu": 14.2,
+ "A1_pass": true,
+ "A2_windows_over": 0,
+ "A2_worst_t_s_and_lu_over": [],
+ "A2_pass": true,
+ "A3_windows_over": 0,
+ "A3_worst_t_s_and_lu_over": [],
+ "A3_pass": true,
+ "pass": true,
+ "duration_s": 43.88
+}

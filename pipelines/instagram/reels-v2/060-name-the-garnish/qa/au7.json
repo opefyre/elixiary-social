@@ -1,0 +1,10 @@
+{
+ "voice_median_db": -21.2,
+ "under_speech_p95_db": -13.0,
+ "under_speech_worst_db": -9.1,
+ "under_speech_worst_t": 23.2,
+ "under_speech_share_over_-12": 0.032,
+ "gaps_worst_vs_voice_db": -6.7,
+ "pumping_max_jump_db": 0.0,
+ "pass": true
+}

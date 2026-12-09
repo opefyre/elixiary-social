@@ -1,0 +1,226 @@
+[
+ {
+  "line": "s01",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/062-name-the-spirit-inside/vo/s01.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.42,
+  "onset": 0.04,
+  "offset": 3.33,
+  "pauses": [],
+  "head_db": -80.7,
+  "tail_db": -74.8,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.1,
+  "text": "",
+  "heard": "Only bartenders know the spirit inside all four of these.",
+  "t_speech": [
+   0.03,
+   3.32
+  ]
+ },
+ {
+  "line": "s02",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/062-name-the-spirit-inside/vo/s02.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.67,
+  "onset": 0.06,
+  "offset": 1.58,
+  "pauses": [
+   [
+    0.57,
+    0.38
+   ]
+  ],
+  "head_db": -75.9,
+  "tail_db": -70.3,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.9,
+  "text": "",
+  "heard": "Number 1, a mojito.",
+  "t_speech": [
+   3.68,
+   5.2
+  ]
+ },
+ {
+  "line": "s03",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/062-name-the-spirit-inside/vo/s03.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.51,
+  "onset": 0.06,
+  "offset": 0.45,
+  "pauses": [],
+  "head_db": -66.2,
+  "tail_db": -64.8,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "",
+  "heard": "Rum",
+  "t_speech": [
+   7.78,
+   8.17
+  ]
+ },
+ {
+  "line": "s04",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/062-name-the-spirit-inside/vo/s04.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.91,
+  "onset": 0.06,
+  "offset": 1.83,
+  "pauses": [],
+  "head_db": -75.0,
+  "tail_db": -65.6,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.5,
+  "text": "",
+  "heard": "Number two, a Moscow mule.",
+  "t_speech": [
+   8.64,
+   10.41
+  ]
+ },
+ {
+  "line": "s05",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/062-name-the-spirit-inside/vo/s05.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.53,
+  "onset": 0.04,
+  "offset": 0.47,
+  "pauses": [],
+  "head_db": -68.5,
+  "tail_db": -65.9,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.8,
+  "text": "",
+  "heard": "Vodka",
+  "t_speech": [
+   12.97,
+   13.4
+  ]
+ },
+ {
+  "line": "s06",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/062-name-the-spirit-inside/vo/s06.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.85,
+  "onset": 0.06,
+  "offset": 1.76,
+  "pauses": [],
+  "head_db": -74.4,
+  "tail_db": -71.9,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.6,
+  "text": "",
+  "heard": "Number three, a margarita.",
+  "t_speech": [
+   13.86,
+   15.56
+  ]
+ },
+ {
+  "line": "s07",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/062-name-the-spirit-inside/vo/s07.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.65,
+  "onset": 0.06,
+  "offset": 0.58,
+  "pauses": [],
+  "head_db": -70.2,
+  "tail_db": -66.0,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "",
+  "heard": "Tequila",
+  "t_speech": [
+   18.12,
+   18.64
+  ]
+ },
+ {
+  "line": "s08",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/062-name-the-spirit-inside/vo/s08.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.69,
+  "onset": 0.06,
+  "offset": 3.6,
+  "pauses": [
+   [
+    2.02,
+    0.66
+   ]
+  ],
+  "head_db": -57.1,
+  "tail_db": -69.0,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.3,
+  "text": "",
+  "heard": "But number four is a trap, a kyparinha.",
+  "t_speech": [
+   19.18,
+   22.72
+  ]
+ },
+ {
+  "line": "s09",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/062-name-the-spirit-inside/vo/s09.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 4.49,
+  "onset": 0.06,
+  "offset": 4.41,
+  "pauses": [
+   [
+    0.8,
+    0.38
+   ],
+   [
+    2.05,
+    0.44
+   ]
+  ],
+  "head_db": -67.1,
+  "tail_db": -70.2,
+  "peak_dbfs": -1.51,
+  "rms_db": -18.0,
+  "text": "",
+  "heard": "Not rum, it's kashasa, made from fresh sugar cane juice.",
+  "t_speech": [
+   25.29,
+   29.64
+  ]
+ },
+ {
+  "line": "s10",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/062-name-the-spirit-inside/vo/s10.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.65,
+  "onset": 0.05,
+  "offset": 2.58,
+  "pauses": [
+   [
+    0.94,
+    0.6
+   ]
+  ],
+  "head_db": -72.3,
+  "tail_db": -67.1,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.2,
+  "text": "",
+  "heard": "Four out of four, real bartender.",
+  "t_speech": [
+   30.2,
+   32.73
+  ]
+ }
+]

@@ -1,0 +1,256 @@
+[
+ {
+  "line": "s01",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/059-name-cocktails-4/vo/s01.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.051,
+  "onset": 0.06,
+  "offset": 2.97,
+  "pauses": [],
+  "head_db": -57.7,
+  "tail_db": -75.6,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.5,
+  "text": "",
+  "heard": "Only bartenders can name all four of these cocktails.",
+  "t_speech": [
+   0.08,
+   2.99
+  ]
+ },
+ {
+  "line": "s02",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/059-name-cocktails-4/vo/s02.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 4.07,
+  "onset": 0.06,
+  "offset": 3.99,
+  "pauses": [
+   [
+    0.58,
+    0.41
+   ],
+   [
+    1.6,
+    0.32
+   ],
+   [
+    2.74,
+    0.26
+   ]
+  ],
+  "head_db": -74.6,
+  "tail_db": -70.7,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.2,
+  "text": "",
+  "heard": "Number one, bright red, a short glass, a slice of orange.",
+  "t_speech": [
+   3.35,
+   7.28
+  ]
+ },
+ {
+  "line": "s03",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/059-name-cocktails-4/vo/s03.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.91,
+  "onset": 0.05,
+  "offset": 0.83,
+  "pauses": [],
+  "head_db": -70.7,
+  "tail_db": -66.3,
+  "peak_dbfs": -2.47,
+  "rms_db": -16.6,
+  "text": "",
+  "heard": "It's a Negroni.",
+  "t_speech": [
+   9.85,
+   10.63
+  ]
+ },
+ {
+  "line": "s04",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/059-name-cocktails-4/vo/s04.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 4.11,
+  "onset": 0.07,
+  "offset": 4.04,
+  "pauses": [
+   [
+    0.64,
+    0.51
+   ],
+   [
+    2.44,
+    0.26
+   ]
+  ],
+  "head_db": -72.2,
+  "tail_db": -70.0,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.3,
+  "text": "",
+  "heard": "Number two, tall glass, mint, lime and bubbles.",
+  "t_speech": [
+   11.08,
+   15.05
+  ]
+ },
+ {
+  "line": "s05",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/059-name-cocktails-4/vo/s05.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.93,
+  "onset": 0.05,
+  "offset": 0.86,
+  "pauses": [],
+  "head_db": -73.1,
+  "tail_db": -65.5,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.2,
+  "text": "",
+  "heard": "That's a mojito.",
+  "t_speech": [
+   17.63,
+   18.44
+  ]
+ },
+ {
+  "line": "s06",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/059-name-cocktails-4/vo/s06.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.37,
+  "onset": 0.06,
+  "offset": 3.28,
+  "pauses": [
+   [
+    0.64,
+    0.39
+   ],
+   [
+    1.88,
+    0.27
+   ]
+  ],
+  "head_db": -72.3,
+  "tail_db": -65.8,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.7,
+  "text": "",
+  "heard": "Number 3 \u2013 Tomato Red with a Stick of Celery",
+  "t_speech": [
+   18.89,
+   22.11
+  ]
+ },
+ {
+  "line": "s07",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/059-name-cocktails-4/vo/s07.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.03,
+  "onset": 0.06,
+  "offset": 0.96,
+  "pauses": [],
+  "head_db": -71.5,
+  "tail_db": -68.8,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.7,
+  "text": "",
+  "heard": "A Bloody Mary.",
+  "t_speech": [
+   24.68,
+   25.58
+  ]
+ },
+ {
+  "line": "s08",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/059-name-cocktails-4/vo/s08.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 5.49,
+  "onset": 0.05,
+  "offset": 5.42,
+  "pauses": [
+   [
+    1.64,
+    0.56
+   ],
+   [
+    3.89,
+    0.29
+   ]
+  ],
+  "head_db": -72.8,
+  "tail_db": -70.2,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.2,
+  "text": "",
+  "heard": "But number four is a trap, rum, lime and sugar in a stemmed glass.",
+  "t_speech": [
+   26.09,
+   31.46
+  ]
+ },
+ {
+  "line": "s09",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/059-name-cocktails-4/vo/s09.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 5.17,
+  "onset": 0.06,
+  "offset": 5.1,
+  "pauses": [
+   [
+    1.32,
+    0.38
+   ],
+   [
+    2.91,
+    0.26
+   ]
+  ],
+  "head_db": -68.2,
+  "tail_db": -69.9,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.3,
+  "text": "",
+  "heard": "Not a frozen slush, it's a classic daiquiri, shaken and served straight up.",
+  "t_speech": [
+   34.03,
+   39.07
+  ]
+ },
+ {
+  "line": "s10",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/059-name-cocktails-4/vo/s10.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.66,
+  "onset": 0.07,
+  "offset": 2.59,
+  "pauses": [
+   [
+    1.08,
+    0.31
+   ]
+  ],
+  "head_db": -76.1,
+  "tail_db": -70.6,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.7,
+  "text": "",
+  "heard": "If you got all four, you could work behind a bar.",
+  "t_speech": [
+   39.62,
+   42.14
+  ]
+ }
+]

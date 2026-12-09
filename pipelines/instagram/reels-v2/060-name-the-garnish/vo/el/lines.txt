@@ -1,0 +1,11 @@
+[confident, playful] Only bartenders can name these cocktails from the garnish alone.
+[curious] Number one: a stick of celery.
+[satisfied] Bloody Mary.
+[curious] Number two: a salt rim.
+[satisfied] Margarita.
+[curious] Number three: three coffee beans.
+[satisfied] Espresso Martini.
+[sly] But number four is a trap: a tiny pickled onion.
+[triumphant] Not a Martini. With an onion, it's called a Gibson.
+[warm] Four out of four? You know your bar.
+[warm] Cheers.

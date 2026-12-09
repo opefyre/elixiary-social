@@ -1,0 +1,11 @@
+[confident, playful] Only bartenders know the spirit inside all four of these.
+[curious] Number one: a Mojito.
+[satisfied] Rum.
+[curious] Number two: a Moscow Mule.
+[satisfied] Vodka.
+[curious] Number three: a Margarita.
+[satisfied] Tequila.
+[sly] But number four is a trap: a Caipirinha.
+[triumphant] Not rum. It's cachaça, made from fresh sugarcane juice.
+[warm] Four out of four? Real bartender.
+[warm] Cheers.

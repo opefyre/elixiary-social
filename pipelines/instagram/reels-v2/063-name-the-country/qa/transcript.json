@@ -1,0 +1,11 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 54,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "Only bartenders know where all four of these cocktails were born. Number one, the Mojito. Cuba. Number two, the Caipirinha. Brazil. Number three, the Aperol Spritz. Italy. But number four is a trap. The Mai Tai. Not Hawaii. It was invented in California. Got all four? You could travel the world by the glass.",
+ "pass": true
+}

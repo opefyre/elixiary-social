@@ -1,0 +1,11 @@
+[confident, playful] Only bartenders can name all four of these glasses.
+[curious] Number one: a wide, shallow bowl on a stem.
+[satisfied] A coupe.
+[curious] Number two: tall and straight.
+[satisfied] A highball.
+[curious] Number three: short and heavy, built for ice.
+[satisfied] A rocks glass.
+[sly] But number four is a trap: a smaller bowl on a stem, shaped like a tulip.
+[triumphant] Not a coupe. It's a Nick and Nora.
+[warm] If you named all four, you could set up a bar.
+[warm] Cheers.

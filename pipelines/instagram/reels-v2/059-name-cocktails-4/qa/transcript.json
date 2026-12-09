@@ -1,0 +1,11 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 84,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "Only bartenders can name all four of these cocktails. Number one, bright red, a short glass, a slice of orange. It's a Negroni. Number two, tall glass, mint, lime and bubbles. That's a Mojito. Number three, tomato red with a stick of celery. A Bloody Mary. But number four is a trap. Rum, lime and sugar in a stemmed glass. Not a frozen slush, it's a classic daiquiri shaken and served straight up. If you got all four, you could work behind a bar.",
+ "pass": true
+}

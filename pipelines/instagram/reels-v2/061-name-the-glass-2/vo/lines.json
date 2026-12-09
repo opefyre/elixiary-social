@@ -1,0 +1,52 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all four of these glasses.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: a wide, shallow bowl on a stem.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "A coupe.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: tall and straight.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "A highball.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: short and heavy, built for ice.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "A rocks glass.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "But number four is a trap: a smaller bowl on a stem, shaped like a tulip.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "Not a coupe. It's a Nick and Nora.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "If you named all four, you could set up a bar.",
+  "take": "el/take1"
+ }
+]

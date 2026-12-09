@@ -1,0 +1,52 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all four of these cocktails.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: bright red, a short glass, a slice of orange.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "It's a Negroni.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: tall glass, mint, lime and bubbles.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "That's a Mojito.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: tomato red, with a stick of celery.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "A Bloody Mary.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "But number four is a trap: rum, lime and sugar, in a stemmed glass.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "Not a frozen slush. It's a classic Daiquiri, shaken and served straight up.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "If you got all four, you could work behind a bar.",
+  "take": "el/take1"
+ }
+]

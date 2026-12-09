@@ -1,0 +1,11 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 73,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "Only bartenders can name all four of these glasses. Number one, a wide, shallow bowl on a stem. A coupe. Number two, tall and straight. A highball. Number three, short and heavy, built for ice. A rocks glass. But number four is a trap. A smaller bowl on a stem, shaped like a tulip. Not a coupe, it's a nick and nora. If you named all four, you could set up a bar.",
+ "pass": true
+}

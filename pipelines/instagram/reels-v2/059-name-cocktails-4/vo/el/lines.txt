@@ -1,0 +1,11 @@
+[confident, playful] Only bartenders can name all four of these cocktails.
+[curious] Number one: bright red, a short glass, a slice of orange.
+[satisfied] It's a Negroni.
+[curious] Number two: tall glass, mint, lime and bubbles.
+[satisfied] That's a Mojito.
+[curious] Number three: tomato red, with a stick of celery.
+[satisfied] A Bloody Mary.
+[sly] But number four is a trap: rum, lime and sugar, in a stemmed glass.
+[triumphant] Not a frozen slush. It's a classic Daiquiri, shaken and served straight up.
+[warm] If you got all four, you could work behind a bar.
+[warm] Cheers.

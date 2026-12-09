@@ -1,0 +1,16 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 49,
+ "errors": 2,
+ "wer": 0.0408,
+ "max_wer": 0.06,
+ "differences": [
+  [
+   "sugarcane",
+   "sugar cane"
+  ]
+ ],
+ "heard": "Only bartenders know the spirit inside all four of these. Number one, a mojito. Rum. Number two, a Moscow mule. Vodka. Number three, a margarita. Tequila. But number four is a trap. A caipirinha. Not rum, it's kashasa, made from fresh sugar cane juice. Four out of four, real bartender.",
+ "pass": true
+}

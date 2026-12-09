@@ -1,0 +1,227 @@
+[
+ {
+  "line": "s01",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/061-name-the-glass-2/vo/s01.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.237,
+  "onset": 0.06,
+  "offset": 3.16,
+  "pauses": [],
+  "head_db": -63.2,
+  "tail_db": -73.5,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.9,
+  "text": "",
+  "heard": "Only bartenders can name all four of these glasses.",
+  "t_speech": [
+   0.03,
+   3.13
+  ]
+ },
+ {
+  "line": "s02",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/061-name-the-glass-2/vo/s02.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.33,
+  "onset": 0.05,
+  "offset": 3.24,
+  "pauses": [
+   [
+    0.67,
+    0.26
+   ]
+  ],
+  "head_db": -72.7,
+  "tail_db": -69.6,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.9,
+  "text": "",
+  "heard": "Number 1. A wide, shallow bowl on a stem.",
+  "t_speech": [
+   3.48,
+   6.67
+  ]
+ },
+ {
+  "line": "s03",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/061-name-the-glass-2/vo/s03.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.71,
+  "onset": 0.05,
+  "offset": 0.64,
+  "pauses": [],
+  "head_db": -66.3,
+  "tail_db": -67.0,
+  "peak_dbfs": -2.09,
+  "rms_db": -16.5,
+  "text": "",
+  "heard": "a coupe",
+  "t_speech": [
+   9.24,
+   9.83
+  ]
+ },
+ {
+  "line": "s04",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/061-name-the-glass-2/vo/s04.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.41,
+  "onset": 0.05,
+  "offset": 2.33,
+  "pauses": [
+   [
+    0.7,
+    0.29
+   ]
+  ],
+  "head_db": -69.0,
+  "tail_db": -71.6,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.5,
+  "text": "",
+  "heard": "Number two, tall and straight.",
+  "t_speech": [
+   10.29,
+   12.57
+  ]
+ },
+ {
+  "line": "s05",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/061-name-the-glass-2/vo/s05.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.83,
+  "onset": 0.06,
+  "offset": 0.74,
+  "pauses": [],
+  "head_db": -73.1,
+  "tail_db": -68.0,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.2,
+  "text": "",
+  "heard": "A highball!",
+  "t_speech": [
+   15.14,
+   15.82
+  ]
+ },
+ {
+  "line": "s06",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/061-name-the-glass-2/vo/s06.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.45,
+  "onset": 0.06,
+  "offset": 3.38,
+  "pauses": [
+   [
+    2.14,
+    0.31
+   ]
+  ],
+  "head_db": -71.5,
+  "tail_db": -70.8,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.3,
+  "text": "",
+  "heard": "Number three, short and heavy, built for ice.",
+  "t_speech": [
+   16.27,
+   19.59
+  ]
+ },
+ {
+  "line": "s07",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/061-name-the-glass-2/vo/s07.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.07,
+  "onset": 0.05,
+  "offset": 0.99,
+  "pauses": [],
+  "head_db": -69.7,
+  "tail_db": -72.9,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.3,
+  "text": "",
+  "heard": "A rocks glass.",
+  "t_speech": [
+   22.15,
+   23.09
+  ]
+ },
+ {
+  "line": "s08",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/061-name-the-glass-2/vo/s08.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 5.45,
+  "onset": 0.05,
+  "offset": 5.36,
+  "pauses": [
+   [
+    1.83,
+    0.45
+   ]
+  ],
+  "head_db": -66.9,
+  "tail_db": -71.7,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.0,
+  "text": "",
+  "heard": "But number four is a trap, a smaller bowl on a stem shaped like a tulip.",
+  "t_speech": [
+   23.6,
+   28.91
+  ]
+ },
+ {
+  "line": "s09",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/061-name-the-glass-2/vo/s09.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.53,
+  "onset": 0.06,
+  "offset": 2.47,
+  "pauses": [
+   [
+    0.93,
+    0.29
+   ]
+  ],
+  "head_db": -68.7,
+  "tail_db": -67.1,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.0,
+  "text": "",
+  "heard": "Not a coupe, it's a Nick and Nora.",
+  "t_speech": [
+   31.48,
+   33.89
+  ]
+ },
+ {
+  "line": "s10",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/061-name-the-glass-2/vo/s10.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.64,
+  "onset": 0.06,
+  "offset": 2.56,
+  "pauses": [],
+  "head_db": -73.4,
+  "tail_db": -67.0,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.6,
+  "text": "",
+  "heard": "If you named all four, you could set up a bar.",
+  "t_speech": [
+   34.44,
+   36.94
+  ]
+ }
+]
