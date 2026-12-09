@@ -310,7 +310,7 @@ def order_carousel(recipes, steps=10, kicker=None, bottles=None, pantry=None,
         "actions": [
             {"icon": "save", "text": "Save for your next shop"},
             {"icon": "send", "text": "Send to whoever stocks up"},
-            {"icon": "follow", "text": "Follow @elixiary.ai"},
+            {"icon": "follow", "text": "Follow @elixiary.app"},
         ],
         "link": "Your bar → elixiary.com",
     }]
@@ -405,7 +405,7 @@ def carousel(recipes, bar, kicker=None):
         "actions": [
             {"icon": "save", "text": "Save for your next shop"},
             {"icon": "send", "text": "Send to whoever stocks up"},
-            {"icon": "follow", "text": "Follow @elixiary.ai"},
+            {"icon": "follow", "text": "Follow @elixiary.app"},
         ],
         "link": "Your bar → elixiary.com",
     }]

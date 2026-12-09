@@ -173,7 +173,7 @@ def carousel(series, picks, kicker=None):
         "actions": [
             {"icon": "save", "text": "Save the whole list"},
             {"icon": "send", "text": "Send it to your drinking partner"},
-            {"icon": "follow", "text": "Follow @elixiary.ai"},
+            {"icon": "follow", "text": "Follow @elixiary.app"},
         ],
         "link": "Browse them all → elixiary.com",
     })

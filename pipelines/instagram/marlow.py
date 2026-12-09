@@ -162,7 +162,7 @@ def carousel(g, hook=None):
         "actions": [
             {"icon": "save", "text": "Save this one to try"},
             {"icon": "send", "text": "Send it to a fellow tinkerer"},
-            {"icon": "follow", "text": "Follow @elixiary.ai"},
+            {"icon": "follow", "text": "Follow @elixiary.app"},
         ],
         "link": "Try Marlow → elixiary.com",
     })

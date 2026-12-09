@@ -566,7 +566,7 @@ def recipe_spec(r, angle="classic"):
         "actions": [
             {"icon": "save", "text": "Save it for your next round"},
             {"icon": "send", "text": "Send it to your drinking partner"},
-            {"icon": "follow", "text": "Follow @elixiary.ai for a drink a day"},
+            {"icon": "follow", "text": "Follow @elixiary.app for a drink a day"},
         ],
         "link": "Full recipe — link in bio",
     })
@@ -619,7 +619,7 @@ def article_spec(a, angle=None):
         "actions": [
             {"icon": "save", "text": "Save this for your next pour"},
             {"icon": "send", "text": "Send it to someone who needs it"},
-            {"icon": "follow", "text": "Follow @elixiary.ai for a drink a day"},
+            {"icon": "follow", "text": "Follow @elixiary.app for a drink a day"},
         ],
         "link": "Read the full guide — link in bio",
     })

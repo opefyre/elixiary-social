@@ -63,7 +63,7 @@ body{{background:
   font-weight:600;font-size:29px;letter-spacing:.16em;text-transform:uppercase;
   color:rgba(245,196,81,.82)}}
 </style></head><body>
-<div class="mark"><span>@elixiary.ai</span></div>
+<div class="mark"><span>@elixiary.app</span></div>
 <div class="slide"><img src="{slide}" alt=""></div>
 {cue}
 </body></html>"""

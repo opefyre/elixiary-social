@@ -3,8 +3,8 @@
 
     python3 publish_reel.py <episode dir> --account sandbox --at 2026-11-01T19:00:00Z            # draft + validate only
     python3 publish_reel.py <episode dir> --account sandbox --at <UTC Z> --queue                  # sandbox: full test run
-    python3 publish_reel.py <episode dir> --account elixiary.ai --at <UTC Z> --queue --owner-yes "<his words, date>"
-    python3 publish_reel.py --status <post id>     |    python3 publish_reel.py --list [--account elixiary.ai]
+    python3 publish_reel.py <episode dir> --account acc_0mvp4trrjxspeyhkzs903 --at <UTC Z> --queue --owner-yes "<his words, date>"
+    python3 publish_reel.py --status <post id>     |    python3 publish_reel.py --list [--account acc_0mvp4trrjxspeyhkzs903]
 
 Reads <episode>/delivery/: final.mp4, cover.jpg, caption.txt, pinned-comment.txt (posted as the first comment; pin it in the
 app). Writes the result to <episode>/delivery/publish.json. Rules (owner, 2026-10-27): queueing IS publishing, so a live
@@ -17,7 +17,7 @@ from client import SocialPublisher, SocialPublisherError
 
 BASE = "https://social.opefyre.com"
 KEY_FILE = os.path.expanduser("~/.config/social-publisher/keys/elixiary.key")
-LIVE = "elixiary.ai"
+LIVE = "acc_0mvp4trrjxspeyhkzs903"   # Instagram @elixiary.app (renamed from elixiary.ai 2026-12-09; the id never changes)
 
 def sp():
     return SocialPublisher(BASE, open(KEY_FILE).read().strip())
