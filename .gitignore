@@ -111,3 +111,4 @@ output/
 *.wav
 *.m4a
 *.mp3
+pipelines/pinterest/out/
