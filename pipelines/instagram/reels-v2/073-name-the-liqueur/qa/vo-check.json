@@ -1,0 +1,247 @@
+[
+ {
+  "line": "s01",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/073-name-the-liqueur/vo/s01.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.521,
+  "onset": 0.05,
+  "offset": 3.43,
+  "pauses": [],
+  "head_db": -54.7,
+  "tail_db": -73.4,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.0,
+  "text": "",
+  "t_speech": [
+   0.03,
+   3.41
+  ]
+ },
+ {
+  "line": "s02",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/073-name-the-liqueur/vo/s02.wav",
+  "fail": [],
+  "warn": [
+   "V2 pauses [(0.59, 0.32), (1.98, 0.29)] (no text given to judge them)"
+  ],
+  "dur": 3.1,
+  "onset": 0.07,
+  "offset": 3.01,
+  "pauses": [
+   [
+    0.59,
+    0.32
+   ],
+   [
+    1.98,
+    0.29
+   ]
+  ],
+  "head_db": -70.7,
+  "tail_db": -69.3,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.2,
+  "text": "",
+  "t_speech": [
+   3.77,
+   6.71
+  ]
+ },
+ {
+  "line": "s03",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/073-name-the-liqueur/vo/s03.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.6,
+  "onset": 0.07,
+  "offset": 0.51,
+  "pauses": [],
+  "head_db": -69.6,
+  "tail_db": -67.5,
+  "peak_dbfs": -2.11,
+  "rms_db": -16.5,
+  "text": "",
+  "t_speech": [
+   9.29,
+   9.73
+  ]
+ },
+ {
+  "line": "s04",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/073-name-the-liqueur/vo/s04.wav",
+  "fail": [],
+  "warn": [
+   "V2 pauses [(0.64, 0.35)] (no text given to judge them)"
+  ],
+  "dur": 3.2,
+  "onset": 0.06,
+  "offset": 3.12,
+  "pauses": [
+   [
+    0.64,
+    0.35
+   ]
+  ],
+  "head_db": -66.5,
+  "tail_db": -66.3,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.0,
+  "text": "",
+  "t_speech": [
+   10.18,
+   13.24
+  ]
+ },
+ {
+  "line": "s05",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/073-name-the-liqueur/vo/s05.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.81,
+  "onset": 0.06,
+  "offset": 0.72,
+  "pauses": [],
+  "head_db": -74.1,
+  "tail_db": -65.6,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.5,
+  "text": "",
+  "t_speech": [
+   15.8,
+   16.46
+  ]
+ },
+ {
+  "line": "s06",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/073-name-the-liqueur/vo/s06.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 4.45,
+  "onset": 0.06,
+  "offset": 4.36,
+  "pauses": [],
+  "head_db": -69.3,
+  "tail_db": -71.6,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.1,
+  "text": "",
+  "t_speech": [
+   16.91,
+   21.21
+  ]
+ },
+ {
+  "line": "s07",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/073-name-the-liqueur/vo/s07.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.89,
+  "onset": 0.06,
+  "offset": 0.81,
+  "pauses": [],
+  "head_db": -67.4,
+  "tail_db": -65.2,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "",
+  "t_speech": [
+   23.77,
+   24.52
+  ]
+ },
+ {
+  "line": "s08",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/073-name-the-liqueur/vo/s08.wav",
+  "fail": [],
+  "warn": [
+   "V2 pauses [(1.97, 0.62)] (no text given to judge them)"
+  ],
+  "dur": 5.73,
+  "onset": 0.07,
+  "offset": 5.64,
+  "pauses": [
+   [
+    1.97,
+    0.62
+   ]
+  ],
+  "head_db": -69.5,
+  "tail_db": -68.1,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.1,
+  "text": "",
+  "t_speech": [
+   25.03,
+   30.6
+  ]
+ },
+ {
+  "line": "s09",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/073-name-the-liqueur/vo/s09.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.82,
+  "onset": 0.06,
+  "offset": 0.72,
+  "pauses": [],
+  "head_db": -69.9,
+  "tail_db": -70.6,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.7,
+  "text": "",
+  "t_speech": [
+   33.17,
+   33.83
+  ]
+ },
+ {
+  "line": "s10",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/073-name-the-liqueur/vo/s10.wav",
+  "fail": [],
+  "warn": [
+   "V2 pauses [(0.82, 0.42), (2.12, 0.25)] (no text given to judge them)"
+  ],
+  "dur": 3.92,
+  "onset": 0.07,
+  "offset": 3.84,
+  "pauses": [
+   [
+    0.82,
+    0.42
+   ],
+   [
+    2.12,
+    0.25
+   ]
+  ],
+  "head_db": -65.7,
+  "tail_db": -70.4,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.6,
+  "text": "",
+  "t_speech": [
+   34.39,
+   38.16
+  ]
+ },
+ {
+  "line": "s11",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/073-name-the-liqueur/vo/s11.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.05,
+  "onset": 0.07,
+  "offset": 0.95,
+  "pauses": [],
+  "head_db": -74.9,
+  "tail_db": -69.4,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.7,
+  "text": "",
+  "t_speech": [
+   40.73,
+   41.61
+  ]
+ }
+]

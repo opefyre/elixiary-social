@@ -1,0 +1,16 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 47,
+ "errors": 2,
+ "wer": 0.0426,
+ "max_wer": 0.06,
+ "differences": [
+  [
+   "wallbanger",
+   "wall banger"
+  ]
+ ],
+ "heard": "Only bartenders know the mixer in all five of these. Number one, a Cuba libre. Cola. Number two, a Moscow mule. Ginger beer. Number three, a Paloma. Grapefruit soda. Number four is the hard one, an Americano. Soda water. Number five, a Harvey wall banger. Comment your answer.",
+ "pass": true
+}

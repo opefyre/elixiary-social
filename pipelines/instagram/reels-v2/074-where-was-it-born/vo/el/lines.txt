@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders know where all five of these cocktails were born.
+[curious] Number one: the Piña Colada.
+[satisfied] Puerto Rico.
+[curious] Number two: the Bellini.
+[satisfied] Italy.
+[curious] Number three: the Espresso Martini.
+[satisfied] England.
+[sly] Number four is the hard one: the Moscow Mule.
+[triumphant] The United States, not Russia.
+[curious] Number five: the Daiquiri.
+[warm] Comment your answer.
+[warm] Cheers.

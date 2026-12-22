@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: rum, cola and lime.
+[satisfied] A Cuba Libre.
+[curious] Number two: prosecco, Aperol and soda.
+[satisfied] An Aperol Spritz.
+[curious] Number three: vodka and orange juice.
+[satisfied] A Screwdriver.
+[sly] Number four is the hard one: Campari, sweet vermouth and prosecco.
+[triumphant] A Negroni Sbagliato.
+[curious] Number five: tequila, grapefruit soda and lime.
+[warm] Comment your answer.
+[warm] Cheers.

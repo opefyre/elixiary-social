@@ -1,0 +1,204 @@
+[
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/080-guess-ingredients-3/vo/s01.wav",
+  "t": -0.03,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/080-guess-ingredients-3/vo/s02.wav",
+  "t": 3.54,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/080-guess-ingredients-3/vo/s03.wav",
+  "t": 8.74,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/080-guess-ingredients-3/vo/s04.wav",
+  "t": 10.19,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/080-guess-ingredients-3/vo/s05.wav",
+  "t": 15.61,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/080-guess-ingredients-3/vo/s06.wav",
+  "t": 17.47,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/080-guess-ingredients-3/vo/s07.wav",
+  "t": 22.67,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/080-guess-ingredients-3/vo/s08.wav",
+  "t": 23.98,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/080-guess-ingredients-3/vo/s09.wav",
+  "t": 31.09,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/080-guess-ingredients-3/vo/s10.wav",
+  "t": 33.29,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/080-guess-ingredients-3/vo/s11.wav",
+  "t": 39.5,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/music/t3-generator-upbeat.mp3",
+  "t": 0.0,
+  "from": 3.1,
+  "dur": 42.78,
+  "vol": -8,
+  "fade_in": 0.6,
+  "fade_out": 0.35,
+  "bus": "music"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-paper-slap.wav",
+  "t": 0.04,
+  "vol": -18,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-glass-clink.wav",
+  "t": 0.3,
+  "vol": -24,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-glass-clink.wav",
+  "t": 3.54,
+  "vol": -26.1,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-countdown-ticktock-a.wav",
+  "t": 6.26,
+  "vol": -14,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-rubber-stamp.wav",
+  "t": 8.8,
+  "vol": -12,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-ice-clink.wav",
+  "t": 10.19,
+  "vol": -19.4,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-countdown-ticktock-b.wav",
+  "t": 13.14,
+  "vol": -15.7,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-rubber-stamp.wav",
+  "t": 15.68,
+  "vol": -12,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-ice-drop-glass.wav",
+  "t": 17.47,
+  "vol": -24.0,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-countdown-ticktock-a.wav",
+  "t": 20.2,
+  "vol": -14,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-paper-slap.wav",
+  "t": 22.74,
+  "vol": -16,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-bar-spoon-stir.wav",
+  "t": 23.58,
+  "vol": -16,
+  "bus": "sfx",
+  "dur": 0.45,
+  "fade_out": 0.08
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-ice-block-knock.wav",
+  "t": 25.32,
+  "vol": -27.4,
+  "bus": "sfx",
+  "dur": 0.42,
+  "fade_out": 0.08
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-countdown-ticktock-b.wav",
+  "t": 28.68,
+  "vol": -39.6,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/plate-down.wav",
+  "t": 31.16,
+  "vol": -25.5,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-bottle-set.wav",
+  "t": 31.17,
+  "vol": -27.5,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-bar-spoon-stir.wav",
+  "t": 33.29,
+  "vol": -22,
+  "bus": "sfx",
+  "dur": 0.7,
+  "fade_out": 0.08
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-countdown-ticktock-a.wav",
+  "t": 37.02,
+  "vol": -27.8,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-pub-bell.wav",
+  "t": 39.56,
+  "vol": -31.1,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/brand-sound/logo-a-clink.wav",
+  "t": 41.03,
+  "vol": -6,
+  "bus": "sfx"
+ }
+]

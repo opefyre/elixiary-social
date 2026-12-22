@@ -1,0 +1,11 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 51,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "Only bartenders know where all five of these cocktails were born. Number one, the Pi\u00f1a Colada. Puerto Rico. Number two, the Bellini. Italy. Number three, the Espresso Martini. England. Number four is the hard one, the Moscow Mule. The United States, not Russia. Number five, the Daiquiri. Comment your answer.",
+ "pass": true
+}

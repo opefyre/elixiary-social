@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all five of these bar tools.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: it measures every pour.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "A jigger.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: it presses mint and fruit in the glass.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "A muddler.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: it stirs to the bottom of a tall glass.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "A bar spoon.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: a metal disc with a spring, and it holds back the ice.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "A Hawthorne strainer.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: two cups that lock together, for ice and a hard shake.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

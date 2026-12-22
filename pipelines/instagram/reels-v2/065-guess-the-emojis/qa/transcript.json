@@ -1,0 +1,20 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 39,
+ "errors": 4,
+ "wer": 0.1026,
+ "max_wer": 0.06,
+ "differences": [
+  [
+   "pi a",
+   "pina"
+  ],
+  [
+   "",
+   "number 5"
+  ]
+ ],
+ "heard": "Only bartenders can guess all five cocktails from the emojis. Number one. Pina Colada. Number two. A screwdriver. Number three. Tequila Sunrise. Number four is the hard one. A grasshopper, mint and chocolate. Number five. Comment your answer. Number five.",
+ "pass": false
+}

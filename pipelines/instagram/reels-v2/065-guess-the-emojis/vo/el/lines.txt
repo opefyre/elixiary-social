@@ -1,0 +1,11 @@
+[confident, playful] Only bartenders can guess all four cocktails from the emojis.
+[curious] Number one.
+[satisfied] Piña Colada.
+[curious] Number two.
+[satisfied] A Screwdriver.
+[curious] Number three.
+[satisfied] Tequila Sunrise.
+[sly] Number four is the hard one.
+[triumphant] A Grasshopper: mint and chocolate.
+[warm] How many did you get?
+[warm] Cheers.

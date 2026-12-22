@@ -1,0 +1,11 @@
+[confident, playful] Only bartenders can name all four of these cocktails.
+[curious] Number one: hot coffee and whiskey, under a layer of cream.
+[satisfied] Irish Coffee.
+[curious] Number two: dark rum and ginger beer, over ice.
+[satisfied] A Dark 'n' Stormy.
+[curious] Number three: vodka, coffee liqueur and cream.
+[satisfied] A White Russian.
+[sly] Number four is the hard one: gin, lemon, cherry liqueur, and a pale violet colour.
+[triumphant] It's an Aviation. The colour comes from violet liqueur.
+[warm] If you got all four, you could work behind a bar.
+[warm] Cheers.

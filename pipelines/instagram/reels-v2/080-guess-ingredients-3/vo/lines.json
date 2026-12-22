@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all five of these cocktails.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: rum, cola and lime.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "A Cuba Libre.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: prosecco, Aperol and soda.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "An Aperol Spritz.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: vodka and orange juice.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "A Screwdriver.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: Campari, sweet vermouth and prosecco.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "A Negroni Sbagliato.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: tequila, grapefruit soda and lime.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

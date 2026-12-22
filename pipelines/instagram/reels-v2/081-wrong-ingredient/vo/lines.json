@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can spot the wrong ingredient in all five.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one, a Mojito: rum, lime, mint, sugar and gin.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "Gin.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two, a Margarita: tequila, lime, orange liqueur and cranberry juice.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "Cranberry juice.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three, a Negroni: gin, Campari, sweet vermouth and tonic water.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "Tonic water.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one, an Old Fashioned: whiskey, sugar, bitters and sweet vermouth.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "Sweet vermouth. That makes it closer to a Manhattan.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five, an Espresso Martini: vodka, espresso, coffee liqueur and cream.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

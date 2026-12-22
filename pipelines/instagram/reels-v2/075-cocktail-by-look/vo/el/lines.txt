@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: bright orange, in a big wine glass, with bubbles and an orange slice.
+[satisfied] An Aperol Spritz.
+[curious] Number two: pale green, salt on the rim, a wedge of lime.
+[satisfied] A Margarita.
+[curious] Number three: creamy white, with a pineapple wedge on the rim.
+[satisfied] A Piña Colada.
+[sly] Number four is the hard one: pale pink, a thick white foam, in a Martini glass, with raspberries.
+[triumphant] A Clover Club.
+[curious] Number five: tall and red, with a stick of celery.
+[warm] Comment your answer.
+[warm] Cheers.

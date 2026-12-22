@@ -1,0 +1,16 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 64,
+ "errors": 2,
+ "wer": 0.0312,
+ "max_wer": 0.06,
+ "differences": [
+  [
+   "kahl a",
+   "kalua"
+  ]
+ ],
+ "heard": "Only bartenders can name all five of these liqueurs. Number one, coffee and rum from Mexico. Kalua. Number two, it tastes like almonds from Italy. Amaretto. Number three, it tastes like anise served with three coffee beans. Sambuca. Number four is the hard one. Orange peel from France in a square bottle. Cointreau. Number five, Irish whiskey, cream and cocoa. Comment your answer.",
+ "pass": true
+}

@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: vodka, coffee liqueur and espresso.
+[satisfied] An Espresso Martini.
+[curious] Number two: gin, Campari and sweet vermouth.
+[satisfied] A Negroni.
+[curious] Number three: tequila, lime and orange liqueur.
+[satisfied] A Margarita.
+[sly] Number four is the hard one: bourbon, fresh mint, sugar and crushed ice.
+[triumphant] A Mint Julep.
+[curious] Number five: white rum, lime juice and sugar, shaken and served with no ice.
+[warm] Comment your answer.
+[warm] Cheers.

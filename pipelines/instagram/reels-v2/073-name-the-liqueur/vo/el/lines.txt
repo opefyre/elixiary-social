@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these liqueurs.
+[curious] Number one: coffee and rum, from Mexico.
+[satisfied] Kahlúa.
+[curious] Number two: it tastes like almonds, from Italy.
+[satisfied] Amaretto.
+[curious] Number three: it tastes like anise, served with three coffee beans.
+[satisfied] Sambuca.
+[sly] Number four is the hard one: orange peel, from France, in a square bottle.
+[triumphant] Cointreau.
+[curious] Number five: Irish whiskey, cream and cocoa.
+[warm] Comment your answer.
+[warm] Cheers.

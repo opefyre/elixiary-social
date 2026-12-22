@@ -1,0 +1,217 @@
+[
+ {
+  "line": "s01",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/069-name-the-winter-drink/vo/s01.wav",
+  "fail": [],
+  "warn": [
+   "V4 no pre-roll before the first word"
+  ],
+  "dur": 3.365,
+  "onset": 0.01,
+  "offset": 3.3,
+  "pauses": [],
+  "head_db": -67.6,
+  "tail_db": -55.1,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.0,
+  "text": "",
+  "t_speech": [
+   0.03,
+   3.32
+  ]
+ },
+ {
+  "line": "s02",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/069-name-the-winter-drink/vo/s02.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 4.75,
+  "onset": 0.02,
+  "offset": 4.7,
+  "pauses": [],
+  "head_db": -50.2,
+  "tail_db": -53.0,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.3,
+  "text": "",
+  "t_speech": [
+   3.7,
+   8.38
+  ]
+ },
+ {
+  "line": "s03",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/069-name-the-winter-drink/vo/s03.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.33,
+  "onset": 0.03,
+  "offset": 1.31,
+  "pauses": [],
+  "head_db": -43.9,
+  "tail_db": -48.1,
+  "peak_dbfs": -3.76,
+  "rms_db": -16.5,
+  "text": "",
+  "t_speech": [
+   10.95,
+   12.23
+  ]
+ },
+ {
+  "line": "s04",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/069-name-the-winter-drink/vo/s04.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 4.25,
+  "onset": 0.04,
+  "offset": 4.17,
+  "pauses": [],
+  "head_db": -56.6,
+  "tail_db": -56.7,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.2,
+  "text": "",
+  "t_speech": [
+   12.69,
+   16.82
+  ]
+ },
+ {
+  "line": "s05",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/069-name-the-winter-drink/vo/s05.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.35,
+  "onset": 0.04,
+  "offset": 1.3,
+  "pauses": [],
+  "head_db": -58.6,
+  "tail_db": -53.7,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.7,
+  "text": "",
+  "t_speech": [
+   19.43,
+   20.69
+  ]
+ },
+ {
+  "line": "s06",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/069-name-the-winter-drink/vo/s06.wav",
+  "fail": [],
+  "warn": [
+   "V4 no pre-roll before the first word"
+  ],
+  "dur": 3.66,
+  "onset": 0.01,
+  "offset": 3.62,
+  "pauses": [],
+  "head_db": -56.3,
+  "tail_db": -49.0,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.7,
+  "text": "",
+  "t_speech": [
+   21.15,
+   24.76
+  ]
+ },
+ {
+  "line": "s07",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/069-name-the-winter-drink/vo/s07.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.07,
+  "onset": 0.04,
+  "offset": 1.02,
+  "pauses": [],
+  "head_db": -64.4,
+  "tail_db": -54.2,
+  "peak_dbfs": -1.51,
+  "rms_db": -18.2,
+  "text": "",
+  "t_speech": [
+   27.32,
+   28.3
+  ]
+ },
+ {
+  "line": "s08",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/069-name-the-winter-drink/vo/s08.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 5.69,
+  "onset": 0.06,
+  "offset": 5.64,
+  "pauses": [],
+  "head_db": -58.3,
+  "tail_db": -54.8,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.9,
+  "text": "",
+  "t_speech": [
+   28.8,
+   34.38
+  ]
+ },
+ {
+  "line": "s09",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/069-name-the-winter-drink/vo/s09.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.96,
+  "onset": 0.02,
+  "offset": 1.93,
+  "pauses": [],
+  "head_db": -65.0,
+  "tail_db": -57.0,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.6,
+  "text": "",
+  "t_speech": [
+   36.94,
+   38.85
+  ]
+ },
+ {
+  "line": "s10",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/069-name-the-winter-drink/vo/s10.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 6.14,
+  "onset": 0.03,
+  "offset": 6.1,
+  "pauses": [],
+  "head_db": -67.3,
+  "tail_db": -60.7,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.4,
+  "text": "",
+  "t_speech": [
+   39.41,
+   45.48
+  ]
+ },
+ {
+  "line": "s11",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/069-name-the-winter-drink/vo/s11.wav",
+  "fail": [],
+  "warn": [
+   "V4 no pre-roll before the first word"
+  ],
+  "dur": 1.27,
+  "onset": 0.01,
+  "offset": 1.2,
+  "pauses": [],
+  "head_db": -59.4,
+  "tail_db": -60.1,
+  "peak_dbfs": -2.56,
+  "rms_db": -16.8,
+  "text": "",
+  "t_speech": [
+   48.04,
+   49.23
+  ]
+ }
+]

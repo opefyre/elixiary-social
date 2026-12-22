@@ -1,0 +1,69 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders know the mixer in all five of these.",
+  "take": "el/take2",
+  "span": [
+   17.39,
+   21.05
+  ]
+ },
+ {
+  "id": "s02",
+  "text": "Number one: a Cuba Libre.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "Cola.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: a Moscow Mule.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "Ginger beer.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: a Paloma.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "Grapefruit soda.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: an Americano.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "Soda water.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: a Harvey Wallbanger.",
+  "take": "el/take3",
+  "span": [
+   7.64,
+   10.58
+  ]
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take3",
+  "span": [
+   23.7,
+   24.75
+  ]
+ }
+]

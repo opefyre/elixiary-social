@@ -1,0 +1,16 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 67,
+ "errors": 1,
+ "wer": 0.0149,
+ "max_wer": 0.06,
+ "differences": [
+  [
+   "mulled",
+   "mold"
+  ]
+ ],
+ "heard": "Only bartenders can name all five of these winter drinks. Number one, red wine served hot with orange and cinnamon. Mold wine. Number two, whiskey, hot water, honey and lemon. A hot toddy. Number three, hot coffee, whiskey and cream. Irish coffee. Number four is the hard one, brandy, chocolate liqueur and cream. A brandy Alexander. Number five, milk, cream, sugar, eggs and rum. Comment your answer.",
+ "pass": true
+}

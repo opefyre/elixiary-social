@@ -1,0 +1,11 @@
+[confident, playful] Only bartenders know the mixer in all four of these.
+[curious] Number one: a Cuba Libre.
+[satisfied] Cola.
+[curious] Number two: a Moscow Mule.
+[satisfied] Ginger beer.
+[curious] Number three: a Paloma.
+[satisfied] Grapefruit soda.
+[sly] Number four is the hard one: an Americano.
+[triumphant] Soda water.
+[warm] Four out of four? You know your bar.
+[warm] Cheers.

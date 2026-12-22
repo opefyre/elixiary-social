@@ -1,0 +1,232 @@
+[
+ {
+  "line": "s01",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/070-what-do-they-drink/vo/s01.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.778,
+  "onset": 0.04,
+  "offset": 3.65,
+  "pauses": [],
+  "head_db": -180.0,
+  "tail_db": -72.7,
+  "peak_dbfs": -2.86,
+  "rms_db": -16.5,
+  "text": "",
+  "t_speech": [
+   0.03,
+   3.64
+  ]
+ },
+ {
+  "line": "s02",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/070-what-do-they-drink/vo/s02.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.14,
+  "onset": 0.07,
+  "offset": 3.04,
+  "pauses": [],
+  "head_db": -87.0,
+  "tail_db": -70.9,
+  "peak_dbfs": -1.9,
+  "rms_db": -16.5,
+  "text": "",
+  "t_speech": [
+   4.01,
+   6.98
+  ]
+ },
+ {
+  "line": "s03",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/070-what-do-they-drink/vo/s03.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.24,
+  "onset": 0.06,
+  "offset": 1.19,
+  "pauses": [],
+  "head_db": -61.9,
+  "tail_db": -54.8,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.3,
+  "text": "",
+  "t_speech": [
+   9.54,
+   10.67
+  ]
+ },
+ {
+  "line": "s04",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/070-what-do-they-drink/vo/s04.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.75,
+  "onset": 0.06,
+  "offset": 2.65,
+  "pauses": [],
+  "head_db": -68.4,
+  "tail_db": -70.8,
+  "peak_dbfs": -1.58,
+  "rms_db": -16.6,
+  "text": "",
+  "t_speech": [
+   11.14,
+   13.73
+  ]
+ },
+ {
+  "line": "s05",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/070-what-do-they-drink/vo/s05.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.39,
+  "onset": 0.06,
+  "offset": 1.29,
+  "pauses": [],
+  "head_db": -74.4,
+  "tail_db": -63.7,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.2,
+  "text": "",
+  "t_speech": [
+   16.3,
+   17.53
+  ]
+ },
+ {
+  "line": "s06",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/070-what-do-they-drink/vo/s06.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.0,
+  "onset": 0.07,
+  "offset": 2.91,
+  "pauses": [],
+  "head_db": -72.8,
+  "tail_db": -64.1,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.5,
+  "text": "",
+  "t_speech": [
+   17.99,
+   20.83
+  ]
+ },
+ {
+  "line": "s07",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/070-what-do-they-drink/vo/s07.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.21,
+  "onset": 0.07,
+  "offset": 1.09,
+  "pauses": [],
+  "head_db": -77.9,
+  "tail_db": -62.5,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.7,
+  "text": "",
+  "t_speech": [
+   23.39,
+   24.41
+  ]
+ },
+ {
+  "line": "s08",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/070-what-do-they-drink/vo/s08.wav",
+  "fail": [],
+  "warn": [
+   "V2 pauses [(1.69, 0.29)] (no text given to judge them)"
+  ],
+  "dur": 4.07,
+  "onset": 0.06,
+  "offset": 3.87,
+  "pauses": [
+   [
+    1.69,
+    0.29
+   ]
+  ],
+  "head_db": -79.2,
+  "tail_db": -71.4,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.5,
+  "text": "",
+  "t_speech": [
+   24.94,
+   28.75
+  ]
+ },
+ {
+  "line": "s09",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/070-what-do-they-drink/vo/s09.wav",
+  "fail": [],
+  "warn": [
+   "V2 pauses [(0.69, 0.26)] (no text given to judge them)"
+  ],
+  "dur": 2.7,
+  "onset": 0.07,
+  "offset": 2.6,
+  "pauses": [
+   [
+    0.69,
+    0.26
+   ]
+  ],
+  "head_db": -78.7,
+  "tail_db": -67.7,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.0,
+  "text": "",
+  "t_speech": [
+   31.37,
+   33.9
+  ]
+ },
+ {
+  "line": "s10",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/070-what-do-they-drink/vo/s10.wav",
+  "fail": [],
+  "warn": [
+   "V2 pauses [(0.85, 0.28)] (no text given to judge them)"
+  ],
+  "dur": 2.25,
+  "onset": 0.07,
+  "offset": 2.15,
+  "pauses": [
+   [
+    0.85,
+    0.28
+   ]
+  ],
+  "head_db": -105.8,
+  "tail_db": -63.3,
+  "peak_dbfs": -1.76,
+  "rms_db": -16.5,
+  "text": "",
+  "t_speech": [
+   34.45,
+   36.53
+  ]
+ },
+ {
+  "line": "s11",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/070-what-do-they-drink/vo/s11.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.24,
+  "onset": 0.06,
+  "offset": 1.12,
+  "pauses": [],
+  "head_db": -84.5,
+  "tail_db": -79.3,
+  "peak_dbfs": -4.25,
+  "rms_db": -16.5,
+  "text": "",
+  "t_speech": [
+   39.09,
+   40.15
+  ]
+ }
+]

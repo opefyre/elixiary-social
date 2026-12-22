@@ -1,0 +1,217 @@
+[
+ {
+  "line": "s01",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/072-name-the-bar-tool/vo/s01.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.962,
+  "onset": 0.02,
+  "offset": 2.91,
+  "pauses": [],
+  "head_db": -65.5,
+  "tail_db": -56.7,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.2,
+  "text": "",
+  "t_speech": [
+   0.03,
+   2.92
+  ]
+ },
+ {
+  "line": "s02",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/072-name-the-bar-tool/vo/s02.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.7,
+  "onset": 0.03,
+  "offset": 2.68,
+  "pauses": [],
+  "head_db": -49.4,
+  "tail_db": -42.7,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.6,
+  "text": "",
+  "t_speech": [
+   3.28,
+   5.93
+  ]
+ },
+ {
+  "line": "s03",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/072-name-the-bar-tool/vo/s03.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.58,
+  "onset": 0.03,
+  "offset": 0.54,
+  "pauses": [],
+  "head_db": -52.2,
+  "tail_db": -52.1,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.7,
+  "text": "",
+  "t_speech": [
+   8.49,
+   9.0
+  ]
+ },
+ {
+  "line": "s04",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/072-name-the-bar-tool/vo/s04.wav",
+  "fail": [],
+  "warn": [
+   "V4 no pre-roll before the first word"
+  ],
+  "dur": 3.64,
+  "onset": 0.01,
+  "offset": 3.62,
+  "pauses": [],
+  "head_db": -49.5,
+  "tail_db": -54.2,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "",
+  "t_speech": [
+   9.45,
+   13.06
+  ]
+ },
+ {
+  "line": "s05",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/072-name-the-bar-tool/vo/s05.wav",
+  "fail": [],
+  "warn": [
+   "V4 no pre-roll before the first word"
+  ],
+  "dur": 0.61,
+  "onset": 0.01,
+  "offset": 0.57,
+  "pauses": [],
+  "head_db": -48.3,
+  "tail_db": -54.9,
+  "peak_dbfs": -2.3,
+  "rms_db": -16.5,
+  "text": "",
+  "t_speech": [
+   15.62,
+   16.18
+  ]
+ },
+ {
+  "line": "s06",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/072-name-the-bar-tool/vo/s06.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.76,
+  "onset": 0.03,
+  "offset": 3.72,
+  "pauses": [],
+  "head_db": -45.4,
+  "tail_db": -57.2,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.9,
+  "text": "",
+  "t_speech": [
+   16.63,
+   20.32
+  ]
+ },
+ {
+  "line": "s07",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/072-name-the-bar-tool/vo/s07.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.79,
+  "onset": 0.06,
+  "offset": 0.72,
+  "pauses": [],
+  "head_db": -54.3,
+  "tail_db": -52.2,
+  "peak_dbfs": -1.51,
+  "rms_db": -18.4,
+  "text": "",
+  "t_speech": [
+   22.93,
+   23.59
+  ]
+ },
+ {
+  "line": "s08",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/072-name-the-bar-tool/vo/s08.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 6.43,
+  "onset": 0.05,
+  "offset": 6.39,
+  "pauses": [],
+  "head_db": -58.5,
+  "tail_db": -50.3,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.9,
+  "text": "",
+  "t_speech": [
+   24.1,
+   30.44
+  ]
+ },
+ {
+  "line": "s09",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/072-name-the-bar-tool/vo/s09.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.29,
+  "onset": 0.06,
+  "offset": 1.22,
+  "pauses": [],
+  "head_db": -51.0,
+  "tail_db": -57.4,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.2,
+  "text": "",
+  "t_speech": [
+   33.01,
+   34.17
+  ]
+ },
+ {
+  "line": "s10",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/072-name-the-bar-tool/vo/s10.wav",
+  "fail": [],
+  "warn": [
+   "V4 no pre-roll before the first word"
+  ],
+  "dur": 5.23,
+  "onset": 0.01,
+  "offset": 5.18,
+  "pauses": [],
+  "head_db": -52.0,
+  "tail_db": -53.4,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.2,
+  "text": "",
+  "t_speech": [
+   34.74,
+   39.91
+  ]
+ },
+ {
+  "line": "s11",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/072-name-the-bar-tool/vo/s11.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.14,
+  "onset": 0.02,
+  "offset": 1.09,
+  "pauses": [],
+  "head_db": -51.5,
+  "tail_db": -56.9,
+  "peak_dbfs": -1.53,
+  "rms_db": -16.6,
+  "text": "",
+  "t_speech": [
+   42.47,
+   43.54
+  ]
+ }
+]

@@ -1,0 +1,11 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 61,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "Only bartenders can name all five of these bubbly cocktails. Number one, bubbles and orange juice. A mimosa. Number two, prosecco and peach. A bellini. Number three, champagne, gin, lemon, and sugar. A French 75. Number four is the hard one, champagne and absinthe. Death in the afternoon. Ernest Hemingway invented it. Number five, champagne and blackcurrant liqueur. Comment your answer.",
+ "pass": true
+}

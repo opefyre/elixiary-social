@@ -1,0 +1,11 @@
+[confident, playful] Only bartenders can name all four of these bubbly cocktails.
+[curious] Number one: bubbles and orange juice.
+[satisfied] A Mimosa.
+[curious] Number two: prosecco and peach.
+[satisfied] A Bellini.
+[curious] Number three: champagne, gin, lemon and sugar.
+[satisfied] A French seventy-five.
+[sly] Number four is the hard one: champagne and absinthe.
+[triumphant] Death in the Afternoon. Ernest Hemingway invented it.
+[warm] Got all four? The next round is on you.
+[warm] Cheers.

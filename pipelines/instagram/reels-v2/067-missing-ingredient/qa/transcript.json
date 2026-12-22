@@ -1,0 +1,11 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 66,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "Only bartenders can spot what's missing from these five cocktails. Number one, a margarita, tequila, lime and orange liqueur. Number two, an espresso martini, vodka, espresso and coffee liqueur. Number three, a Negroni, gin, Campari and sweet vermouth. Number four is the hard one, a last word, gin, lime, cherry liqueur and green chartreuse. Number five, a cosmopolitan, vodka, orange liqueur, lime and... Comment your answer.",
+ "pass": true
+}

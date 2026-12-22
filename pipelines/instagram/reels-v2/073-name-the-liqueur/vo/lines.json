@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all five of these liqueurs.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: coffee and rum, from Mexico.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "Kahl\u00faa.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: it tastes like almonds, from Italy.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "Amaretto.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: it tastes like anise, served with three coffee beans.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "Sambuca.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: orange peel, from France, in a square bottle.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "Cointreau.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: Irish whiskey, cream and cocoa.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

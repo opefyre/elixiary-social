@@ -1,0 +1,260 @@
+[
+ {
+  "line": "s01",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/064-name-cocktails-5/vo/s01.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.295,
+  "onset": 0.02,
+  "offset": 3.2,
+  "pauses": [],
+  "head_db": -99.9,
+  "tail_db": -74.3,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.9,
+  "text": "",
+  "heard": "Only bartenders can name all five of these cocktails.",
+  "t_speech": [
+   0.03,
+   3.21
+  ]
+ },
+ {
+  "line": "s02",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/064-name-cocktails-5/vo/s02.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.99,
+  "onset": 0.05,
+  "offset": 3.91,
+  "pauses": [
+   [
+    0.64,
+    0.45
+   ],
+   [
+    2.34,
+    0.36
+   ]
+  ],
+  "head_db": -74.3,
+  "tail_db": -67.0,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.4,
+  "text": "",
+  "heard": "Number one, hot coffee and whisky, under a layer of cream.",
+  "t_speech": [
+   3.56,
+   7.42
+  ]
+ },
+ {
+  "line": "s03",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/064-name-cocktails-5/vo/s03.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.83,
+  "onset": 0.05,
+  "offset": 0.76,
+  "pauses": [],
+  "head_db": -70.7,
+  "tail_db": -65.2,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.5,
+  "text": "",
+  "heard": "Irish Coffee",
+  "t_speech": [
+   10.0,
+   10.71
+  ]
+ },
+ {
+  "line": "s04",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/064-name-cocktails-5/vo/s04.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.69,
+  "onset": 0.05,
+  "offset": 3.62,
+  "pauses": [
+   [
+    0.67,
+    0.44
+   ]
+  ],
+  "head_db": -73.1,
+  "tail_db": -73.4,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.7,
+  "text": "",
+  "heard": "Number two, dark rum and ginger beer over ice.",
+  "t_speech": [
+   11.17,
+   14.74
+  ]
+ },
+ {
+  "line": "s05",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/064-name-cocktails-5/vo/s05.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.19,
+  "onset": 0.05,
+  "offset": 1.12,
+  "pauses": [],
+  "head_db": -73.1,
+  "tail_db": -66.1,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.7,
+  "text": "",
+  "heard": "A darkened stormy.",
+  "t_speech": [
+   17.3,
+   18.37
+  ]
+ },
+ {
+  "line": "s06",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/064-name-cocktails-5/vo/s06.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.39,
+  "onset": 0.07,
+  "offset": 3.32,
+  "pauses": [
+   [
+    0.73,
+    0.38
+   ]
+  ],
+  "head_db": -74.0,
+  "tail_db": -69.7,
+  "peak_dbfs": -1.51,
+  "rms_db": -18.1,
+  "text": "",
+  "heard": "Number three, vodka, coffee liqueur and cream.",
+  "t_speech": [
+   18.83,
+   22.08
+  ]
+ },
+ {
+  "line": "s07",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/064-name-cocktails-5/vo/s07.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.99,
+  "onset": 0.07,
+  "offset": 0.92,
+  "pauses": [],
+  "head_db": -73.3,
+  "tail_db": -64.5,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.2,
+  "text": "",
+  "heard": "a white Russian.",
+  "t_speech": [
+   24.64,
+   25.49
+  ]
+ },
+ {
+  "line": "s08",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/064-name-cocktails-5/vo/s08.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 5.61,
+  "onset": 0.06,
+  "offset": 5.53,
+  "pauses": [
+   [
+    1.3,
+    0.42
+   ],
+   [
+    3.88,
+    0.26
+   ]
+  ],
+  "head_db": -74.8,
+  "tail_db": -72.4,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.1,
+  "text": "",
+  "heard": "Number four is the hard one, gin, lemon, cherry liqueur and a pale violet colour.",
+  "t_speech": [
+   26.0,
+   31.47
+  ]
+ },
+ {
+  "line": "s09",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/064-name-cocktails-5/vo/s09.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.29,
+  "onset": 0.07,
+  "offset": 3.22,
+  "pauses": [
+   [
+    1.1,
+    0.47
+   ]
+  ],
+  "head_db": -71.4,
+  "tail_db": -71.3,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.2,
+  "text": "",
+  "heard": "It's an aviation. The colour comes from violet liqueur.",
+  "t_speech": [
+   34.04,
+   37.19
+  ]
+ },
+ {
+  "line": "s10",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/064-name-cocktails-5/vo/s10.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 4.04,
+  "onset": 0.07,
+  "offset": 3.96,
+  "pauses": [
+   [
+    0.78,
+    0.35
+   ]
+  ],
+  "head_db": -74.4,
+  "tail_db": -69.3,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.4,
+  "text": "",
+  "heard": "Number 5 \u2013 Rye Whiskey, Sweet Vermouth and Bitters",
+  "t_speech": [
+   37.75,
+   41.64
+  ]
+ },
+ {
+  "line": "s11",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/064-name-cocktails-5/vo/s11.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.05,
+  "onset": 0.07,
+  "offset": 0.97,
+  "pauses": [],
+  "head_db": -72.9,
+  "tail_db": -73.7,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "",
+  "heard": "Comment your answer.",
+  "t_speech": [
+   44.2,
+   45.1
+  ]
+ }
+]

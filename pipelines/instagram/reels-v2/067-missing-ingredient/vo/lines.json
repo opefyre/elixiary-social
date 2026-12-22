@@ -1,0 +1,69 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can spot what's missing from these five cocktails.",
+  "take": "el/take2",
+  "span": [
+   25.74,
+   29.91
+  ]
+ },
+ {
+  "id": "s02",
+  "text": "Number one, a Margarita: tequila, lime, and\u2026",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "Orange liqueur.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two, an Espresso Martini: vodka, espresso, and\u2026",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "Coffee liqueur.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three, a Negroni: gin, Campari, and\u2026",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "Sweet vermouth.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one, a Last Word: gin, lime, cherry liqueur, and\u2026",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "Green Chartreuse.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five, a Cosmopolitan: vodka, orange liqueur, lime, and\u2026",
+  "take": "el/take3",
+  "span": [
+   11.98,
+   17.77
+  ]
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take3",
+  "span": [
+   23.7,
+   24.75
+  ]
+ }
+]

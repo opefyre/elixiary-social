@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these winter drinks.
+[curious] Number one: red wine, served hot, with orange and cinnamon.
+[satisfied] Mulled wine.
+[curious] Number two: whiskey, hot water, honey and lemon.
+[satisfied] A Hot Toddy.
+[curious] Number three: hot coffee, whiskey and cream.
+[satisfied] Irish Coffee.
+[sly] Number four is the hard one: brandy, chocolate liqueur and cream.
+[triumphant] A Brandy Alexander.
+[curious] Number five: milk, cream, sugar, eggs and rum.
+[warm] Comment your answer.
+[warm] Cheers.

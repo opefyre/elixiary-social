@@ -1,0 +1,218 @@
+[
+ {
+  "line": "s01",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/074-where-was-it-born/vo/s01.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.302,
+  "onset": 0.06,
+  "offset": 3.22,
+  "pauses": [],
+  "head_db": -137.8,
+  "tail_db": -180.0,
+  "peak_dbfs": -3.26,
+  "rms_db": -16.5,
+  "text": "",
+  "t_speech": [
+   0.03,
+   3.19
+  ]
+ },
+ {
+  "line": "s02",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/074-where-was-it-born/vo/s02.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.05,
+  "onset": 0.06,
+  "offset": 1.94,
+  "pauses": [],
+  "head_db": -118.3,
+  "tail_db": -77.6,
+  "peak_dbfs": -3.63,
+  "rms_db": -16.5,
+  "text": "",
+  "t_speech": [
+   3.54,
+   5.42
+  ]
+ },
+ {
+  "line": "s03",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/074-where-was-it-born/vo/s03.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.81,
+  "onset": 0.07,
+  "offset": 0.69,
+  "pauses": [],
+  "head_db": -84.5,
+  "tail_db": -68.1,
+  "peak_dbfs": -1.79,
+  "rms_db": -16.5,
+  "text": "",
+  "t_speech": [
+   7.98,
+   8.6
+  ]
+ },
+ {
+  "line": "s04",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/074-where-was-it-born/vo/s04.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.6,
+  "onset": 0.07,
+  "offset": 1.48,
+  "pauses": [],
+  "head_db": -69.9,
+  "tail_db": -72.4,
+  "peak_dbfs": -4.1,
+  "rms_db": -16.5,
+  "text": "",
+  "t_speech": [
+   9.07,
+   10.48
+  ]
+ },
+ {
+  "line": "s05",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/074-where-was-it-born/vo/s05.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.6,
+  "onset": 0.07,
+  "offset": 0.43,
+  "pauses": [],
+  "head_db": -77.9,
+  "tail_db": -77.6,
+  "peak_dbfs": -3.53,
+  "rms_db": -16.5,
+  "text": "",
+  "t_speech": [
+   13.06,
+   13.42
+  ]
+ },
+ {
+  "line": "s06",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/074-where-was-it-born/vo/s06.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.57,
+  "onset": 0.06,
+  "offset": 2.47,
+  "pauses": [],
+  "head_db": -121.4,
+  "tail_db": -72.3,
+  "peak_dbfs": -2.73,
+  "rms_db": -16.6,
+  "text": "",
+  "t_speech": [
+   13.92,
+   16.33
+  ]
+ },
+ {
+  "line": "s07",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/074-where-was-it-born/vo/s07.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.57,
+  "onset": 0.07,
+  "offset": 0.5,
+  "pauses": [],
+  "head_db": -65.6,
+  "tail_db": -77.0,
+  "peak_dbfs": -3.11,
+  "rms_db": -16.6,
+  "text": "",
+  "t_speech": [
+   18.91,
+   19.34
+  ]
+ },
+ {
+  "line": "s08",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/074-where-was-it-born/vo/s08.wav",
+  "fail": [],
+  "warn": [
+   "V2 pauses [(1.25, 0.25)] (no text given to judge them)"
+  ],
+  "dur": 2.76,
+  "onset": 0.06,
+  "offset": 2.65,
+  "pauses": [
+   [
+    1.25,
+    0.25
+   ]
+  ],
+  "head_db": -72.6,
+  "tail_db": -71.4,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.6,
+  "text": "",
+  "t_speech": [
+   19.84,
+   22.43
+  ]
+ },
+ {
+  "line": "s09",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/074-where-was-it-born/vo/s09.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.17,
+  "onset": 0.06,
+  "offset": 2.07,
+  "pauses": [],
+  "head_db": -81.0,
+  "tail_db": -71.2,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.2,
+  "text": "",
+  "t_speech": [
+   25.0,
+   27.01
+  ]
+ },
+ {
+  "line": "s10",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/074-where-was-it-born/vo/s10.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.81,
+  "onset": 0.07,
+  "offset": 1.69,
+  "pauses": [],
+  "head_db": -102.1,
+  "tail_db": -71.2,
+  "peak_dbfs": -2.63,
+  "rms_db": -16.5,
+  "text": "",
+  "t_speech": [
+   27.57,
+   29.19
+  ]
+ },
+ {
+  "line": "s11",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/074-where-was-it-born/vo/s11.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.12,
+  "onset": 0.06,
+  "offset": 1.02,
+  "pauses": [],
+  "head_db": -82.8,
+  "tail_db": -83.6,
+  "peak_dbfs": -4.83,
+  "rms_db": -16.6,
+  "text": "",
+  "t_speech": [
+   31.77,
+   32.73
+  ]
+ }
+]

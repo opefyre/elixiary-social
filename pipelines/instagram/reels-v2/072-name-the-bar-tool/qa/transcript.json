@@ -1,0 +1,20 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 81,
+ "errors": 2,
+ "wer": 0.0247,
+ "max_wer": 0.06,
+ "differences": [
+  [
+   "pour",
+   "pore"
+  ],
+  [
+   "shake",
+   "shape"
+  ]
+ ],
+ "heard": "Only bartenders can name all five of these bar tools. Number one, it measures every pore. A jigger. Number two, it presses mint and fruit in the glass. A muddler. Number three, it stirs to the bottom of a tall glass. A bar spoon. Number four is the hard one. A metal disc with a spring and it holds back the ice. A Hawthorne strainer. Number five, two cups that lock together for ice and a hard shape. Comment your answer.",
+ "pass": true
+}

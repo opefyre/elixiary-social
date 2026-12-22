@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all five of these cocktails.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: a copper mug, ice and a wedge of lime.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "A Moscow Mule.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: amber, a short glass, one big ice cube and an orange peel.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "An Old Fashioned.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: hot and brown, with cream floating on top.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "An Irish Coffee.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: pale yellow, a foamy top, and drops of bitters on the foam. From Peru.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "A Pisco Sour.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: coffee-brown, a Martini glass, and three coffee beans.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

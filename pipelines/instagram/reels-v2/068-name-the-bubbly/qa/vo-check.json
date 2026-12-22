@@ -1,0 +1,252 @@
+[
+ {
+  "line": "s01",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/068-name-the-bubbly/vo/s01.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.695,
+  "onset": 0.06,
+  "offset": 3.63,
+  "pauses": [],
+  "head_db": -71.9,
+  "tail_db": -70.2,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.0,
+  "text": "",
+  "heard": "Only bartenders can name all five of these bubbly cocktails.",
+  "t_speech": [
+   0.03,
+   3.6
+  ]
+ },
+ {
+  "line": "s02",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/068-name-the-bubbly/vo/s02.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.73,
+  "onset": 0.07,
+  "offset": 2.65,
+  "pauses": [
+   [
+    0.64,
+    0.4
+   ]
+  ],
+  "head_db": -73.9,
+  "tail_db": -72.0,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.1,
+  "text": "",
+  "heard": "Number one, bubbles and orange juice.",
+  "t_speech": [
+   3.96,
+   6.54
+  ]
+ },
+ {
+  "line": "s03",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/068-name-the-bubbly/vo/s03.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.79,
+  "onset": 0.07,
+  "offset": 0.75,
+  "pauses": [],
+  "head_db": -66.3,
+  "tail_db": -56.8,
+  "peak_dbfs": -3.28,
+  "rms_db": -16.6,
+  "text": "",
+  "heard": "A mimosa",
+  "t_speech": [
+   9.1,
+   9.78
+  ]
+ },
+ {
+  "line": "s04",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/068-name-the-bubbly/vo/s04.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.43,
+  "onset": 0.06,
+  "offset": 2.35,
+  "pauses": [
+   [
+    0.65,
+    0.35
+   ]
+  ],
+  "head_db": -69.1,
+  "tail_db": -68.9,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.7,
+  "text": "",
+  "heard": "2. Prosecco and Peach",
+  "t_speech": [
+   10.23,
+   12.52
+  ]
+ },
+ {
+  "line": "s05",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/068-name-the-bubbly/vo/s05.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.79,
+  "onset": 0.06,
+  "offset": 0.73,
+  "pauses": [],
+  "head_db": -63.4,
+  "tail_db": -66.3,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "",
+  "heard": "A Bellini.",
+  "t_speech": [
+   15.08,
+   15.75
+  ]
+ },
+ {
+  "line": "s06",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/068-name-the-bubbly/vo/s06.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.37,
+  "onset": 0.07,
+  "offset": 3.29,
+  "pauses": [
+   [
+    0.65,
+    0.29
+   ]
+  ],
+  "head_db": -73.7,
+  "tail_db": -67.0,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.1,
+  "text": "",
+  "heard": "3. Champagne, Gin, Lemon and Sugar",
+  "t_speech": [
+   16.2,
+   19.42
+  ]
+ },
+ {
+  "line": "s07",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/068-name-the-bubbly/vo/s07.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.59,
+  "onset": 0.06,
+  "offset": 1.52,
+  "pauses": [],
+  "head_db": -64.4,
+  "tail_db": -64.8,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.8,
+  "text": "",
+  "heard": "A French 75.",
+  "t_speech": [
+   21.98,
+   23.44
+  ]
+ },
+ {
+  "line": "s08",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/068-name-the-bubbly/vo/s08.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.31,
+  "onset": 0.06,
+  "offset": 3.1,
+  "pauses": [
+   [
+    1.27,
+    0.34
+   ]
+  ],
+  "head_db": -72.5,
+  "tail_db": -57.7,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.9,
+  "text": "",
+  "heard": "Number four is the hard one, Champagne and Absinthe.",
+  "t_speech": [
+   23.94,
+   26.98
+  ]
+ },
+ {
+  "line": "s09",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/068-name-the-bubbly/vo/s09.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.75,
+  "onset": 0.06,
+  "offset": 3.68,
+  "pauses": [
+   [
+    1.49,
+    0.59
+   ]
+  ],
+  "head_db": -70.8,
+  "tail_db": -69.2,
+  "peak_dbfs": -1.51,
+  "rms_db": -18.2,
+  "text": "",
+  "heard": "Death in the Afternoon. Ernest Hemingway invented it.",
+  "t_speech": [
+   29.72,
+   33.34
+  ]
+ },
+ {
+  "line": "s10",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/068-name-the-bubbly/vo/s10.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.38,
+  "onset": 0.06,
+  "offset": 3.31,
+  "pauses": [
+   [
+    0.78,
+    0.27
+   ]
+  ],
+  "head_db": -93.0,
+  "tail_db": -66.7,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.0,
+  "text": "",
+  "heard": "Number five, champagne and blackcurrant liqueur",
+  "t_speech": [
+   33.9,
+   37.15
+  ]
+ },
+ {
+  "line": "s11",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/068-name-the-bubbly/vo/s11.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.05,
+  "onset": 0.07,
+  "offset": 0.97,
+  "pauses": [],
+  "head_db": -72.9,
+  "tail_db": -73.7,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "",
+  "heard": "Comment your answer.",
+  "t_speech": [
+   39.73,
+   40.63
+  ]
+ }
+]

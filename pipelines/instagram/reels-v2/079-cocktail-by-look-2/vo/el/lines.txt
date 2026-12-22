@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: a copper mug, ice and a wedge of lime.
+[satisfied] A Moscow Mule.
+[curious] Number two: amber, a short glass, one big ice cube and an orange peel.
+[satisfied] An Old Fashioned.
+[curious] Number three: hot and brown, with cream floating on top.
+[satisfied] An Irish Coffee.
+[sly] Number four is the hard one: pale yellow, a foamy top, and drops of bitters on the foam. From Peru.
+[triumphant] A Pisco Sour.
+[curious] Number five: coffee-brown, a Martini glass, and three coffee beans.
+[warm] Comment your answer.
+[warm] Cheers.

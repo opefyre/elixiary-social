@@ -1,0 +1,24 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 80,
+ "errors": 3,
+ "wer": 0.0375,
+ "max_wer": 0.06,
+ "differences": [
+  [
+   "whiskey",
+   "whisky"
+  ],
+  [
+   "n",
+   "and"
+  ],
+  [
+   "whiskey",
+   "whisky"
+  ]
+ ],
+ "heard": "Only bartenders can name all five of these cocktails. Number one, hot coffee and whisky under a layer of cream. Irish coffee. Number two, dark rum and ginger beer over ice. A dark and stormy. Number three, vodka, coffee liqueur and cream. A white Russian. Number four is the hard one. Gin, lemon, cherry liqueur and a pale violet colour. It's an aviation. The colour comes from violet liqueur. Number five, rye whisky, sweet vermouth and bitters. Comment your answer.",
+ "pass": true
+}

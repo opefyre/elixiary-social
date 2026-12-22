@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these spirits.
+[curious] Number one: made from grain or potatoes, with almost no taste on purpose.
+[satisfied] Vodka.
+[curious] Number two: a grain spirit that must taste of juniper.
+[satisfied] Gin.
+[curious] Number three: made mostly from corn, aged in new charred oak, in the USA.
+[satisfied] Bourbon.
+[sly] Number four is the hard one: made from agave that's roasted in pits in the ground, so it tastes smoky.
+[triumphant] Mezcal.
+[curious] Number five: made from barley, in Ireland, often distilled three times.
+[warm] Comment your answer.
+[warm] Cheers.

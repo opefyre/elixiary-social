@@ -1,0 +1,11 @@
+{
+ "audio": "070-what-do-they-drink/out/final.mp4",
+ "model": "medium.en",
+ "ref_words": 67,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "Only bartenders know what all five of these characters drink. Number one, the dude in The Big Lebowski. A white Russian. Number two, Carrie in Sex and the City. A cosmopolitan. Number three, Don Draper in Mad Men. An old-fashioned. Number four is the hard one, Beth in The Queen's Gambit. A Gibson. It's a martini with an onion. Number five, James Bond. Comment your answer.",
+ "pass": true
+}

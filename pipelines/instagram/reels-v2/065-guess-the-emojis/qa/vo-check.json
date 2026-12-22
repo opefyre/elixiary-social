@@ -1,0 +1,227 @@
+[
+ {
+  "line": "s01",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/065-guess-the-emojis/vo/s01.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.645,
+  "onset": 0.06,
+  "offset": 3.55,
+  "pauses": [],
+  "head_db": -74.3,
+  "tail_db": -74.0,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.9,
+  "text": "",
+  "heard": "Only bartenders can guess all five cocktails from the emojis.",
+  "t_speech": [
+   0.03,
+   3.52
+  ]
+ },
+ {
+  "line": "s02",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/065-guess-the-emojis/vo/s02.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.77,
+  "onset": 0.07,
+  "offset": 0.7,
+  "pauses": [],
+  "head_db": -72.5,
+  "tail_db": -63.2,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.0,
+  "text": "",
+  "heard": "Number 1",
+  "t_speech": [
+   3.87,
+   4.5
+  ]
+ },
+ {
+  "line": "s03",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/065-guess-the-emojis/vo/s03.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.91,
+  "onset": 0.06,
+  "offset": 0.84,
+  "pauses": [],
+  "head_db": -71.7,
+  "tail_db": -63.1,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.6,
+  "text": "",
+  "heard": "Pina Colada",
+  "t_speech": [
+   7.06,
+   7.84
+  ]
+ },
+ {
+  "line": "s04",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/065-guess-the-emojis/vo/s04.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.77,
+  "onset": 0.05,
+  "offset": 0.69,
+  "pauses": [],
+  "head_db": -76.8,
+  "tail_db": -70.8,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.5,
+  "text": "",
+  "heard": "Number 2",
+  "t_speech": [
+   8.29,
+   8.93
+  ]
+ },
+ {
+  "line": "s05",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/065-guess-the-emojis/vo/s05.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.99,
+  "onset": 0.06,
+  "offset": 0.92,
+  "pauses": [],
+  "head_db": -69.7,
+  "tail_db": -68.5,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.5,
+  "text": "",
+  "heard": "A screwdriver.",
+  "t_speech": [
+   11.49,
+   12.35
+  ]
+ },
+ {
+  "line": "s06",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/065-guess-the-emojis/vo/s06.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.83,
+  "onset": 0.06,
+  "offset": 0.76,
+  "pauses": [],
+  "head_db": -73.8,
+  "tail_db": -68.4,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "",
+  "heard": "Number 3",
+  "t_speech": [
+   12.82,
+   13.52
+  ]
+ },
+ {
+  "line": "s07",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/065-guess-the-emojis/vo/s07.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.31,
+  "onset": 0.05,
+  "offset": 1.25,
+  "pauses": [],
+  "head_db": -66.8,
+  "tail_db": -68.4,
+  "peak_dbfs": -2.06,
+  "rms_db": -16.6,
+  "text": "",
+  "heard": "Tequila Sunrise",
+  "t_speech": [
+   16.08,
+   17.28
+  ]
+ },
+ {
+  "line": "s08",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/065-guess-the-emojis/vo/s08.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.79,
+  "onset": 0.07,
+  "offset": 1.72,
+  "pauses": [],
+  "head_db": -62.2,
+  "tail_db": -69.1,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.2,
+  "text": "",
+  "heard": "Number four is the hard one.",
+  "t_speech": [
+   17.78,
+   19.43
+  ]
+ },
+ {
+  "line": "s09",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/065-guess-the-emojis/vo/s09.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 2.49,
+  "onset": 0.06,
+  "offset": 2.41,
+  "pauses": [
+   [
+    0.9,
+    0.38
+   ]
+  ],
+  "head_db": -57.0,
+  "tail_db": -73.6,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.1,
+  "text": "",
+  "heard": "A grasshopper, mint and chocolate.",
+  "t_speech": [
+   22.0,
+   24.35
+  ]
+ },
+ {
+  "line": "s10",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/065-guess-the-emojis/vo/s10.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.81,
+  "onset": 0.07,
+  "offset": 0.76,
+  "pauses": [],
+  "head_db": -70.7,
+  "tail_db": -59.2,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.7,
+  "text": "",
+  "heard": "Number 5",
+  "t_speech": [
+   24.9,
+   25.59
+  ]
+ },
+ {
+  "line": "s11",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/065-guess-the-emojis/vo/s11.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.05,
+  "onset": 0.07,
+  "offset": 0.97,
+  "pauses": [],
+  "head_db": -72.9,
+  "tail_db": -73.7,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "",
+  "heard": "Comment your answer.",
+  "t_speech": [
+   28.17,
+   29.07
+  ]
+ }
+]

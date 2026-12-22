@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all five of these spirits.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: made from grain or potatoes, with almost no taste on purpose.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "Vodka.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: a grain spirit that must taste of juniper.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "Gin.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: made mostly from corn, aged in new charred oak, in the USA.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "Bourbon.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: made from agave that's roasted in pits in the ground, so it tastes smoky.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "Mezcal.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: made from barley, in Ireland, often distilled three times.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

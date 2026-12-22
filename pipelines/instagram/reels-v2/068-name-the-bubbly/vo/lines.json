@@ -1,0 +1,69 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all five of these bubbly cocktails.",
+  "take": "el/take2",
+  "span": [
+   37.54,
+   41.69
+  ]
+ },
+ {
+  "id": "s02",
+  "text": "Number one: bubbles and orange juice.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "A Mimosa.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: prosecco and peach.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "A Bellini.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: champagne, gin, lemon and sugar.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "A French 75.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: champagne and absinthe.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "Death in the Afternoon. Ernest Hemingway invented it.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: champagne and blackcurrant liqueur.",
+  "take": "el/take3",
+  "span": [
+   19.42,
+   22.8
+  ]
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take3",
+  "span": [
+   23.7,
+   24.75
+  ]
+ }
+]

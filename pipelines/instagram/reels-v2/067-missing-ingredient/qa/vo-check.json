@@ -1,0 +1,279 @@
+[
+ {
+  "line": "s01",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/067-missing-ingredient/vo/s01.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 3.742,
+  "onset": 0.06,
+  "offset": 3.65,
+  "pauses": [],
+  "head_db": -69.9,
+  "tail_db": -73.6,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.1,
+  "text": "",
+  "heard": "Only bartenders can spot what's missing from these five cocktails.",
+  "t_speech": [
+   0.03,
+   3.62
+  ]
+ },
+ {
+  "line": "s02",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/067-missing-ingredient/vo/s02.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 4.23,
+  "onset": 0.06,
+  "offset": 4.15,
+  "pauses": [
+   [
+    0.59,
+    0.37
+   ],
+   [
+    1.78,
+    0.51
+   ]
+  ],
+  "head_db": -66.3,
+  "tail_db": -72.2,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.1,
+  "text": "",
+  "heard": "Number one, a margarita, tequila, lime and...",
+  "t_speech": [
+   3.97,
+   8.06
+  ]
+ },
+ {
+  "line": "s03",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/067-missing-ingredient/vo/s03.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.13,
+  "onset": 0.06,
+  "offset": 1.08,
+  "pauses": [],
+  "head_db": -63.4,
+  "tail_db": -64.9,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "",
+  "heard": "Orange liqueur",
+  "t_speech": [
+   10.63,
+   11.65
+  ]
+ },
+ {
+  "line": "s04",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/067-missing-ingredient/vo/s04.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 5.05,
+  "onset": 0.06,
+  "offset": 4.98,
+  "pauses": [
+   [
+    2.2,
+    0.49
+   ]
+  ],
+  "head_db": -70.3,
+  "tail_db": -69.8,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.5,
+  "text": "",
+  "heard": "Number two, an espresso martini. Vodka, espresso and...",
+  "t_speech": [
+   12.11,
+   17.03
+  ]
+ },
+ {
+  "line": "s05",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/067-missing-ingredient/vo/s05.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 0.97,
+  "onset": 0.05,
+  "offset": 0.92,
+  "pauses": [],
+  "head_db": -68.2,
+  "tail_db": -62.7,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.7,
+  "text": "",
+  "heard": "Coffee liqueur",
+  "t_speech": [
+   19.59,
+   20.46
+  ]
+ },
+ {
+  "line": "s06",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/067-missing-ingredient/vo/s06.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 4.01,
+  "onset": 0.05,
+  "offset": 3.92,
+  "pauses": [
+   [
+    1.51,
+    0.46
+   ]
+  ],
+  "head_db": -75.9,
+  "tail_db": -72.7,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.3,
+  "text": "",
+  "heard": "Number 3, a Negroni, Gin, Campari and\u2026",
+  "t_speech": [
+   20.92,
+   24.79
+  ]
+ },
+ {
+  "line": "s07",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/067-missing-ingredient/vo/s07.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.11,
+  "onset": 0.06,
+  "offset": 1.08,
+  "pauses": [],
+  "head_db": -66.0,
+  "tail_db": -48.8,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "",
+  "heard": "Sweet Vermouth",
+  "t_speech": [
+   27.35,
+   28.37
+  ]
+ },
+ {
+  "line": "s08",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/067-missing-ingredient/vo/s08.wav",
+  "fail": [],
+  "warn": [
+   "V2 long pause 0.98s after 'word,'"
+  ],
+  "dur": 6.73,
+  "onset": 0.07,
+  "offset": 6.65,
+  "pauses": [
+   [
+    1.42,
+    0.5
+   ],
+   [
+    2.92,
+    0.69
+   ],
+   [
+    4.0,
+    0.29
+   ],
+   [
+    4.83,
+    0.27
+   ]
+  ],
+  "head_db": -70.8,
+  "tail_db": -71.0,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.6,
+  "text": "",
+  "heard": "Number four is the hard one, a last word, gin, lime, cherry liqueur and",
+  "t_speech": [
+   28.88,
+   35.46
+  ]
+ },
+ {
+  "line": "s09",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/067-missing-ingredient/vo/s09.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.39,
+  "onset": 0.05,
+  "offset": 1.32,
+  "pauses": [],
+  "head_db": -68.6,
+  "tail_db": -68.8,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.6,
+  "text": "",
+  "heard": "Green Chartres",
+  "t_speech": [
+   38.03,
+   39.3
+  ]
+ },
+ {
+  "line": "s10",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/067-missing-ingredient/vo/s10.wav",
+  "fail": [],
+  "warn": [
+   "V2 long pause 0.90s after 'cosmopolitan.'"
+  ],
+  "dur": 5.79,
+  "onset": 0.06,
+  "offset": 5.7,
+  "pauses": [
+   [
+    0.76,
+    0.26
+   ],
+   [
+    1.99,
+    0.61
+   ],
+   [
+    3.11,
+    0.25
+   ],
+   [
+    4.32,
+    0.3
+   ]
+  ],
+  "head_db": -71.7,
+  "tail_db": -75.1,
+  "peak_dbfs": -1.51,
+  "rms_db": -17.4,
+  "text": "",
+  "heard": "Number five, a cosmopolitan. Vodka, orange liqueur, lime and...",
+  "t_speech": [
+   39.85,
+   45.49
+  ]
+ },
+ {
+  "line": "s11",
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/067-missing-ingredient/vo/s11.wav",
+  "fail": [],
+  "warn": [],
+  "dur": 1.05,
+  "onset": 0.07,
+  "offset": 0.97,
+  "pauses": [],
+  "head_db": -72.9,
+  "tail_db": -73.7,
+  "peak_dbfs": -1.51,
+  "rms_db": -16.8,
+  "text": "",
+  "heard": "Comment your answer.",
+  "t_speech": [
+   48.05,
+   48.95
+  ]
+ }
+]

@@ -1,0 +1,16 @@
+{
+ "audio": "out/final.mp4",
+ "model": "small.en",
+ "ref_words": 76,
+ "errors": 1,
+ "wer": 0.0132,
+ "max_wer": 0.06,
+ "differences": [
+  [
+   "n",
+   "and"
+  ]
+ ],
+ "heard": "Only bartenders can name all five of these cocktail swaps. Number one, a screwdriver with champagne instead of vodka. A mimosa. Number two, a Bloody Mary with tequila instead of vodka. A Bloody Maria. Number three, a Moscow mule with dark rum instead of vodka. A dark and stormy. Number four is the hard one. A Negroni with bourbon instead of gin. A Boulevardier. Number five, a mimosa with peach instead of orange. Comment your answer.",
+ "pass": true
+}

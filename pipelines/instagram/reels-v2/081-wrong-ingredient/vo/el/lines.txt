@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Mojito: rum, lime, mint, sugar and gin.
+[satisfied] Gin.
+[curious] Number two, a Margarita: tequila, lime, orange liqueur and cranberry juice.
+[satisfied] Cranberry juice.
+[curious] Number three, a Negroni: gin, Campari, sweet vermouth and tonic water.
+[satisfied] Tonic water.
+[sly] Number four is the hard one, an Old Fashioned: whiskey, sugar, bitters and sweet vermouth.
+[triumphant] Sweet vermouth. That makes it closer to a Manhattan.
+[curious] Number five, an Espresso Martini: vodka, espresso, coffee liqueur and cream.
+[warm] Comment your answer.
+[warm] Cheers.
