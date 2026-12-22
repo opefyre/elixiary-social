@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders know if all five of these are shaken or stirred.
+[curious] Number one: a Whiskey Sour.
+[satisfied] Shaken.
+[curious] Number two: a Boulevardier.
+[satisfied] Stirred.
+[curious] Number three: a Margarita.
+[satisfied] Shaken.
+[sly] Number four is the hard one: a Sazerac.
+[triumphant] Stirred.
+[curious] Number five: a Mai Tai.
+[warm] Comment your answer.
+[warm] Cheers.

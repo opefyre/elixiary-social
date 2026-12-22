@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can spot the wrong ingredient in all five.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one, a Paloma: tequila, grapefruit soda, lime and milk.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "Milk.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two, a White Russian: vodka, coffee liqueur, cream and lime.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "Lime.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three, a Margarita: tequila, lime, orange liqueur and gin.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "Gin.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one, a Bellini: prosecco, peach pur\u00e9e and orange juice.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "Orange juice. That's closer to a Mimosa.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five, a Whiskey Sour: whiskey, lemon, sugar, egg white and cola.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

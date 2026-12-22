@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all five of these cocktails.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: whiskey, lemon, sugar and egg white.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "A Whiskey Sour.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: tequila, lime and grapefruit soda.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "A Paloma.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: gin, Campari and sweet vermouth.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "A Negroni.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: brandy, cr\u00e8me de cacao, cream and nutmeg.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "A Brandy Alexander.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: Champagne and orange juice.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

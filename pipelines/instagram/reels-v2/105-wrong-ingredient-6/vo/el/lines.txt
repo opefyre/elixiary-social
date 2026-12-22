@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Paloma: tequila, grapefruit soda, lime and milk.
+[satisfied] Milk.
+[curious] Number two, a White Russian: vodka, coffee liqueur, cream and lime.
+[satisfied] Lime.
+[curious] Number three, a Margarita: tequila, lime, orange liqueur and gin.
+[satisfied] Gin.
+[sly] Number four is the hard one, a Bellini: prosecco, peach purée and orange juice.
+[triumphant] Orange juice. That's closer to a Mimosa.
+[curious] Number five, a Whiskey Sour: whiskey, lemon, sugar, egg white and cola.
+[warm] Comment your answer.
+[warm] Cheers.

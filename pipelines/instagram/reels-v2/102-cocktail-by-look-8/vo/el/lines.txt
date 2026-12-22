@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: creamy white, with a pineapple wedge on the rim.
+[satisfied] A Piña Colada.
+[curious] Number two: deep amber, in a coupe, with a cherry.
+[satisfied] A Manhattan.
+[curious] Number three: tall and fizzy, with a lemon wheel and a cherry.
+[satisfied] A Tom Collins.
+[sly] Number four is the hard one: tall and orange, with a golden liqueur floated on top.
+[triumphant] A Harvey Wallbanger.
+[curious] Number five: an amber rum drink over crushed ice, with a big sprig of mint.
+[warm] Comment your answer.
+[warm] Cheers.

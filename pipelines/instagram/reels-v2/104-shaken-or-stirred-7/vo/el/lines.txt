@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders know if all five of these are shaken or stirred.
+[curious] Number one: a Pisco Sour.
+[satisfied] Shaken.
+[curious] Number two: an Old Fashioned.
+[satisfied] Stirred.
+[curious] Number three: a Daiquiri.
+[satisfied] Shaken.
+[sly] Number four is the hard one: a classic vodka Martini.
+[triumphant] Stirred. Like the gin one.
+[curious] Number five: a Cosmopolitan.
+[warm] Comment your answer.
+[warm] Cheers.

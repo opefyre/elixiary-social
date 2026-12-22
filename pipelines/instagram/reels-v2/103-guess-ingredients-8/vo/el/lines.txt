@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: whiskey, lemon, sugar and egg white.
+[satisfied] A Whiskey Sour.
+[curious] Number two: tequila, lime and grapefruit soda.
+[satisfied] A Paloma.
+[curious] Number three: gin, Campari and sweet vermouth.
+[satisfied] A Negroni.
+[sly] Number four is the hard one: brandy, crème de cacao, cream and nutmeg.
+[triumphant] A Brandy Alexander.
+[curious] Number five: Champagne and orange juice.
+[warm] Comment your answer.
+[warm] Cheers.

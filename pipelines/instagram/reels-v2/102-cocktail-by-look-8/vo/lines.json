@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all five of these cocktails.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: creamy white, with a pineapple wedge on the rim.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "A Pi\u00f1a Colada.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: deep amber, in a coupe, with a cherry.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "A Manhattan.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: tall and fizzy, with a lemon wheel and a cherry.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "A Tom Collins.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: tall and orange, with a golden liqueur floated on top.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "A Harvey Wallbanger.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: an amber rum drink over crushed ice, with a big sprig of mint.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

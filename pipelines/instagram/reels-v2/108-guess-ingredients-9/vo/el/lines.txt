@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: Irish whiskey, hot coffee, sugar and cream.
+[satisfied] An Irish Coffee.
+[curious] Number two: vodka and orange juice.
+[satisfied] A Screwdriver.
+[curious] Number three: dark rum, ginger beer and lime.
+[satisfied] A Dark 'n' Stormy.
+[sly] Number four is the hard one: rum, lime, orange curaçao and almond syrup.
+[triumphant] A Mai Tai.
+[curious] Number five: gin, tonic water and lime.
+[warm] Comment your answer.
+[warm] Cheers.

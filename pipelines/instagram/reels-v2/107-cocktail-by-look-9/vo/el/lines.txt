@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: pale gold and fizzy, in a Champagne flute, with a lemon twist.
+[satisfied] A French 75.
+[curious] Number two: thick and creamy, with nutmeg on top.
+[satisfied] Eggnog.
+[curious] Number three: a short glass, crushed ice and chunks of lime.
+[satisfied] A Caipirinha.
+[sly] Number four is the hard one: pale green, in a coupe, with a cherry.
+[triumphant] A Last Word.
+[curious] Number five: pale green, salt on the rim, a wedge of lime.
+[warm] Comment your answer.
+[warm] Cheers.

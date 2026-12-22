@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Gin and Tonic: gin, tonic water, lime and coffee.
+[satisfied] Coffee.
+[curious] Number two, a Cuba Libre: rum, cola, lime and orange juice.
+[satisfied] Orange juice.
+[curious] Number three, a Bloody Mary: vodka, tomato juice, celery and cream.
+[satisfied] Cream.
+[sly] Number four is the hard one, an Americano: Campari, sweet vermouth, soda and gin.
+[triumphant] Gin. With gin instead of soda, it's a Negroni.
+[curious] Number five, a Moscow Mule: vodka, ginger beer, lime and Campari.
+[warm] Comment your answer.
+[warm] Cheers.
