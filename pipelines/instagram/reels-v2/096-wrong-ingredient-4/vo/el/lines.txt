@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Bloody Mary: vodka, tomato juice, celery and chocolate.
+[satisfied] Chocolate.
+[curious] Number two, a Margarita: tequila, lime, orange liqueur and cola.
+[satisfied] Cola.
+[curious] Number three, an Espresso Martini: vodka, espresso, coffee liqueur and orange juice.
+[satisfied] Orange juice.
+[sly] Number four is the hard one, a Negroni: gin, Campari, sweet vermouth and dry vermouth.
+[triumphant] Dry vermouth.
+[curious] Number five, a Piña Colada: rum, pineapple juice, coconut cream and Campari.
+[warm] Comment your answer.
+[warm] Cheers.

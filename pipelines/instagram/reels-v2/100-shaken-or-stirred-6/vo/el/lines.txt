@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders know if all five of these are shaken or stirred.
+[curious] Number one: an Espresso Martini.
+[satisfied] Shaken.
+[curious] Number two: a Manhattan.
+[satisfied] Stirred.
+[curious] Number three: a Pisco Sour.
+[satisfied] Shaken.
+[sly] Number four is the hard one: a Last Word: gin, lime, green Chartreuse and maraschino.
+[triumphant] Shaken.
+[curious] Number five: a Negroni.
+[warm] Comment your answer.
+[warm] Cheers.

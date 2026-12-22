@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these spirits.
+[curious] Number one: made from blue agave, in Mexico.
+[satisfied] Tequila.
+[curious] Number two: made from malted barley, in Scotland.
+[satisfied] Scotch whisky.
+[curious] Number three: made from molasses, from sugar cane.
+[satisfied] Rum.
+[sly] Number four is the hard one: made from grapes, in Peru and Chile.
+[triumphant] Pisco.
+[curious] Number five: made from grain or potatoes, with almost no taste on purpose.
+[warm] Comment your answer.
+[warm] Cheers.

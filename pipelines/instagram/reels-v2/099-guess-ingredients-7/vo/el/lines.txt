@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: tequila, orange juice and grenadine.
+[satisfied] A Tequila Sunrise.
+[curious] Number two: prosecco and peach purée.
+[satisfied] A Bellini.
+[curious] Number three: gin and dry vermouth, with an olive.
+[satisfied] A Martini.
+[sly] Number four is the hard one: gin, lemon, raspberry syrup and egg white.
+[triumphant] A Clover Club.
+[curious] Number five: rum, lime, mint, sugar and soda.
+[warm] Comment your answer.
+[warm] Cheers.

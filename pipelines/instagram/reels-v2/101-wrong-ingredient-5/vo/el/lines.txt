@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, an Old Fashioned: whiskey, sugar, bitters and cola.
+[satisfied] Cola.
+[curious] Number two, a Cosmopolitan: vodka, cranberry juice, orange liqueur, lime and gin.
+[satisfied] Gin.
+[curious] Number three, an Aperol Spritz: Aperol, prosecco, soda and orange juice.
+[satisfied] Orange juice.
+[sly] Number four is the hard one, a Caipirinha: cachaça, lime, sugar and mint.
+[triumphant] Mint.
+[curious] Number five, a Mojito: rum, mint, lime, sugar, soda and tomato juice.
+[warm] Comment your answer.
+[warm] Cheers.

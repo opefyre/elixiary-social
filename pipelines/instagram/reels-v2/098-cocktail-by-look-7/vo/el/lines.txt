@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: bright orange, in a big wine glass, with bubbles and an orange slice.
+[satisfied] An Aperol Spritz.
+[curious] Number two: creamy white, a short glass, over ice.
+[satisfied] A White Russian.
+[curious] Number three: peach-coloured, in a Champagne flute.
+[satisfied] A Bellini.
+[sly] Number four is the hard one: creamy and pale brown, in a coupe, with nutmeg on top.
+[triumphant] A Brandy Alexander.
+[curious] Number five: orange fading into red, like a sunrise.
+[warm] Comment your answer.
+[warm] Cheers.

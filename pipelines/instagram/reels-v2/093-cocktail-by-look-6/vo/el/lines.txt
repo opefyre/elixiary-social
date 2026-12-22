@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: orange, in a Champagne flute, with bubbles.
+[satisfied] A Mimosa.
+[curious] Number two: dark rum floating on ginger beer, in a tall glass, with lime.
+[satisfied] A Dark 'n' Stormy.
+[curious] Number three: hot, in a mug, with a lemon slice and a cinnamon stick.
+[satisfied] A Hot Toddy.
+[sly] Number four is the hard one: pale pink, in a Champagne flute, made with blackcurrant liqueur.
+[triumphant] A Kir Royale.
+[curious] Number five: pink grapefruit, a tall glass, salt on the rim.
+[warm] Comment your answer.
+[warm] Cheers.

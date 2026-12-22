@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all five of these cocktails.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: cacha\u00e7a, lime and sugar.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "A Caipirinha.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: Campari, sweet vermouth and soda.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "An Americano.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: vodka, coffee liqueur and cream.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "A White Russian.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: gin, lime, green Chartreuse and maraschino liqueur.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "A Last Word.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: bourbon, sugar, bitters and an orange peel.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

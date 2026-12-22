@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all five of these spirits.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: made from blue agave, in Mexico.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "Tequila.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: made from malted barley, in Scotland.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "Scotch whisky.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: made from molasses, from sugar cane.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "Rum.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: made from grapes, in Peru and Chile.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "Pisco.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: made from grain or potatoes, with almost no taste on purpose.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

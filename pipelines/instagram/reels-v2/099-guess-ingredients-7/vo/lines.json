@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all five of these cocktails.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: tequila, orange juice and grenadine.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "A Tequila Sunrise.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: prosecco and peach pur\u00e9e.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "A Bellini.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: gin and dry vermouth, with an olive.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "A Martini.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: gin, lemon, raspberry syrup and egg white.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "A Clover Club.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: rum, lime, mint, sugar and soda.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

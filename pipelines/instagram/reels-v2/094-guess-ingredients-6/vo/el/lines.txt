@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: cachaça, lime and sugar.
+[satisfied] A Caipirinha.
+[curious] Number two: Campari, sweet vermouth and soda.
+[satisfied] An Americano.
+[curious] Number three: vodka, coffee liqueur and cream.
+[satisfied] A White Russian.
+[sly] Number four is the hard one: gin, lime, green Chartreuse and maraschino liqueur.
+[triumphant] A Last Word.
+[curious] Number five: bourbon, sugar, bitters and an orange peel.
+[warm] Comment your answer.
+[warm] Cheers.
