@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can spot the wrong ingredient in all five.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one, a Moscow Mule: vodka, ginger beer, lime and orange juice.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "Orange juice.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two, a Pi\u00f1a Colada: rum, pineapple juice, coconut cream and coffee.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "Coffee.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three, an Aperol Spritz: Aperol, prosecco, soda and gin.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "Gin.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one, a Daiquiri: rum, lime, sugar and mint.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "Mint. That makes it closer to a Mojito.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five, a Cosmopolitan: vodka, cranberry juice, orange liqueur, lime and tomato juice.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

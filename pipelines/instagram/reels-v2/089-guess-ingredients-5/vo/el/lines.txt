@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: vodka, tomato juice, spices and a celery stick.
+[satisfied] A Bloody Mary.
+[curious] Number two: rum, pineapple juice and coconut cream.
+[satisfied] A Piña Colada.
+[curious] Number three: gin, lemon, sugar and soda.
+[satisfied] A Tom Collins.
+[sly] Number four is the hard one: rye whiskey, sugar, Peychaud's bitters, in a glass rinsed with absinthe.
+[triumphant] A Sazerac.
+[curious] Number five: Irish whiskey, hot coffee, sugar and cream on top.
+[warm] Comment your answer.
+[warm] Cheers.

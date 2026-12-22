@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders know if all five of these are shaken or stirred.
+[curious] Number one: a Daiquiri.
+[satisfied] Shaken.
+[curious] Number two: a Negroni.
+[satisfied] Stirred.
+[curious] Number three: a Cosmopolitan.
+[satisfied] Shaken.
+[sly] Number four is the hard one: a Whiskey Sour with egg white.
+[triumphant] Shaken. Twice: first without ice, then with ice.
+[curious] Number five: a Manhattan.
+[warm] Comment your answer.
+[warm] Cheers.

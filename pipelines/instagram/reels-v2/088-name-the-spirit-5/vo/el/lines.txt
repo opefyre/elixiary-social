@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these spirits.
+[curious] Number one: made from grain or potatoes, the base of a Moscow Mule.
+[satisfied] Vodka.
+[curious] Number two: made from grain and flavoured with juniper berries.
+[satisfied] Gin.
+[curious] Number three: made from barley, in Ireland.
+[satisfied] Irish whiskey.
+[sly] Number four is the hard one: made from apples, in Normandy, France.
+[triumphant] Calvados.
+[curious] Number five: made from sugar cane, the base of a Mojito.
+[warm] Comment your answer.
+[warm] Cheers.

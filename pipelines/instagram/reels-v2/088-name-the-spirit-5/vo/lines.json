@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all five of these spirits.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: made from grain or potatoes, the base of a Moscow Mule.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "Vodka.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: made from grain and flavoured with juniper berries.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "Gin.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: made from barley, in Ireland.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "Irish whiskey.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: made from apples, in Normandy, France.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "Calvados.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: made from sugar cane, the base of a Mojito.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

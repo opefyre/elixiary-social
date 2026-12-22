@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: tall, crushed ice, fresh mint and lime.
+[satisfied] A Mojito.
+[curious] Number two: pink, in a Martini glass, with a twist of orange.
+[satisfied] A Cosmopolitan.
+[curious] Number three: deep red, a short glass, one big ice cube and an orange slice.
+[satisfied] A Negroni.
+[sly] Number four is the hard one: pale violet, in a coupe, with a cherry at the bottom.
+[triumphant] An Aviation.
+[curious] Number five: pale yellow, a short glass, a foamy top and a cherry.
+[warm] Comment your answer.
+[warm] Cheers.

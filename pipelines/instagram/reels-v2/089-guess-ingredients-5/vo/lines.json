@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all five of these cocktails.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: vodka, tomato juice, spices and a celery stick.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "A Bloody Mary.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: rum, pineapple juice and coconut cream.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "A Pi\u00f1a Colada.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: gin, lemon, sugar and soda.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "A Tom Collins.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: rye whiskey, sugar, Peychaud's bitters, in a glass rinsed with absinthe.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "A Sazerac.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: Irish whiskey, hot coffee, sugar and cream on top.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

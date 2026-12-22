@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Moscow Mule: vodka, ginger beer, lime and orange juice.
+[satisfied] Orange juice.
+[curious] Number two, a Piña Colada: rum, pineapple juice, coconut cream and coffee.
+[satisfied] Coffee.
+[curious] Number three, an Aperol Spritz: Aperol, prosecco, soda and gin.
+[satisfied] Gin.
+[sly] Number four is the hard one, a Daiquiri: rum, lime, sugar and mint.
+[triumphant] Mint. That makes it closer to a Mojito.
+[curious] Number five, a Cosmopolitan: vodka, cranberry juice, orange liqueur, lime and tomato juice.
+[warm] Comment your answer.
+[warm] Cheers.

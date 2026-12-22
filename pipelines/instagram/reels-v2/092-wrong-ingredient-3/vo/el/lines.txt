@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Cuba Libre: rum, cola, lime and milk.
+[satisfied] Milk.
+[curious] Number two, a Mojito: rum, mint, lime, sugar, soda and Campari.
+[satisfied] Campari.
+[curious] Number three, a Paloma: tequila, grapefruit soda, lime and tonic water.
+[satisfied] Tonic water.
+[sly] Number four is the hard one, a Mint Julep: bourbon, mint, sugar, crushed ice and lime.
+[triumphant] Lime. A Julep has no citrus.
+[curious] Number five, a Daiquiri: rum, lime, sugar and cream.
+[warm] Comment your answer.
+[warm] Cheers.

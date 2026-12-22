@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all five of these cocktails.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: frozen and pink, with a straw.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "A Strawberry Daiquiri.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: clear, in a Martini glass, with a green olive.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "A Martini.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: dark and fizzy, in a tall glass, with a wedge of lime.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "A Cuba Libre.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: bright mint green and creamy, in a coupe.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "A Grasshopper.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: a copper mug, ice and a wedge of lime.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]
