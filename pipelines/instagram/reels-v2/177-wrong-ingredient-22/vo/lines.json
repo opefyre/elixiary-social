@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can spot the wrong ingredient in all five.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one, a Mojito: rum, mint, lime and milk.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "Milk.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two, an Old Fashioned: whiskey, sugar, bitters and ketchup.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "Ketchup.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three, a Margarita: tequila, lime, orange liqueur and coffee.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "Coffee.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one, a Daiquiri: rum, lime, sugar and soda water.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "Soda water. A Daiquiri has no soda.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five, an Espresso Martini: vodka, coffee liqueur, espresso and tomato juice.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

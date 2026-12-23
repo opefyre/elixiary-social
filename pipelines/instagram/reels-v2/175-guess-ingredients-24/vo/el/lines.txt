@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: vodka, coffee liqueur and espresso.
+[satisfied] An Espresso Martini.
+[curious] Number two: Aperol, prosecco and soda.
+[satisfied] An Aperol Spritz.
+[curious] Number three: tequila, grapefruit soda and lime.
+[satisfied] A Paloma.
+[sly] Number four is the hard one: dark rum, ginger beer and lime.
+[triumphant] A Dark 'n' Stormy.
+[curious] Number five: white rum, mint, lime, sugar and soda.
+[warm] Comment your answer.
+[warm] Cheers.

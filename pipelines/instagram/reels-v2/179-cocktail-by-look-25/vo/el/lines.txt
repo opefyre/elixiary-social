@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: red, in a short glass, with an orange slice.
+[satisfied] A Negroni.
+[curious] Number two: pink, in a martini glass, with a lime wheel.
+[satisfied] A Cosmopolitan.
+[curious] Number three: a silver cup, with crushed ice and mint.
+[satisfied] A Mint Julep.
+[sly] Number four is the hard one: amber, in a short glass with no ice, and a lemon peel.
+[triumphant] A Sazerac.
+[curious] Number five: creamy white, in a tall glass, with pineapple.
+[warm] Comment your answer.
+[warm] Cheers.
