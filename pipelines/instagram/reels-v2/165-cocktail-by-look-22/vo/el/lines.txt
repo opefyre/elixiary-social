@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: bright orange, in a wine glass, with an orange slice.
+[satisfied] An Aperol Spritz.
+[curious] Number two: tall, with crushed ice, mint leaves and lime.
+[satisfied] A Mojito.
+[curious] Number three: dark, with a creamy foam and three coffee beans.
+[satisfied] An Espresso Martini.
+[sly] Number four is the hard one: mint green and creamy, in a coupe.
+[triumphant] A Grasshopper.
+[curious] Number five: pink, in a martini glass, with a lime wheel.
+[warm] Comment your answer.
+[warm] Cheers.

@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all five of these cocktails.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: pale, with a salt rim and a lime wedge.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "A Margarita.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: a hot mug, with cream floating on top.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "An Irish Coffee.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: red, in a short glass, with an orange slice.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "A Negroni.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: pale green, in a coupe, with a cherry.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "A Last Word.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: dark, with a creamy foam and three coffee beans.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

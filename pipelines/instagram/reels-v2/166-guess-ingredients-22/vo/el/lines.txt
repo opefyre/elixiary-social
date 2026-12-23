@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: vodka and orange juice.
+[satisfied] A Screwdriver.
+[curious] Number two: vodka, coffee liqueur and cream.
+[satisfied] A White Russian.
+[curious] Number three: gin, lemon, sugar and soda.
+[satisfied] A Tom Collins.
+[sly] Number four is the hard one: cachaça, lime and sugar.
+[triumphant] A Caipirinha.
+[curious] Number five: tequila, lime and orange liqueur.
+[warm] Comment your answer.
+[warm] Cheers.

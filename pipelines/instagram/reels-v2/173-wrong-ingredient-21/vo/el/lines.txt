@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Moscow Mule: vodka, ginger beer, lime and chocolate.
+[satisfied] Chocolate.
+[curious] Number two, a Bloody Mary: vodka, tomato juice, spices and cola.
+[satisfied] Cola.
+[curious] Number three, a Piña Colada: rum, coconut cream, pineapple and ketchup.
+[satisfied] Ketchup.
+[sly] Number four is the hard one, an Old Fashioned: whiskey, sugar, bitters and soda water.
+[triumphant] Soda water. An Old Fashioned has no soda.
+[curious] Number five, an Aperol Spritz: Aperol, prosecco, soda and milk.
+[warm] Comment your answer.
+[warm] Cheers.
