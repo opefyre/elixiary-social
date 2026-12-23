@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, an Aperol Spritz: Aperol, prosecco, soda and milk.
+[satisfied] Milk.
+[curious] Number two, a Whiskey Sour: whiskey, lemon, sugar and cola.
+[satisfied] Cola.
+[curious] Number three, a Tequila Sunrise: tequila, orange juice, grenadine and coffee.
+[satisfied] Coffee.
+[sly] Number four is the hard one, a French 75: gin, lemon, sugar and red wine.
+[triumphant] Red wine. It's topped with Champagne.
+[curious] Number five, a Cosmopolitan: vodka, cranberry, lime and cream.
+[warm] Comment your answer.
+[warm] Cheers.

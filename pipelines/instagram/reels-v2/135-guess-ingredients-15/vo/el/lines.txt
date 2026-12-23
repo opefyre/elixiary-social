@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: Irish whiskey, hot coffee, sugar and cream.
+[satisfied] An Irish Coffee.
+[curious] Number two: vodka, cranberry, orange liqueur and lime.
+[satisfied] A Cosmopolitan.
+[curious] Number three: tequila, grapefruit soda and lime.
+[satisfied] A Paloma.
+[sly] Number four is the hard one: rye whiskey, sugar, bitters and an absinthe rinse.
+[triumphant] A Sazerac.
+[curious] Number five: vodka, ginger beer and lime.
+[warm] Comment your answer.
+[warm] Cheers.
