@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Mojito: rum, mint, lime and cream.
+[satisfied] Cream.
+[curious] Number two, a Cosmopolitan: vodka, cranberry, lime and tequila.
+[satisfied] Tequila.
+[curious] Number three, a Moscow Mule: vodka, ginger beer, lime and tomato juice.
+[satisfied] Tomato juice.
+[sly] Number four is the hard one, a Manhattan: whiskey, sweet vermouth, bitters and lime juice.
+[triumphant] Lime juice.
+[curious] Number five, a Piña Colada: rum, coconut cream, pineapple juice and coffee.
+[warm] Comment your answer.
+[warm] Cheers.

@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Negroni: gin, Campari, sweet vermouth and milk.
+[satisfied] Milk.
+[curious] Number two, an Aperol Spritz: Aperol, prosecco, soda and tequila.
+[satisfied] Tequila.
+[curious] Number three, a Daiquiri: rum, lime, sugar and cola.
+[satisfied] Cola.
+[sly] Number four is the hard one, a Mint Julep: bourbon, mint, sugar and lime.
+[triumphant] Lime. A julep has no citrus.
+[curious] Number five, an Espresso Martini: vodka, coffee liqueur, espresso and tomato juice.
+[warm] Comment your answer.
+[warm] Cheers.

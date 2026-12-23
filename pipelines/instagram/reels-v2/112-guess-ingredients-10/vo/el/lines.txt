@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: rum, cola and lime.
+[satisfied] A Cuba Libre.
+[curious] Number two: vodka, ginger beer and lime.
+[satisfied] A Moscow Mule.
+[curious] Number three: tequila, lime and orange liqueur.
+[satisfied] A Margarita.
+[sly] Number four is the hard one: bourbon, Campari and sweet vermouth.
+[triumphant] A Boulevardier.
+[curious] Number five: vodka, coffee liqueur and fresh espresso.
+[warm] Comment your answer.
+[warm] Cheers.

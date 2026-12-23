@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: vodka, cranberry juice, orange liqueur and lime.
+[satisfied] A Cosmopolitan.
+[curious] Number two: Aperol, prosecco and soda.
+[satisfied] An Aperol Spritz.
+[curious] Number three: rum, coconut cream and pineapple juice.
+[satisfied] A Piña Colada.
+[sly] Number four is the hard one: gin, lemon, sugar and Champagne.
+[triumphant] A French 75.
+[curious] Number five: bourbon, mint, sugar and crushed ice.
+[warm] Comment your answer.
+[warm] Cheers.

@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all five of these spirits.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: made from blue agave, in Mexico.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "Tequila.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: made from fresh sugar cane juice, in Brazil.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "Cacha\u00e7a.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: made from grain or potatoes, and tastes of almost nothing.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "Vodka.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: made from apples, aged in oak, in Normandy, France.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "Calvados.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: made from grapes, distilled and aged in oak.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]
