@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: pink, in a martini glass, with a lime wheel.
+[satisfied] A Cosmopolitan.
+[curious] Number two: amber, in a short glass, with an orange peel and a cherry.
+[satisfied] An Old Fashioned.
+[curious] Number three: bright orange, in a wine glass, with an orange slice.
+[satisfied] An Aperol Spritz.
+[sly] Number four is the hard one: pale violet, in a coupe, with a cherry.
+[triumphant] An Aviation.
+[curious] Number five: red, in a tall glass, with a celery stalk.
+[warm] Comment your answer.
+[warm] Cheers.

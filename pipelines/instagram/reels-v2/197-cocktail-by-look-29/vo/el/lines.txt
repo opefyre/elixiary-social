@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: tall, with ginger beer, in a copper mug.
+[satisfied] A Moscow Mule.
+[curious] Number two: pale, with a salt rim and a lime wedge.
+[satisfied] A Margarita.
+[curious] Number three: a hot mug, with cream floating on top.
+[satisfied] An Irish Coffee.
+[sly] Number four is the hard one: mint green and creamy, in a coupe.
+[triumphant] A Grasshopper.
+[curious] Number five: red, in a short glass, with an orange slice.
+[warm] Comment your answer.
+[warm] Cheers.

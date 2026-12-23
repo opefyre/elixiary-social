@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders know if all five of these are shaken or stirred.
+[curious] Number one: a Daiquiri.
+[satisfied] Shaken.
+[curious] Number two: a Negroni.
+[satisfied] Stirred.
+[curious] Number three: an Espresso Martini.
+[satisfied] Shaken.
+[sly] Number four is the hard one: a Last Word.
+[triumphant] Shaken. It has lime juice.
+[curious] Number five: a Manhattan.
+[warm] Comment your answer.
+[warm] Cheers.

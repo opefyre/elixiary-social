@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Margarita: tequila, lime, orange liqueur and ketchup.
+[satisfied] Ketchup.
+[curious] Number two, a Piña Colada: rum, coconut cream, pineapple and chocolate.
+[satisfied] Chocolate.
+[curious] Number three, a Negroni: gin, Campari, sweet vermouth and cola.
+[satisfied] Cola.
+[sly] Number four is the hard one, an Espresso Martini: vodka, coffee liqueur, espresso and cream.
+[triumphant] Cream. That's a White Russian.
+[curious] Number five, a Paloma: tequila, grapefruit soda, lime and milk.
+[warm] Comment your answer.
+[warm] Cheers.

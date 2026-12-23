@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Bloody Mary: vodka, tomato juice, spices and coffee.
+[satisfied] Coffee.
+[curious] Number two, a Cosmopolitan: vodka, cranberry, lime and chocolate.
+[satisfied] Chocolate.
+[curious] Number three, an Old Fashioned: whiskey, sugar, bitters and tomato juice.
+[satisfied] Tomato juice.
+[sly] Number four is the hard one, a Margarita: tequila, lime, orange liqueur and gin.
+[triumphant] Gin. A Margarita has only tequila.
+[curious] Number five, a Mojito: rum, mint, lime and ketchup.
+[warm] Comment your answer.
+[warm] Cheers.

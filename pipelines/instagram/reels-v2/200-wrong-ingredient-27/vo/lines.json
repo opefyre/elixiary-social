@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can spot the wrong ingredient in all five.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one, a Bloody Mary: vodka, tomato juice, spices and coffee.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "Coffee.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two, a Cosmopolitan: vodka, cranberry, lime and chocolate.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "Chocolate.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three, an Old Fashioned: whiskey, sugar, bitters and tomato juice.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "Tomato juice.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one, a Margarita: tequila, lime, orange liqueur and gin.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "Gin. A Margarita has only tequila.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five, a Mojito: rum, mint, lime and ketchup.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

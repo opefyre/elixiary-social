@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: vodka, ginger beer and lime.
+[satisfied] A Moscow Mule.
+[curious] Number two: whiskey, lemon and sugar.
+[satisfied] A Whiskey Sour.
+[curious] Number three: Champagne and orange juice.
+[satisfied] A Mimosa.
+[sly] Number four is the hard one: rye whiskey, sugar, bitters and an absinthe rinse.
+[triumphant] A Sazerac.
+[curious] Number five: tequila, lime and orange liqueur.
+[warm] Comment your answer.
+[warm] Cheers.
