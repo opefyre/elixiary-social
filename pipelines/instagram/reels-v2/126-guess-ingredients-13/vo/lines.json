@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all five of these cocktails.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: gin, dry vermouth and an olive.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "A Martini.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: bourbon, sugar, bitters and an orange peel.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "An Old Fashioned.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: prosecco and peach pur\u00e9e.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "A Bellini.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: pisco, lime, sugar and egg white.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "A Pisco Sour.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: rum, mint, lime, sugar and soda.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

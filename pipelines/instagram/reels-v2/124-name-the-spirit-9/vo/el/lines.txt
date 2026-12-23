@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these spirits.
+[curious] Number one: a grain spirit that must taste of juniper.
+[satisfied] Gin.
+[curious] Number two: made from molasses, from sugar cane.
+[satisfied] Rum.
+[curious] Number three: made from malted barley, in Scotland.
+[satisfied] Scotch whisky.
+[sly] Number four is the hard one: whiskey made in Ireland, often distilled three times.
+[triumphant] Irish whiskey.
+[curious] Number five: made mostly from corn, aged in new charred oak, in the USA.
+[warm] Comment your answer.
+[warm] Cheers.

@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: orange fading to red, in a tall glass.
+[satisfied] A Tequila Sunrise.
+[curious] Number two: creamy, in a short glass, over ice.
+[satisfied] A White Russian.
+[curious] Number three: a copper mug with a lime wedge.
+[satisfied] A Moscow Mule.
+[sly] Number four is the hard one: clear, in a martini glass, with a cocktail onion.
+[triumphant] A Gibson.
+[curious] Number five: pale, in a coupe, with a lime wheel.
+[warm] Comment your answer.
+[warm] Cheers.

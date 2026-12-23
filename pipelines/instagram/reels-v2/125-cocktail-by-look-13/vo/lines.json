@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all five of these cocktails.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: orange fading to red, in a tall glass.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "A Tequila Sunrise.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: creamy, in a short glass, over ice.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "A White Russian.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: a copper mug with a lime wedge.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "A Moscow Mule.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: clear, in a martini glass, with a cocktail onion.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "A Gibson.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: pale, in a coupe, with a lime wheel.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

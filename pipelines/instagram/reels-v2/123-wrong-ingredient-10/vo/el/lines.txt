@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Margarita: tequila, lime, orange liqueur and milk.
+[satisfied] Milk.
+[curious] Number two, a Cuba Libre: rum, cola, lime and cream.
+[satisfied] Cream.
+[curious] Number three, an Old Fashioned: whiskey, sugar, bitters and tomato juice.
+[satisfied] Tomato juice.
+[sly] Number four is the hard one, a Daiquiri: rum, lime, sugar and mint.
+[triumphant] Mint. That's heading for a Mojito.
+[curious] Number five, a Moscow Mule: vodka, ginger beer, lime and coffee.
+[warm] Comment your answer.
+[warm] Cheers.

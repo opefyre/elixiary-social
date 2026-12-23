@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: rum, lime and sugar.
+[satisfied] A Daiquiri.
+[curious] Number two: Campari, sweet vermouth and soda.
+[satisfied] An Americano.
+[curious] Number three: tequila, orange juice and grenadine.
+[satisfied] A Tequila Sunrise.
+[sly] Number four is the hard one: gin, lemon, sugar and soda water.
+[triumphant] A Tom Collins.
+[curious] Number five: vodka, tomato juice, celery and spices.
+[warm] Comment your answer.
+[warm] Cheers.

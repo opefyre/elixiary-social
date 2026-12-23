@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: orange and bubbly, in a Champagne flute.
+[satisfied] A Mimosa.
+[curious] Number two: amber, in a short glass, with a big ice cube, an orange peel and a cherry.
+[satisfied] An Old Fashioned.
+[curious] Number three: hot, in a mug, with a lemon slice and a cinnamon stick.
+[satisfied] A Hot Toddy.
+[sly] Number four is the hard one: pale pink and foamy, in a coupe, with raspberries.
+[triumphant] A Clover Club.
+[curious] Number five: deep amber, in a coupe, with a cherry.
+[warm] Comment your answer.
+[warm] Cheers.

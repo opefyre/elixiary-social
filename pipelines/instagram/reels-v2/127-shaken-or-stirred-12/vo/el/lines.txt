@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders know if all five of these are shaken or stirred.
+[curious] Number one: a Mai Tai.
+[satisfied] Shaken.
+[curious] Number two: a Sazerac.
+[satisfied] Stirred.
+[curious] Number three: a Margarita.
+[satisfied] Shaken.
+[sly] Number four is the hard one: a Gibson.
+[triumphant] Stirred. It's a Martini with an onion.
+[curious] Number five: a Daiquiri.
+[warm] Comment your answer.
+[warm] Cheers.

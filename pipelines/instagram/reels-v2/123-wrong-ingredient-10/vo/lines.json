@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can spot the wrong ingredient in all five.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one, a Margarita: tequila, lime, orange liqueur and milk.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "Milk.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two, a Cuba Libre: rum, cola, lime and cream.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "Cream.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three, an Old Fashioned: whiskey, sugar, bitters and tomato juice.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "Tomato juice.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one, a Daiquiri: rum, lime, sugar and mint.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "Mint. That's heading for a Mojito.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five, a Moscow Mule: vodka, ginger beer, lime and coffee.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

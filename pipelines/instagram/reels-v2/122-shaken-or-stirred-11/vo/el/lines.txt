@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders know if all five of these are shaken or stirred.
+[curious] Number one: a Whiskey Sour.
+[satisfied] Shaken.
+[curious] Number two: a gin Martini.
+[satisfied] Stirred.
+[curious] Number three: a Pisco Sour.
+[satisfied] Shaken.
+[sly] Number four is the hard one: a Brandy Alexander.
+[triumphant] Shaken. It has cream.
+[curious] Number five: a Negroni.
+[warm] Comment your answer.
+[warm] Cheers.

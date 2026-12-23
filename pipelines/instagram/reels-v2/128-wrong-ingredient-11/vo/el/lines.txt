@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Paloma: tequila, grapefruit soda, lime and cream.
+[satisfied] Cream.
+[curious] Number two, a Martini: gin, dry vermouth, an olive and orange juice.
+[satisfied] Orange juice.
+[curious] Number three, a Piña Colada: rum, coconut cream, pineapple juice and tomato juice.
+[satisfied] Tomato juice.
+[sly] Number four is the hard one, a Boulevardier: bourbon, Campari, sweet vermouth and gin.
+[triumphant] Gin. With gin instead of bourbon, it's a Negroni.
+[curious] Number five, a Caipirinha: cachaça, lime, sugar and cola.
+[warm] Comment your answer.
+[warm] Cheers.
