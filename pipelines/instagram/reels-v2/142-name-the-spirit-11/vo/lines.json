@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all five of these spirits.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: made from sugar cane or molasses.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "Rum.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: a clear spirit flavoured with juniper.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "Gin.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: made from malted barley, aged in Scotland.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "Scotch.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: made from apples, in Normandy, France.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "Calvados.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: made mostly from corn, aged in new charred oak.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

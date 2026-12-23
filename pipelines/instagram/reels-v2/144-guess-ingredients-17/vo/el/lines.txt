@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: vodka, tomato juice and spices.
+[satisfied] A Bloody Mary.
+[curious] Number two: bourbon, sugar and bitters.
+[satisfied] An Old Fashioned.
+[curious] Number three: white rum, lime and sugar.
+[satisfied] A Daiquiri.
+[sly] Number four is the hard one: bourbon, Campari and sweet vermouth.
+[triumphant] A Boulevardier.
+[curious] Number five: whiskey, sweet vermouth and bitters.
+[warm] Comment your answer.
+[warm] Cheers.

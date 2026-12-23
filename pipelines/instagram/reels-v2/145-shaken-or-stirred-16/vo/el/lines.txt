@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders know if all five of these are shaken or stirred.
+[curious] Number one: a Whiskey Sour.
+[satisfied] Shaken.
+[curious] Number two: a Manhattan.
+[satisfied] Stirred.
+[curious] Number three: an Espresso Martini.
+[satisfied] Shaken.
+[sly] Number four is the hard one: a Clover Club.
+[triumphant] Shaken. It has egg white and lemon.
+[curious] Number five: a Negroni.
+[warm] Comment your answer.
+[warm] Cheers.

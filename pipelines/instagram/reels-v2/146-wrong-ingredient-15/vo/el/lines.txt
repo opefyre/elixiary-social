@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, an Old Fashioned: whiskey, sugar, bitters and milk.
+[satisfied] Milk.
+[curious] Number two, a Paloma: tequila, grapefruit soda, lime and coffee.
+[satisfied] Coffee.
+[curious] Number three, a Mojito: rum, mint, lime and ketchup.
+[satisfied] Ketchup.
+[sly] Number four is the hard one, a Martini: gin, dry vermouth, an olive and lemon juice.
+[triumphant] Lemon juice. A Martini has no juice.
+[curious] Number five, a Negroni: gin, Campari, sweet vermouth and orange juice.
+[warm] Comment your answer.
+[warm] Cheers.
