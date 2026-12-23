@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, an Aperol Spritz: Aperol, prosecco, soda and ketchup.
+[satisfied] Ketchup.
+[curious] Number two, a Gin and Tonic: gin, tonic water, lime and milk.
+[satisfied] Milk.
+[curious] Number three, a Moscow Mule: vodka, ginger beer, lime and tomato juice.
+[satisfied] Tomato juice.
+[sly] Number four is the hard one, a Mojito: rum, mint, lime, sugar and cola.
+[triumphant] Cola. That's a Cuba Libre.
+[curious] Number five, a Whiskey Sour: whiskey, lemon, sugar and coffee.
+[warm] Comment your answer.
+[warm] Cheers.

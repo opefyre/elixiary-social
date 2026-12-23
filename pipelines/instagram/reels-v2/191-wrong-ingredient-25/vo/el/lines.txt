@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Piña Colada: rum, coconut cream, pineapple and coffee.
+[satisfied] Coffee.
+[curious] Number two, a Paloma: tequila, grapefruit soda, lime and chocolate.
+[satisfied] Chocolate.
+[curious] Number three, a Cosmopolitan: vodka, cranberry, lime and tomato juice.
+[satisfied] Tomato juice.
+[sly] Number four is the hard one, a Manhattan: whiskey, dry vermouth and bitters.
+[triumphant] Dry vermouth. A Manhattan uses sweet vermouth.
+[curious] Number five, an Old Fashioned: whiskey, sugar, bitters and cola.
+[warm] Comment your answer.
+[warm] Cheers.

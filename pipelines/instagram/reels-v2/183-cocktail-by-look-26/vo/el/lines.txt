@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: amber, in a short glass, with an orange peel and a cherry.
+[satisfied] An Old Fashioned.
+[curious] Number two: bright orange, in a wine glass, with an orange slice.
+[satisfied] An Aperol Spritz.
+[curious] Number three: tall, with crushed ice, mint leaves and lime.
+[satisfied] A Mojito.
+[sly] Number four is the hard one: a short glass, with crushed ice and lime chunks.
+[triumphant] A Caipirinha.
+[curious] Number five: tall, with ginger beer, in a copper mug.
+[warm] Comment your answer.
+[warm] Cheers.

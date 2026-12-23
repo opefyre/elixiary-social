@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these spirits.
+[curious] Number one: made from grain or potatoes, usually clear.
+[satisfied] Vodka.
+[curious] Number two: made from sugar cane or molasses.
+[satisfied] Rum.
+[curious] Number three: made mostly from corn, aged in new charred oak.
+[satisfied] Bourbon.
+[sly] Number four is the hard one: made from apples, in Normandy, France.
+[triumphant] Calvados.
+[curious] Number five: made from malted barley, aged in Scotland.
+[warm] Comment your answer.
+[warm] Cheers.

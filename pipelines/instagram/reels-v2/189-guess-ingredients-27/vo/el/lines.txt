@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: tequila, grapefruit soda and lime.
+[satisfied] A Paloma.
+[curious] Number two: vodka, coffee liqueur and espresso.
+[satisfied] An Espresso Martini.
+[curious] Number three: vodka and orange juice.
+[satisfied] A Screwdriver.
+[sly] Number four is the hard one: gin, green Chartreuse, maraschino and lime.
+[triumphant] A Last Word.
+[curious] Number five: gin, tonic water and lime.
+[warm] Comment your answer.
+[warm] Cheers.

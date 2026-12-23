@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: creamy white, in a tall glass, with pineapple.
+[satisfied] A Piña Colada.
+[curious] Number two: red, in a short glass, with an orange slice.
+[satisfied] A Negroni.
+[curious] Number three: pale, with a salt rim and a lime wedge.
+[satisfied] A Margarita.
+[sly] Number four is the hard one: cloudy yellow, in a flute, with a lemon twist.
+[triumphant] A French 75.
+[curious] Number five: tall, with crushed ice, mint leaves and lime.
+[warm] Comment your answer.
+[warm] Cheers.

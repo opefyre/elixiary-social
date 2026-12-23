@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all five of these cocktails.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: vodka, cranberry, orange liqueur and lime.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "A Cosmopolitan.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: bourbon, sugar and bitters.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "An Old Fashioned.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: vodka, tomato juice and spices.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "A Bloody Mary.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: cr\u00e8me de menthe, cr\u00e8me de cacao and cream.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "A Grasshopper.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: rum, coconut cream and pineapple.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

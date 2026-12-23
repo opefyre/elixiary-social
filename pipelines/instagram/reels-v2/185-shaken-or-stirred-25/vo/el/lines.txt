@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders know if all five of these are shaken or stirred.
+[curious] Number one: an Old Fashioned.
+[satisfied] Stirred.
+[curious] Number two: a Cosmopolitan.
+[satisfied] Shaken.
+[curious] Number three: a Manhattan.
+[satisfied] Stirred.
+[sly] Number four is the hard one: a Clover Club.
+[triumphant] Shaken. It has egg white and lemon.
+[curious] Number five: a Daiquiri.
+[warm] Comment your answer.
+[warm] Cheers.

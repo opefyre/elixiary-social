@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: vodka, cranberry, orange liqueur and lime.
+[satisfied] A Cosmopolitan.
+[curious] Number two: bourbon, sugar and bitters.
+[satisfied] An Old Fashioned.
+[curious] Number three: vodka, tomato juice and spices.
+[satisfied] A Bloody Mary.
+[sly] Number four is the hard one: crème de menthe, crème de cacao and cream.
+[triumphant] A Grasshopper.
+[curious] Number five: rum, coconut cream and pineapple.
+[warm] Comment your answer.
+[warm] Cheers.
