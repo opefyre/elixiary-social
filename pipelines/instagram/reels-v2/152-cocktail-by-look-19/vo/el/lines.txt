@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: dark, with a creamy foam and three coffee beans.
+[satisfied] An Espresso Martini.
+[curious] Number two: a silver cup, with crushed ice and mint.
+[satisfied] A Mint Julep.
+[curious] Number three: pale, with a salt rim and a lime wedge.
+[satisfied] A Margarita.
+[sly] Number four is the hard one: pale violet, in a coupe, with a cherry.
+[triumphant] An Aviation.
+[curious] Number five: bright orange, in a wine glass, with an orange slice.
+[warm] Comment your answer.
+[warm] Cheers.

@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Negroni: gin, Campari, sweet vermouth and milk.
+[satisfied] Milk.
+[curious] Number two, a Daiquiri: rum, lime, sugar and ketchup.
+[satisfied] Ketchup.
+[curious] Number three, a Mimosa: Champagne, orange juice and cola.
+[satisfied] Cola.
+[sly] Number four is the hard one, an Old Fashioned: whiskey, sugar, bitters and lime juice.
+[triumphant] Lime juice. An Old Fashioned has no juice.
+[curious] Number five, a Bloody Mary: vodka, tomato juice, spices and chocolate.
+[warm] Comment your answer.
+[warm] Cheers.

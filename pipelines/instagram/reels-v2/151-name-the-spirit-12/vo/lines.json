@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all five of these spirits.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: made from grain or potatoes, usually clear.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "Vodka.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: made from blue agave, in Mexico.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "Tequila.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: distilled from wine, made from grapes.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "Brandy.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: a grape brandy from Peru and Chile.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "Pisco.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: a clear spirit flavoured with juniper.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

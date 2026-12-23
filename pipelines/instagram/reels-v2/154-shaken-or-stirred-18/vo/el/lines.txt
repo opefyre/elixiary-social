@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders know if all five of these are shaken or stirred.
+[curious] Number one: a Margarita.
+[satisfied] Shaken.
+[curious] Number two: an Old Fashioned.
+[satisfied] Stirred.
+[curious] Number three: a Daiquiri.
+[satisfied] Shaken.
+[sly] Number four is the hard one: a Sazerac.
+[triumphant] Stirred. It's all spirits, no juice.
+[curious] Number five: an Espresso Martini.
+[warm] Comment your answer.
+[warm] Cheers.

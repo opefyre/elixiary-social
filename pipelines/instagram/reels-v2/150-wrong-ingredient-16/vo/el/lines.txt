@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Cosmopolitan: vodka, cranberry, lime and ketchup.
+[satisfied] Ketchup.
+[curious] Number two, a Bloody Mary: vodka, tomato juice, spices and milk.
+[satisfied] Milk.
+[curious] Number three, an Aperol Spritz: Aperol, prosecco, soda and coffee.
+[satisfied] Coffee.
+[sly] Number four is the hard one, a Moscow Mule: vodka, ginger beer, lime and tonic water.
+[triumphant] Tonic water. A Mule uses only ginger beer.
+[curious] Number five, a Piña Colada: rum, coconut cream, pineapple and cola.
+[warm] Comment your answer.
+[warm] Cheers.
