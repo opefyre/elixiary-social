@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all five of these cocktails.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: tall, with crushed ice, mint leaves and lime.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "A Mojito.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: orange and red, in a tall glass, with a cherry.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "A Tequila Sunrise.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: red, in a tall glass, with a celery stalk.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "A Bloody Mary.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: pale pink, with a white foam, in a coupe.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "A Clover Club.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: tall, with ginger beer, in a copper mug.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

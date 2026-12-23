@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: white rum, lime and sugar.
+[satisfied] A Daiquiri.
+[curious] Number two: tequila, grapefruit soda and lime.
+[satisfied] A Paloma.
+[curious] Number three: vodka, cranberry, orange liqueur and lime.
+[satisfied] A Cosmopolitan.
+[sly] Number four is the hard one: rum, lime, orange curaçao and orgeat.
+[triumphant] A Mai Tai.
+[curious] Number five: gin, Campari and sweet vermouth.
+[warm] Comment your answer.
+[warm] Cheers.

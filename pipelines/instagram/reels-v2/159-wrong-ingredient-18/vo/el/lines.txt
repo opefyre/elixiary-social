@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Paloma: tequila, grapefruit soda, lime and milk.
+[satisfied] Milk.
+[curious] Number two, a Manhattan: whiskey, sweet vermouth, bitters and ketchup.
+[satisfied] Ketchup.
+[curious] Number three, a Cosmopolitan: vodka, cranberry, lime and coffee.
+[satisfied] Coffee.
+[sly] Number four is the hard one, a Negroni: gin, Campari, sweet vermouth and lemon juice.
+[triumphant] Lemon juice. A Negroni has no juice.
+[curious] Number five, a Mojito: rum, mint, lime and chocolate.
+[warm] Comment your answer.
+[warm] Cheers.

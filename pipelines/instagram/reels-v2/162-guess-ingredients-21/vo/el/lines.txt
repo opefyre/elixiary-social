@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: whiskey, lemon and sugar.
+[satisfied] A Whiskey Sour.
+[curious] Number two: rum, coconut cream and pineapple.
+[satisfied] A Piña Colada.
+[curious] Number three: gin, tonic water and lime.
+[satisfied] A Gin and Tonic.
+[sly] Number four is the hard one: bourbon, mint, sugar and crushed ice.
+[triumphant] A Mint Julep.
+[curious] Number five: vodka, tomato juice and spices.
+[warm] Comment your answer.
+[warm] Cheers.

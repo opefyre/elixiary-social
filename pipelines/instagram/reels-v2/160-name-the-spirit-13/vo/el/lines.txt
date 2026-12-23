@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these spirits.
+[curious] Number one: made from blue agave, in Mexico.
+[satisfied] Tequila.
+[curious] Number two: a clear spirit flavoured with juniper.
+[satisfied] Gin.
+[curious] Number three: made mostly from corn, aged in new charred oak.
+[satisfied] Bourbon.
+[sly] Number four is the hard one: made from fresh sugar cane juice, in Brazil.
+[triumphant] Cachaça.
+[curious] Number five: made from grain or potatoes, usually clear.
+[warm] Comment your answer.
+[warm] Cheers.
