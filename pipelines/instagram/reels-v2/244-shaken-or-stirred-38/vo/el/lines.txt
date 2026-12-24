@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders know if all five of these are shaken or stirred.
+[curious] Number one: a Margarita.
+[satisfied] Shaken.
+[curious] Number two: a Negroni.
+[satisfied] Stirred.
+[curious] Number three: a Cosmopolitan.
+[satisfied] Shaken.
+[sly] Number four is the hard one: a Boulevardier.
+[triumphant] Stirred. It's all spirits.
+[curious] Number five: a Manhattan.
+[warm] Comment your answer.
+[warm] Cheers.

@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders know if all five of these are shaken or stirred.
+[curious] Number one: an Old Fashioned.
+[satisfied] Stirred.
+[curious] Number two: a Daiquiri.
+[satisfied] Shaken.
+[curious] Number three: a Martini.
+[satisfied] Stirred.
+[sly] Number four is the hard one: a Grasshopper.
+[triumphant] Shaken. It has cream.
+[curious] Number five: a Whiskey Sour.
+[warm] Comment your answer.
+[warm] Cheers.

@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Gin and Tonic: gin, tonic water, lime and milk.
+[satisfied] Milk.
+[curious] Number two, a Margarita: tequila, lime, orange liqueur and chocolate.
+[satisfied] Chocolate.
+[curious] Number three, a Moscow Mule: vodka, ginger beer, lime and coffee.
+[satisfied] Coffee.
+[sly] Number four is the hard one, a Negroni: gin, Campari, sweet vermouth and lime juice.
+[triumphant] Lime juice. A Negroni has no juice.
+[curious] Number five, a Piña Colada: rum, coconut cream, pineapple and ketchup.
+[warm] Comment your answer.
+[warm] Cheers.

@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can spot the wrong ingredient in all five.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one, a Gin and Tonic: gin, tonic water, lime and milk.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "Milk.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two, a Margarita: tequila, lime, orange liqueur and chocolate.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "Chocolate.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three, a Moscow Mule: vodka, ginger beer, lime and coffee.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "Coffee.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one, a Negroni: gin, Campari, sweet vermouth and lime juice.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "Lime juice. A Negroni has no juice.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five, a Pi\u00f1a Colada: rum, coconut cream, pineapple and ketchup.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

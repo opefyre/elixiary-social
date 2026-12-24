@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Daiquiri: rum, lime, sugar and ketchup.
+[satisfied] Ketchup.
+[curious] Number two, a Bloody Mary: vodka, tomato juice, spices and milk.
+[satisfied] Milk.
+[curious] Number three, a Mimosa: Champagne, orange juice and coffee.
+[satisfied] Coffee.
+[sly] Number four is the hard one, an Old Fashioned: whiskey, sugar, bitters and soda.
+[triumphant] Soda. An Old Fashioned has no soda.
+[curious] Number five, an Espresso Martini: vodka, coffee liqueur, espresso and ketchup.
+[warm] Comment your answer.
+[warm] Cheers.

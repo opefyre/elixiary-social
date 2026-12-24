@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: gin and tonic water, with lime.
+[satisfied] A Gin and Tonic.
+[curious] Number two: vodka, cranberry, orange liqueur and lime.
+[satisfied] A Cosmopolitan.
+[curious] Number three: rum, coconut cream and pineapple.
+[satisfied] A Piña Colada.
+[sly] Number four is the hard one: gin, violet liqueur, maraschino and lemon.
+[triumphant] An Aviation.
+[curious] Number five: Champagne and orange juice.
+[warm] Comment your answer.
+[warm] Cheers.

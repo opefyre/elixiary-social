@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders know if all five of these are shaken or stirred.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: an Old Fashioned.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "Stirred.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: a Daiquiri.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "Shaken.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: a Martini.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "Stirred.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: a Grasshopper.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "Shaken. It has cream.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: a Whiskey Sour.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

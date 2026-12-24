@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: tequila, lime and orange liqueur.
+[satisfied] A Margarita.
+[curious] Number two: whiskey, lemon and sugar.
+[satisfied] A Whiskey Sour.
+[curious] Number three: vodka, tomato juice and spices.
+[satisfied] A Bloody Mary.
+[sly] Number four is the hard one: cachaça, lime and sugar.
+[triumphant] A Caipirinha.
+[curious] Number five: gin, Campari and sweet vermouth.
+[warm] Comment your answer.
+[warm] Cheers.

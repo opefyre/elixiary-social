@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: pink, in a martini glass, with a lime wheel.
+[satisfied] A Cosmopolitan.
+[curious] Number two: red, in a short glass, with an orange slice.
+[satisfied] A Negroni.
+[curious] Number three: orange and red, in a tall glass, with a cherry.
+[satisfied] A Tequila Sunrise.
+[sly] Number four is the hard one: pale green, in a coupe, with a cherry.
+[triumphant] A Last Word.
+[curious] Number five: tall, with ginger beer, in a copper mug.
+[warm] Comment your answer.
+[warm] Cheers.
