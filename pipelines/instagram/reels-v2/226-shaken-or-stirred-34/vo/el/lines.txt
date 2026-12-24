@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders know if all five of these are shaken or stirred.
+[curious] Number one: a Negroni.
+[satisfied] Stirred.
+[curious] Number two: a Whiskey Sour.
+[satisfied] Shaken.
+[curious] Number three: a Manhattan.
+[satisfied] Stirred.
+[sly] Number four is the hard one: a Piña Colada.
+[triumphant] Shaken. It has pineapple and cream.
+[curious] Number five: an Espresso Martini.
+[warm] Comment your answer.
+[warm] Cheers.

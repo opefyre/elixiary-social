@@ -1,17 +1,17 @@
 [
  {
-  "post_id": "post_0my1hb9468rlnhjel47sb",
+  "post_id": "post_0my1jrh7yr1ubarvm2bpb",
   "account": "acc_0mvp4trrjxspeyhkzs903",
   "scheduled_at": "2027-05-23T18:00:00Z",
   "status": "scheduled",
   "valid": true,
-  "video_sha": "6702d105f1ab",
-  "owner_yes": "Yes, schedule all 9 (210-218), 2026-12-24"
+  "video_sha": "9e3f58d2437c",
+  "owner_yes": "Yes, schedule all 9 (219-227) + replace 215/217 fixed, 2026-12-24"
  },
  {
-  "post_id": "post_0my1hbqcf0obetykzl9wf",
+  "post_id": "post_0my1jrws38otid64gburv",
   "account": "acc_0mxhq2ra9r0fxad9wug2h",
   "scheduled_at": "2027-05-23T18:00:00Z",
-  "owner_yes": "Yes, schedule all 9 (210-218), 2026-12-24"
+  "owner_yes": "Yes, schedule all 9 (219-227) + replace 215/217 fixed, 2026-12-24"
  }
 ]

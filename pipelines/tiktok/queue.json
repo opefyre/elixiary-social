@@ -1389,14 +1389,6 @@
   "status": "draft"
  },
  {
-  "episode": "215-cocktail-by-look-33",
-  "due": "2027-05-21T18:00:00+00:00",
-  "url": "https://images.elixiary.com/social/tiktok/215-cocktail-by-look-33.mp4",
-  "caption": "Can you name all 5 cocktails from their look?\n\n1. Espresso Martini\n2. Bloody Mary\n3. Martini\n4. The hard one: Bellini\n5. ?\n\nComment your answer to number 5. 👇\n\n#cocktailquiz #cocktails #bartender #espressomartini #bloodymary #bellini",
-  "buffer_id": "6b2d01adfbf01ead730b99ed",
-  "status": "draft"
- },
- {
   "episode": "216-guess-ingredients-33",
   "due": "2027-05-22T18:00:00+00:00",
   "url": "https://images.elixiary.com/social/tiktok/216-guess-ingredients-33.mp4",
@@ -1405,19 +1397,99 @@
   "status": "draft"
  },
  {
-  "episode": "217-shaken-or-stirred-32",
-  "due": "2027-05-23T18:00:00+00:00",
-  "url": "https://images.elixiary.com/social/tiktok/217-shaken-or-stirred-32.mp4",
-  "caption": "Shaken or stirred? Only bartenders get all 5.\n\n1. Espresso Martini: shaken\n2. Martini: stirred\n3. Cosmopolitan: shaken\n4. The hard one: Sazerac, stirred\n5. ?\n\nComment your answer to number 5. 👇\n\n#cocktailquiz #cocktails #bartender #shakenorstirred #martini #sazerac",
-  "buffer_id": "6b2d0232f4651c6202f3c61e",
-  "status": "draft"
- },
- {
   "episode": "218-wrong-ingredient-31",
   "due": "2027-05-24T18:00:00+00:00",
   "url": "https://images.elixiary.com/social/tiktok/218-wrong-ingredient-31.mp4",
   "caption": "Spot the wrong ingredient in all 5 cocktails.\n\n1. Old Fashioned: milk\n2. Mimosa: ketchup\n3. Espresso Martini: tomato juice\n4. The hard one: Moscow Mule, cola\n5. ?\n\nComment your answer to number 5. 👇\n\n#cocktailquiz #cocktails #bartender #oldfashioned #moscowmule #espressomartini",
   "buffer_id": "6b2d02a3a67e7d5caa8bc188",
+  "status": "draft"
+ },
+ {
+  "episode": "215-cocktail-by-look-33",
+  "due": "2027-05-21T18:00:00+00:00",
+  "url": "https://images.elixiary.com/social/tiktok/215-cocktail-by-look-33-v2.mp4",
+  "caption": "Can you name all 5 cocktails from their look?\n\n1. Espresso Martini\n2. Bloody Mary\n3. Martini\n4. The hard one: Bellini\n5. ?\n\nComment your answer to number 5. 👇\n\n#cocktailquiz #cocktails #bartender #espressomartini #bloodymary #bellini",
+  "buffer_id": "6b2d1209b187c1e57cbef9f6",
+  "status": "draft"
+ },
+ {
+  "episode": "217-shaken-or-stirred-32",
+  "due": "2027-05-23T18:00:00+00:00",
+  "url": "https://images.elixiary.com/social/tiktok/217-shaken-or-stirred-32-v2.mp4",
+  "caption": "Shaken or stirred? Only bartenders get all 5.\n\n1. Espresso Martini: shaken\n2. Martini: stirred\n3. Cosmopolitan: shaken\n4. The hard one: Sazerac, stirred\n5. ?\n\nComment your answer to number 5. 👇\n\n#cocktailquiz #cocktails #bartender #shakenorstirred #martini #sazerac",
+  "buffer_id": "6b2d1244f3f624c49fdf36ef",
+  "status": "draft"
+ },
+ {
+  "episode": "219-cocktail-by-look-34",
+  "due": "2027-05-25T18:00:00+00:00",
+  "url": "https://images.elixiary.com/social/tiktok/219-cocktail-by-look-34.mp4",
+  "caption": "Can you name all 5 cocktails from their look?\n\n1. Moscow Mule\n2. Aperol Spritz\n3. Piña Colada\n4. The hard one: Clover Club\n5. ?\n\nComment your answer to number 5. 👇\n\n#cocktailquiz #cocktails #bartender #moscowmule #aperolspritz #pinacolada",
+  "buffer_id": "6b2d128bb187c1e57cbf1176",
+  "status": "draft"
+ },
+ {
+  "episode": "220-guess-ingredients-34",
+  "due": "2027-05-26T18:00:00+00:00",
+  "url": "https://images.elixiary.com/social/tiktok/220-guess-ingredients-34.mp4",
+  "caption": "Can you name all 5 cocktails from their ingredients?\n\n1. Mojito\n2. Negroni\n3. Moscow Mule\n4. The hard one: French 75\n5. ?\n\nComment your answer to number 5. 👇\n\n#cocktailquiz #cocktails #bartender #mojito #negroni #french75",
+  "buffer_id": "6b2d12f919ced2050ab5285a",
+  "status": "draft"
+ },
+ {
+  "episode": "221-shaken-or-stirred-33",
+  "due": "2027-05-27T18:00:00+00:00",
+  "url": "https://images.elixiary.com/social/tiktok/221-shaken-or-stirred-33.mp4",
+  "caption": "Shaken or stirred? Only bartenders get all 5.\n\n1. Margarita: shaken\n2. Old Fashioned: stirred\n3. Daiquiri: shaken\n4. The hard one: Clover Club, shaken\n5. ?\n\nComment your answer to number 5. 👇\n\n#cocktailquiz #cocktails #bartender #shakenorstirred #margarita #cloverclub",
+  "buffer_id": "6b2d1332f4651c6202f9b955",
+  "status": "draft"
+ },
+ {
+  "episode": "222-wrong-ingredient-32",
+  "due": "2027-05-28T18:00:00+00:00",
+  "url": "https://images.elixiary.com/social/tiktok/222-wrong-ingredient-32.mp4",
+  "caption": "Spot the wrong ingredient in all 5 cocktails.\n\n1. Cosmopolitan: ketchup\n2. Negroni: milk\n3. Mojito: coffee\n4. The hard one: Whiskey Sour, lime\n5. ?\n\nComment your answer to number 5. 👇\n\n#cocktailquiz #cocktails #bartender #whiskeysour #negroni #mojito",
+  "buffer_id": "6b2d137dfbf01ead7311f685",
+  "status": "draft"
+ },
+ {
+  "episode": "223-name-the-spirit-20",
+  "due": "2027-05-29T18:00:00+00:00",
+  "url": "https://images.elixiary.com/social/tiktok/223-name-the-spirit-20.mp4",
+  "caption": "Can you name all 5 spirits from what they're made of?\n\n1. Gin\n2. Tequila\n3. Bourbon\n4. The hard one: Calvados\n5. ?\n\nComment your answer to number 5. 👇\n\n#cocktailquiz #spirits #bartender #gin #bourbon #calvados",
+  "buffer_id": "6b2d13adcf4001168b7949ff",
+  "status": "draft"
+ },
+ {
+  "episode": "224-cocktail-by-look-35",
+  "due": "2027-05-30T18:00:00+00:00",
+  "url": "https://images.elixiary.com/social/tiktok/224-cocktail-by-look-35.mp4",
+  "caption": "Can you name all 5 cocktails from their look?\n\n1. Negroni\n2. Margarita\n3. Tequila Sunrise\n4. The hard one: Dark 'n' Stormy\n5. ?\n\nComment your answer to number 5. 👇\n\n#cocktailquiz #cocktails #bartender #negroni #tequilasunrise #darknstormy",
+  "buffer_id": "6b2d1417f3f624c49fdfec7a",
+  "status": "draft"
+ },
+ {
+  "episode": "225-guess-ingredients-35",
+  "due": "2027-05-31T18:00:00+00:00",
+  "url": "https://images.elixiary.com/social/tiktok/225-guess-ingredients-35.mp4",
+  "caption": "Can you name all 5 cocktails from their ingredients?\n\n1. Margarita\n2. Mimosa\n3. Cuba Libre\n4. The hard one: Hot Toddy\n5. ?\n\nComment your answer to number 5. 👇\n\n#cocktailquiz #cocktails #bartender #margarita #mimosa #hottoddy",
+  "buffer_id": "6b2d145cb187c1e57cbfb25a",
+  "status": "draft"
+ },
+ {
+  "episode": "226-shaken-or-stirred-34",
+  "due": "2027-06-01T18:00:00+00:00",
+  "url": "https://images.elixiary.com/social/tiktok/226-shaken-or-stirred-34.mp4",
+  "caption": "Shaken or stirred? Only bartenders get all 5.\n\n1. Negroni: stirred\n2. Whiskey Sour: shaken\n3. Manhattan: stirred\n4. The hard one: Piña Colada, shaken\n5. ?\n\nComment your answer to number 5. 👇\n\n#cocktailquiz #cocktails #bartender #shakenorstirred #negroni #pinacolada",
+  "buffer_id": "6b2d1494a67e7d5caa922f17",
+  "status": "draft"
+ },
+ {
+  "episode": "227-wrong-ingredient-33",
+  "due": "2027-06-02T18:00:00+00:00",
+  "url": "https://images.elixiary.com/social/tiktok/227-wrong-ingredient-33.mp4",
+  "caption": "Spot the wrong ingredient in all 5 cocktails.\n\n1. Margarita: cola\n2. Martini: ketchup\n3. Piña Colada: coffee\n4. The hard one: Mojito, tonic\n5. ?\n\nComment your answer to number 5. 👇\n\n#cocktailquiz #cocktails #bartender #mojito #martini #pinacolada",
+  "buffer_id": "6b2d14d02880381f19586a89",
   "status": "draft"
  }
 ]

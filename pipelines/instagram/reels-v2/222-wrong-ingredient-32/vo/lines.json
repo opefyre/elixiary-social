@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can spot the wrong ingredient in all five.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one, a Cosmopolitan: vodka, cranberry, lime and ketchup.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "Ketchup.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two, a Negroni: gin, Campari, sweet vermouth and milk.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "Milk.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three, a Mojito: rum, mint, lime and coffee.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "Coffee.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one, a Whiskey Sour: whiskey, lemon, sugar and lime.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "Lime. A Whiskey Sour uses lemon.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five, a Bloody Mary: vodka, tomato juice, spices and chocolate.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

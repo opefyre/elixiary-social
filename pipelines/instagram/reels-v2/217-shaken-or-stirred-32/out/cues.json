@@ -152,7 +152,7 @@
  {
   "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-ice-block-knock.wav",
   "t": 23.92,
-  "vol": -20.8,
+  "vol": -27.1,
   "bus": "sfx",
   "dur": 0.42,
   "fade_out": 0.08
@@ -160,19 +160,19 @@
  {
   "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-countdown-ticktock-b.wav",
   "t": 25.43,
-  "vol": -42.9,
+  "vol": -40.9,
   "bus": "sfx"
  },
  {
   "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/plate-down.wav",
   "t": 27.91,
-  "vol": -30.9,
+  "vol": -28.9,
   "bus": "sfx"
  },
  {
   "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-bottle-set.wav",
   "t": 27.92,
-  "vol": -32.9,
+  "vol": -30.9,
   "bus": "sfx"
  },
  {

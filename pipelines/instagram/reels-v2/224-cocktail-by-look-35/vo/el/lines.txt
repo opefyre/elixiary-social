@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: red, in a short glass, with an orange slice.
+[satisfied] A Negroni.
+[curious] Number two: pale, with a salt rim and a lime wedge.
+[satisfied] A Margarita.
+[curious] Number three: orange and red, in a tall glass, with a cherry.
+[satisfied] A Tequila Sunrise.
+[sly] Number four is the hard one: dark rum floating on ginger beer, with lime.
+[triumphant] A Dark 'n' Stormy.
+[curious] Number five: pink, in a martini glass, with a lime wheel.
+[warm] Comment your answer.
+[warm] Cheers.

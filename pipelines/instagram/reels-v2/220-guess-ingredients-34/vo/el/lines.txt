@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: white rum, mint, lime, sugar and soda.
+[satisfied] A Mojito.
+[curious] Number two: gin, Campari and sweet vermouth.
+[satisfied] A Negroni.
+[curious] Number three: vodka, ginger beer and lime.
+[satisfied] A Moscow Mule.
+[sly] Number four is the hard one: gin, lemon, sugar and Champagne.
+[triumphant] A French 75.
+[curious] Number five: vodka, cranberry, orange liqueur and lime.
+[warm] Comment your answer.
+[warm] Cheers.
