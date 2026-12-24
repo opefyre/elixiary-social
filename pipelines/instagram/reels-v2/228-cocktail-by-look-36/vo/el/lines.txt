@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: tall, with crushed ice, mint leaves and lime.
+[satisfied] A Mojito.
+[curious] Number two: dark, with a creamy foam and three coffee beans.
+[satisfied] An Espresso Martini.
+[curious] Number three: red, in a tall glass, with a celery stalk.
+[satisfied] A Bloody Mary.
+[sly] Number four is the hard one: pale violet, in a coupe, with a cherry.
+[triumphant] An Aviation.
+[curious] Number five: bright orange, in a wine glass, with an orange slice.
+[warm] Comment your answer.
+[warm] Cheers.

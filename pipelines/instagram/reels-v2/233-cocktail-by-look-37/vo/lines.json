@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all five of these cocktails.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: amber, in a short glass, with an orange peel and a cherry.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "An Old Fashioned.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: creamy white, in a tall glass, with pineapple.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "A Pi\u00f1a Colada.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: a hot mug, with cream floating on top.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "An Irish Coffee.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: tall, fizzy, with a lemon wheel and a cherry.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "A Tom Collins.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: pale, with a salt rim and a lime wedge.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

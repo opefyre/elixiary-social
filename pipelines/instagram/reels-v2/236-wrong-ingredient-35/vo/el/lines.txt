@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Negroni: gin, Campari, sweet vermouth and ketchup.
+[satisfied] Ketchup.
+[curious] Number two, a Piña Colada: rum, coconut cream, pineapple and cola.
+[satisfied] Cola.
+[curious] Number three, a Cosmopolitan: vodka, cranberry, lime and milk.
+[satisfied] Milk.
+[sly] Number four is the hard one, a Margarita: tequila, lime, orange liqueur and soda.
+[triumphant] Soda. A Margarita has no soda.
+[curious] Number five, a Mojito: rum, mint, lime and coffee.
+[warm] Comment your answer.
+[warm] Cheers.

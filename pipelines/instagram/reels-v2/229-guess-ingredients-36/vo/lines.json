@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all five of these cocktails.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: vodka, coffee liqueur and espresso.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "An Espresso Martini.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: tequila, grapefruit soda and lime.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "A Paloma.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: gin, lemon, sugar and soda water.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "A Tom Collins.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: bourbon, Campari and sweet vermouth.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "A Boulevardier.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: rum, coconut cream and pineapple.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]

@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: amber, in a short glass, with an orange peel and a cherry.
+[satisfied] An Old Fashioned.
+[curious] Number two: creamy white, in a tall glass, with pineapple.
+[satisfied] A Piña Colada.
+[curious] Number three: a hot mug, with cream floating on top.
+[satisfied] An Irish Coffee.
+[sly] Number four is the hard one: tall, fizzy, with a lemon wheel and a cherry.
+[triumphant] A Tom Collins.
+[curious] Number five: pale, with a salt rim and a lime wedge.
+[warm] Comment your answer.
+[warm] Cheers.

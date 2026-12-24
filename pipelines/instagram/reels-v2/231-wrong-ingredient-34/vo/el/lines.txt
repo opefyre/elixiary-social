@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Moscow Mule: vodka, ginger beer, lime and milk.
+[satisfied] Milk.
+[curious] Number two, a Margarita: tequila, lime, orange liqueur and coffee.
+[satisfied] Coffee.
+[curious] Number three, an Aperol Spritz: Aperol, prosecco, soda and ketchup.
+[satisfied] Ketchup.
+[sly] Number four is the hard one, a Manhattan: whiskey, sweet vermouth, bitters and gin.
+[triumphant] Gin. A Manhattan uses whiskey only.
+[curious] Number five, a Daiquiri: rum, lime, sugar and tomato juice.
+[warm] Comment your answer.
+[warm] Cheers.
