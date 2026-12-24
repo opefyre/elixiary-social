@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: a hot mug, with cream floating on top.
+[satisfied] An Irish Coffee.
+[curious] Number two: tall, with crushed ice, mint leaves and lime.
+[satisfied] A Mojito.
+[curious] Number three: red, in a short glass, with an orange slice.
+[satisfied] A Negroni.
+[sly] Number four is the hard one: a short glass, with crushed ice and lime chunks.
+[triumphant] A Caipirinha.
+[curious] Number five: dark, with a creamy foam and three coffee beans.
+[warm] Comment your answer.
+[warm] Cheers.

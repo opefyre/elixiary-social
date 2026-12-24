@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Gin and Tonic: gin, tonic water, lime and coffee.
+[satisfied] Coffee.
+[curious] Number two, a Whiskey Sour: whiskey, lemon, sugar and ketchup.
+[satisfied] Ketchup.
+[curious] Number three, a Mimosa: Champagne, orange juice and milk.
+[satisfied] Milk.
+[sly] Number four is the hard one, a Cosmopolitan: vodka, cranberry, lime and tequila.
+[triumphant] Tequila. A Cosmo uses only vodka.
+[curious] Number five, a Piña Colada: rum, coconut cream, pineapple and tomato juice.
+[warm] Comment your answer.
+[warm] Cheers.

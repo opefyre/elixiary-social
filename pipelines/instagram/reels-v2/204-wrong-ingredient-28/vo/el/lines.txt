@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Daiquiri: rum, lime, sugar and milk.
+[satisfied] Milk.
+[curious] Number two, a Moscow Mule: vodka, ginger beer, lime and ketchup.
+[satisfied] Ketchup.
+[curious] Number three, a Margarita: tequila, lime, orange liqueur and tomato juice.
+[satisfied] Tomato juice.
+[sly] Number four is the hard one, a Negroni: gin, Campari, sweet vermouth and soda.
+[triumphant] Soda. A Negroni has no soda.
+[curious] Number five, a Cosmopolitan: vodka, cranberry, lime and coffee.
+[warm] Comment your answer.
+[warm] Cheers.

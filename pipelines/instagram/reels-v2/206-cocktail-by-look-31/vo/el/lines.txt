@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: bright orange, in a wine glass, with an orange slice.
+[satisfied] An Aperol Spritz.
+[curious] Number two: orange and red, in a tall glass, with a cherry.
+[satisfied] A Tequila Sunrise.
+[curious] Number three: amber, in a short glass, with an orange peel and a cherry.
+[satisfied] An Old Fashioned.
+[sly] Number four is the hard one: pale green, in a coupe, with a cherry.
+[triumphant] A Last Word.
+[curious] Number five: creamy white, in a tall glass, with pineapple.
+[warm] Comment your answer.
+[warm] Cheers.
