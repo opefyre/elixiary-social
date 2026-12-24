@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: bright orange, in a wine glass, with an orange slice.
+[satisfied] An Aperol Spritz.
+[curious] Number two: pale, with a salt rim and a lime wedge.
+[satisfied] A Margarita.
+[curious] Number three: red, in a tall glass, with a celery stalk.
+[satisfied] A Bloody Mary.
+[sly] Number four is the hard one: silver cup, crushed ice and a mint sprig.
+[triumphant] A Mint Julep.
+[curious] Number five: creamy white, in a tall glass, with pineapple.
+[warm] Comment your answer.
+[warm] Cheers.

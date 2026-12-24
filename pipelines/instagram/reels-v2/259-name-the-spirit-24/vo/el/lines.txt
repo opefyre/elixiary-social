@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these spirits.
+[curious] Number one: made from sugar cane or molasses.
+[satisfied] Rum.
+[curious] Number two: made from malted barley, aged in Scotland.
+[satisfied] Scotch.
+[curious] Number three: a clear spirit flavoured with juniper.
+[satisfied] Gin.
+[sly] Number four is the hard one: an apple brandy from Normandy.
+[triumphant] Calvados.
+[curious] Number five: made from blue agave, in Mexico.
+[warm] Comment your answer.
+[warm] Cheers.

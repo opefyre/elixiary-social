@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: dark, with a creamy foam and three coffee beans.
+[satisfied] An Espresso Martini.
+[curious] Number two: tall, with crushed ice, mint leaves and lime.
+[satisfied] A Mojito.
+[curious] Number three: pink, in a martini glass, with a lime wheel.
+[satisfied] A Cosmopolitan.
+[sly] Number four is the hard one: dark rum floating on ginger beer, with lime.
+[triumphant] A Dark 'n' Stormy.
+[curious] Number five: amber, in a short glass, with an orange peel and a cherry.
+[warm] Comment your answer.
+[warm] Cheers.

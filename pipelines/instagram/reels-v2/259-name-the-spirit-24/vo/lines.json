@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all five of these spirits.",
+  "take": "kokoro"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: made from sugar cane or molasses.",
+  "take": "kokoro"
+ },
+ {
+  "id": "s03",
+  "text": "Rum.",
+  "take": "kokoro"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: made from malted barley, aged in Scotland.",
+  "take": "kokoro"
+ },
+ {
+  "id": "s05",
+  "text": "Scotch.",
+  "take": "kokoro"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: a clear spirit flavoured with juniper.",
+  "take": "kokoro"
+ },
+ {
+  "id": "s07",
+  "text": "Gin.",
+  "take": "kokoro"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: an apple brandy from Normandy.",
+  "take": "kokoro"
+ },
+ {
+  "id": "s09",
+  "text": "Calvados.",
+  "take": "kokoro"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: made from blue agave, in Mexico.",
+  "take": "kokoro"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "kokoro"
+ }
+]

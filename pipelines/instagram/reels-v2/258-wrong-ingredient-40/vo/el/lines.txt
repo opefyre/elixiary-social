@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Mojito: rum, mint, lime and ketchup.
+[satisfied] Ketchup.
+[curious] Number two, an Old Fashioned: whiskey, sugar, bitters and chocolate.
+[satisfied] Chocolate.
+[curious] Number three, a Margarita: tequila, lime, orange liqueur and milk.
+[satisfied] Milk.
+[sly] Number four is the hard one, a Daiquiri: rum, lime, sugar and pineapple juice.
+[triumphant] Pineapple juice. A Daiquiri is just rum, lime and sugar.
+[curious] Number five, a Cosmopolitan: vodka, cranberry, lime and tomato juice.
+[warm] Comment your answer.
+[warm] Cheers.

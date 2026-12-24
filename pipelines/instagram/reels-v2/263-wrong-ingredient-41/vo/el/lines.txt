@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Bloody Mary: vodka, tomato juice, spices and chocolate.
+[satisfied] Chocolate.
+[curious] Number two, an Aperol Spritz: Aperol, prosecco, soda and coffee.
+[satisfied] Coffee.
+[curious] Number three, a Whiskey Sour: whiskey, lemon, sugar and ketchup.
+[satisfied] Ketchup.
+[sly] Number four is the hard one, a Piña Colada: rum, coconut cream, pineapple and milk.
+[triumphant] Milk. It uses coconut cream, not milk.
+[curious] Number five, a Moscow Mule: vodka, ginger beer, lime and chocolate.
+[warm] Comment your answer.
+[warm] Cheers.

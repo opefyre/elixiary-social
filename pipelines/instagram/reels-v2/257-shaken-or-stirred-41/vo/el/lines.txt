@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders know if all five of these are shaken or stirred.
+[curious] Number one: a Negroni.
+[satisfied] Stirred.
+[curious] Number two: a Whiskey Sour.
+[satisfied] Shaken.
+[curious] Number three: an Old Fashioned.
+[satisfied] Stirred.
+[sly] Number four is the hard one: an Aviation.
+[triumphant] Shaken. It has lemon juice.
+[curious] Number five: a Margarita.
+[warm] Comment your answer.
+[warm] Cheers.
