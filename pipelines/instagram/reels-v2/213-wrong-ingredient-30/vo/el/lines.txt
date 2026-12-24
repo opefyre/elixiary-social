@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Mojito: rum, mint, lime and chocolate.
+[satisfied] Chocolate.
+[curious] Number two, an Aperol Spritz: Aperol, prosecco, soda and milk.
+[satisfied] Milk.
+[curious] Number three, a Manhattan: whiskey, sweet vermouth, bitters and cola.
+[satisfied] Cola.
+[sly] Number four is the hard one, a Daiquiri: rum, lime, sugar and mint.
+[triumphant] Mint. With mint, it becomes a Mojito.
+[curious] Number five, a Moscow Mule: vodka, ginger beer, lime and tomato juice.
+[warm] Comment your answer.
+[warm] Cheers.

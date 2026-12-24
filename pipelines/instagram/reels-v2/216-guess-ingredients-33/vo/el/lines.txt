@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: tequila, grapefruit soda and lime.
+[satisfied] A Paloma.
+[curious] Number two: whiskey, sugar, bitters and an orange peel.
+[satisfied] An Old Fashioned.
+[curious] Number three: vodka, coffee liqueur and cream.
+[satisfied] A White Russian.
+[sly] Number four is the hard one: Campari, sweet vermouth and prosecco.
+[triumphant] A Negroni Sbagliato.
+[curious] Number five: Aperol, prosecco and soda.
+[warm] Comment your answer.
+[warm] Cheers.

@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: dark, with a creamy foam and three coffee beans.
+[satisfied] An Espresso Martini.
+[curious] Number two: red, in a tall glass, with a celery stalk.
+[satisfied] A Bloody Mary.
+[curious] Number three: clear, in a martini glass, with an olive.
+[satisfied] A Martini.
+[sly] Number four is the hard one: peach coloured, in a flute.
+[triumphant] A Bellini.
+[curious] Number five: tall, with crushed ice, mint leaves and lime.
+[warm] Comment your answer.
+[warm] Cheers.

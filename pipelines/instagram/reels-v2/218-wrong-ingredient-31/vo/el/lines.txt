@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, an Old Fashioned: whiskey, sugar, bitters and milk.
+[satisfied] Milk.
+[curious] Number two, a Mimosa: Champagne, orange juice and ketchup.
+[satisfied] Ketchup.
+[curious] Number three, an Espresso Martini: vodka, coffee liqueur, espresso and tomato juice.
+[satisfied] Tomato juice.
+[sly] Number four is the hard one, a Moscow Mule: vodka, ginger beer, lime and cola.
+[triumphant] Cola. A Mule uses ginger beer only.
+[curious] Number five, a Negroni: gin, Campari, sweet vermouth and coffee.
+[warm] Comment your answer.
+[warm] Cheers.

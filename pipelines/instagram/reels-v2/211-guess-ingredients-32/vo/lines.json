@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders can name all five of these cocktails.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: vodka, tomato juice and spices.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s03",
+  "text": "A Bloody Mary.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: rum, coconut cream and pineapple.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s05",
+  "text": "A Pi\u00f1a Colada.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: whiskey, sweet vermouth and bitters.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s07",
+  "text": "A Manhattan.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: gin, Chartreuse, maraschino and lime.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s09",
+  "text": "A Last Word.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: gin and tonic water, with lime.",
+  "take": "el/take1"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "el/take1"
+ }
+]
