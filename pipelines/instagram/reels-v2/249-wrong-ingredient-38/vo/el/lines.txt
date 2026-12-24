@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Paloma: tequila, grapefruit soda, lime and chocolate.
+[satisfied] Chocolate.
+[curious] Number two, a Martini: gin, dry vermouth, an olive and milk.
+[satisfied] Milk.
+[curious] Number three, a Moscow Mule: vodka, ginger beer, lime and ketchup.
+[satisfied] Ketchup.
+[sly] Number four is the hard one, a Cosmopolitan: vodka, cranberry, lime and orange juice.
+[triumphant] Orange juice. A Cosmo uses orange liqueur.
+[curious] Number five, a Whiskey Sour: whiskey, lemon, sugar and cola.
+[warm] Comment your answer.
+[warm] Cheers.

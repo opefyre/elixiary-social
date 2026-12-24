@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: gin, Campari and sweet vermouth.
+[satisfied] A Negroni.
+[curious] Number two: white rum, lime and sugar.
+[satisfied] A Daiquiri.
+[curious] Number three: vodka, coffee liqueur and cream.
+[satisfied] A White Russian.
+[sly] Number four is the hard one: dark rum, ginger beer and lime.
+[triumphant] A Dark 'n' Stormy.
+[curious] Number five: tequila, grapefruit soda and lime.
+[warm] Comment your answer.
+[warm] Cheers.

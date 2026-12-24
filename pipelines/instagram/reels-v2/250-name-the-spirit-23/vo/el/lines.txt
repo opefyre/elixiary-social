@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these spirits.
+[curious] Number one: made mostly from corn, aged in new charred oak.
+[satisfied] Bourbon.
+[curious] Number two: a clear spirit, often made from grain or potatoes.
+[satisfied] Vodka.
+[curious] Number three: made from blue agave, in Mexico.
+[satisfied] Tequila.
+[sly] Number four is the hard one: a Brazilian spirit made from fresh sugar cane juice.
+[triumphant] Cachaça.
+[curious] Number five: made from malted barley, aged in Scotland.
+[warm] Comment your answer.
+[warm] Cheers.

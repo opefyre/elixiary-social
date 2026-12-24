@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: pale, with a salt rim and a lime wedge.
+[satisfied] A Margarita.
+[curious] Number two: a hot mug, with cream floating on top.
+[satisfied] An Irish Coffee.
+[curious] Number three: amber, in a short glass, with an orange peel and a cherry.
+[satisfied] An Old Fashioned.
+[sly] Number four is the hard one: peach coloured, in a flute.
+[triumphant] A Bellini.
+[curious] Number five: red, in a tall glass, with a celery stalk.
+[warm] Comment your answer.
+[warm] Cheers.
