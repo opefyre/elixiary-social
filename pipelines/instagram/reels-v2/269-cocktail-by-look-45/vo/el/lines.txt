@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: pink, in a martini glass, with a lime wheel.
+[satisfied] A Cosmopolitan.
+[curious] Number two: red, in a tall glass, with a celery stalk.
+[satisfied] A Bloody Mary.
+[curious] Number three: dark, with a creamy foam and three coffee beans.
+[satisfied] An Espresso Martini.
+[sly] Number four is the hard one: pink, in a coupe, with a frothy top.
+[triumphant] A Clover Club.
+[curious] Number five: tall, with crushed ice, mint leaves and lime.
+[warm] Comment your answer.
+[warm] Cheers.

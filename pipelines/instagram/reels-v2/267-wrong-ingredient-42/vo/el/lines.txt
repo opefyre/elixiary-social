@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Margarita: tequila, lime, orange liqueur and coffee.
+[satisfied] Coffee.
+[curious] Number two, a Moscow Mule: vodka, ginger beer, lime and milk.
+[satisfied] Milk.
+[curious] Number three, a Negroni: gin, Campari, sweet vermouth and ketchup.
+[satisfied] Ketchup.
+[sly] Number four is the hard one, a Mojito: rum, mint, lime, sugar and cola.
+[triumphant] Cola. A Mojito uses soda water.
+[curious] Number five, a Martini: gin, dry vermouth and orange juice.
+[warm] Comment your answer.
+[warm] Cheers.

@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders know if all five of these are shaken or stirred.
+[curious] Number one: a Martini.
+[satisfied] Stirred.
+[curious] Number two: an Espresso Martini.
+[satisfied] Shaken.
+[curious] Number three: a Negroni.
+[satisfied] Stirred.
+[sly] Number four is the hard one: a Boulevardier.
+[triumphant] Stirred. It's all spirits.
+[curious] Number five: a Whiskey Sour.
+[warm] Comment your answer.
+[warm] Cheers.

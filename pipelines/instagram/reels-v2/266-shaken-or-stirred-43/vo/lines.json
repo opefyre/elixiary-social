@@ -1,0 +1,57 @@
+[
+ {
+  "id": "s01",
+  "text": "Only bartenders know if all five of these are shaken or stirred.",
+  "take": "kokoro"
+ },
+ {
+  "id": "s02",
+  "text": "Number one: a Martini.",
+  "take": "kokoro"
+ },
+ {
+  "id": "s03",
+  "text": "Stirred.",
+  "take": "kokoro"
+ },
+ {
+  "id": "s04",
+  "text": "Number two: an Espresso Martini.",
+  "take": "kokoro"
+ },
+ {
+  "id": "s05",
+  "text": "Shaken.",
+  "take": "kokoro"
+ },
+ {
+  "id": "s06",
+  "text": "Number three: a Negroni.",
+  "take": "kokoro"
+ },
+ {
+  "id": "s07",
+  "text": "Stirred.",
+  "take": "kokoro"
+ },
+ {
+  "id": "s08",
+  "text": "Number four is the hard one: a Boulevardier.",
+  "take": "kokoro"
+ },
+ {
+  "id": "s09",
+  "text": "Stirred. It's all spirits.",
+  "take": "kokoro"
+ },
+ {
+  "id": "s10",
+  "text": "Number five: a Whiskey Sour.",
+  "take": "kokoro"
+ },
+ {
+  "id": "s11",
+  "text": "Comment your answer.",
+  "take": "kokoro"
+ }
+]

@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, an Espresso Martini: vodka, espresso, coffee liqueur and ketchup.
+[satisfied] Ketchup.
+[curious] Number two, a Mimosa: Champagne, orange juice and milk.
+[satisfied] Milk.
+[curious] Number three, a Daiquiri: rum, lime, sugar and chocolate.
+[satisfied] Chocolate.
+[sly] Number four is the hard one, an Old Fashioned: whiskey, sugar, bitters and lemon juice.
+[triumphant] Lemon juice. It only gets an orange peel.
+[curious] Number five, a Paloma: tequila, grapefruit soda, lime and coffee.
+[warm] Comment your answer.
+[warm] Cheers.
