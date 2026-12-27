@@ -1,0 +1,300 @@
+[
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A01-party-math-2/vo/s01.wav",
+  "t": -0.24,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A01-party-math-2/vo/s02.wav",
+  "t": 1.95,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A01-party-math-2/vo/s02b.wav",
+  "t": 3.17,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A01-party-math-2/vo/s03.wav",
+  "t": 5.13,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A01-party-math-2/vo/s03b.wav",
+  "t": 6.23,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A01-party-math-2/vo/s04.wav",
+  "t": 9.67,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A01-party-math-2/vo/s04b.wav",
+  "t": 10.44,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A01-party-math-2/vo/s05.wav",
+  "t": 14.18,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A01-party-math-2/vo/s05b.wav",
+  "t": 15.33,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A01-party-math-2/vo/s06.wav",
+  "t": 19.05,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A01-party-math-2/vo/s07.wav",
+  "t": 21.56,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A01-party-math-2/vo/s07b.wav",
+  "t": 22.7,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A01-party-math-2/vo/s08.wav",
+  "t": 26.09,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A01-party-math-2/vo/s08b.wav",
+  "t": 28.02,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A01-party-math-2/vo/s09.wav",
+  "t": 31.32,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A01-party-math-2/vo/s09b.wav",
+  "t": 33.5,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A01-party-math-2/vo/s10.wav",
+  "t": 38.08,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A01-party-math-2/vo/s10b.wav",
+  "t": 40.05,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A01-party-math-2/vo/s11.wav",
+  "t": 43.67,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A01-party-math-2/vo/s11b.wav",
+  "t": 44.81,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A01-party-math-2/vo/s11c.wav",
+  "t": 46.62,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A01-party-math-2/vo/s12.wav",
+  "t": 48.81,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/music/t3-generator-upbeat.mp3",
+  "t": 0.0,
+  "from": 0.0,
+  "dur": 52.88,
+  "vol": -8,
+  "fade_in": 0.05,
+  "fade_out": 0.35,
+  "bus": "music"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-glass-clink.wav",
+  "t": 0.02,
+  "vol": -12.9,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-paper-tap.wav",
+  "t": 2.46,
+  "vol": -12.9,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-rubber-stamp.wav",
+  "t": 3.48,
+  "vol": -13.9,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-paper-slap.wav",
+  "t": 3.86,
+  "vol": -15.9,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-pub-bell.wav",
+  "t": 5.3,
+  "vol": -24.7,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-countdown-ticktock-a.wav",
+  "t": 7.76,
+  "vol": -17.9,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-rubber-stamp.wav",
+  "t": 9.78,
+  "vol": -14.9,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-countdown-ticktock-a.wav",
+  "t": 17.16,
+  "vol": -17.9,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-rubber-stamp.wav",
+  "t": 19.58,
+  "vol": -14.9,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-countdown-ticktock-a.wav",
+  "t": 24.23,
+  "vol": -40.1,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-rubber-stamp.wav",
+  "t": 26.34,
+  "vol": -34.4,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-countdown-ticktock-a.wav",
+  "t": 36.21,
+  "vol": -17.9,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-rubber-stamp.wav",
+  "t": 38.48,
+  "vol": -14.9,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-pub-bell.wav",
+  "t": 14.34,
+  "vol": -18.7,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-pub-bell.wav",
+  "t": 21.73,
+  "vol": -21.7,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-pub-bell.wav",
+  "t": 31.5,
+  "vol": -19.2,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-pub-bell.wav",
+  "t": 43.84,
+  "vol": -24.8,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-paper-slap.wav",
+  "t": 10.64,
+  "vol": -17.9,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-bottle-set.wav",
+  "t": 19.67,
+  "vol": -18.9,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-ice-scatter.wav",
+  "t": 26.43,
+  "vol": -38.4,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-paper-tap.wav",
+  "t": 29.12,
+  "vol": -18.9,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-paper-tap.wav",
+  "t": 30.44,
+  "vol": -18.9,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-shaker-rattle-short.wav",
+  "t": 42.28,
+  "vol": -22.4,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-paper-slap.wav",
+  "t": 47.12,
+  "vol": -16.9,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-pub-bell.wav",
+  "t": 49.0,
+  "vol": -18.9,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/brand-sound/logo-a-clink.wav",
+  "t": 51.76,
+  "vol": -8.9,
+  "bus": "sfx"
+ }
+]

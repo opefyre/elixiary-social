@@ -1,0 +1,240 @@
+[
+ {
+  "line": "master",
+  "file": "A03-hot-takes-1/vo/master.wav",
+  "fail": [],
+  "warn": [
+   "V2 long pause 1.00s after 'yours.'",
+   "V5 level -22.8 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 24.49,
+  "onset": 0.03,
+  "offset": 23.3,
+  "pauses": [
+   [
+    2.03,
+    0.31
+   ],
+   [
+    3.1,
+    0.32
+   ],
+   [
+    5.17,
+    0.43
+   ],
+   [
+    6.57,
+    0.5
+   ],
+   [
+    9.86,
+    0.35
+   ],
+   [
+    12.21,
+    0.33
+   ],
+   [
+    13.67,
+    0.45
+   ],
+   [
+    15.11,
+    0.35
+   ],
+   [
+    17.15,
+    0.49
+   ],
+   [
+    20.2,
+    0.6
+   ]
+  ],
+  "head_db": -81.4,
+  "tail_db": -180.0,
+  "peak_dbfs": -3.76,
+  "rms_db": -22.8,
+  "text": "",
+  "heard": "Stop shaking whiskey sours one by one at your own party. You end up stuck behind the bar, not with your guests. Batch them that morning instead. Bourbon, lemon, syrup and 70 milliliters of water bottled into the fridge. When guests arrive, it's a five second shake per drink. Batch or shake to order, comment yours. Elixiry batches any drink for your guests."
+ },
+ {
+  "line": "s01",
+  "file": "A03-hot-takes-1/vo/s01.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -23.5 dB RMS (target -16.5 +-1.5)",
+   "V6 pace 3.58 words/s"
+  ],
+  "dur": 4.175,
+  "onset": 0.41,
+  "offset": 3.48,
+  "pauses": [
+   [
+    2.41,
+    0.31
+   ]
+  ],
+  "head_db": -101.1,
+  "tail_db": -104.1,
+  "peak_dbfs": -6.34,
+  "rms_db": -23.5,
+  "text": "Stop shaking Whiskey Sours one by one at your own party.",
+  "heard": "Stop shaking whiskey sours one by one at your own party.",
+  "wps": 3.58
+ },
+ {
+  "line": "s02",
+  "file": "A03-hot-takes-1/vo/s02.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -23.3 dB RMS (target -16.5 +-1.5)",
+   "V6 pace 3.49 words/s"
+  ],
+  "dur": 4.225,
+  "onset": 0.46,
+  "offset": 3.61,
+  "pauses": [
+   [
+    2.21,
+    0.43
+   ]
+  ],
+  "head_db": -101.1,
+  "tail_db": -104.1,
+  "peak_dbfs": -4.33,
+  "rms_db": -23.3,
+  "text": "You end up stuck behind the bar, not with your guests.",
+  "heard": "You end up stuck behind the bar, not with your guests.",
+  "wps": 3.49
+ },
+ {
+  "line": "s03",
+  "file": "A03-hot-takes-1/vo/s03.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.3 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 2.575,
+  "onset": 0.43,
+  "offset": 1.94,
+  "pauses": [],
+  "head_db": -102.1,
+  "tail_db": -100.0,
+  "peak_dbfs": -4.03,
+  "rms_db": -24.3,
+  "text": "Batch them that morning instead.",
+  "heard": "Batch them that morning instead.",
+  "wps": 3.31
+ },
+ {
+  "line": "s03b",
+  "file": "A03-hot-takes-1/vo/s03b.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -23.1 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 5.925,
+  "onset": 0.44,
+  "offset": 5.33,
+  "pauses": [
+   [
+    1.52,
+    0.35
+   ],
+   [
+    3.87,
+    0.33
+   ]
+  ],
+  "head_db": -103.2,
+  "tail_db": -104.1,
+  "peak_dbfs": -3.76,
+  "rms_db": -23.1,
+  "text": "Bourbon, lemon, syrup and seventy millilitres of water, bottled, into the fridge.",
+  "heard": "Bourbon, lemon, syrup and 70 milliliters of water bottled into the fridge.",
+  "wps": 2.45
+ },
+ {
+  "line": "s04",
+  "file": "A03-hot-takes-1/vo/s04.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -23.8 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 4.275,
+  "onset": 0.47,
+  "offset": 3.5,
+  "pauses": [
+   [
+    1.46,
+    0.35
+   ]
+  ],
+  "head_db": -101.1,
+  "tail_db": -104.1,
+  "peak_dbfs": -5.09,
+  "rms_db": -23.8,
+  "text": "When guests arrive, it's a five-second shake per drink.",
+  "heard": "When guests arrive, it's a five -second shake per drink.",
+  "wps": 3.3
+ },
+ {
+  "line": "s05",
+  "file": "A03-hot-takes-1/vo/s05.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.1 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 2.725,
+  "onset": 0.45,
+  "offset": 1.98,
+  "pauses": [],
+  "head_db": -102.1,
+  "tail_db": -98.1,
+  "peak_dbfs": -5.87,
+  "rms_db": -24.1,
+  "text": "Batch, or shake to order?",
+  "heard": "Batch or shake to order.",
+  "wps": 3.27
+ },
+ {
+  "line": "s05b",
+  "file": "A03-hot-takes-1/vo/s05b.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.5 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 1.75,
+  "onset": 0.4,
+  "offset": 1.19,
+  "pauses": [],
+  "head_db": -96.6,
+  "tail_db": -95.6,
+  "peak_dbfs": -9.93,
+  "rms_db": -24.5,
+  "text": "Comment yours.",
+  "heard": "Comment yours.",
+  "wps": 2.53
+ },
+ {
+  "line": "s06",
+  "file": "A03-hot-takes-1/vo/s06.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -23.4 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 3.8,
+  "onset": 0.51,
+  "offset": 3.01,
+  "pauses": [],
+  "head_db": -100.4,
+  "tail_db": -104.1,
+  "peak_dbfs": -5.98,
+  "rms_db": -23.4,
+  "text": "Elixiary batches any drink for your guests.",
+  "heard": "Elixiry, batch is any drink for your guests.",
+  "wps": 2.8
+ }
+]

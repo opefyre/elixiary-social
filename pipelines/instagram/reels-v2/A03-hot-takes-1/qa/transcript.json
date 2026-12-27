@@ -1,0 +1,11 @@
+{
+ "audio": "A03-hot-takes-1/out/final.mp4",
+ "model": "small.en",
+ "ref_words": 63,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "Stop shaking whiskey sours one by one at your own party. You end up stuck behind the bar, not with your guests. Batch them that morning instead. Bourbon, lemon, syrup and 70 ml of water bottled into the fridge. When guests arrive, it's a 5 second shake per drink. Batch or shake to order. Comment yours. Elixiary batches any drink for your guests.",
+ "pass": true
+}

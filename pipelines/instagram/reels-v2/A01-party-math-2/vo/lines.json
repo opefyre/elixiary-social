@@ -1,0 +1,184 @@
+[
+ {
+  "voice": "bm_george",
+  "id": "s01",
+  "text": "Only hosts can answer all five.",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 1.0,
+  "donor": "am_adam"
+ },
+ {
+  "voice": "bm_george",
+  "id": "s02",
+  "text": "Twelve guests.",
+  "preset": "neutral",
+  "speed": 0.98,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bm_george",
+  "id": "s02b",
+  "text": "Twelve Margaritas.",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bm_george",
+  "id": "s03",
+  "text": "Number one.",
+  "preset": "neutral",
+  "speed": 0.9,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bm_george",
+  "id": "s03b",
+  "text": "How many limes?",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.5
+ },
+ {
+  "voice": "bm_george",
+  "id": "s04",
+  "text": "Six.",
+  "preset": "neutral",
+  "speed": 0.9,
+  "pitch_st": -0.5
+ },
+ {
+  "voice": "bm_george",
+  "id": "s04b",
+  "text": "About a hundred and eighty millilitres of juice.",
+  "preset": "neutral",
+  "speed": 0.96,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bm_george",
+  "id": "s05",
+  "text": "Number two.",
+  "preset": "neutral",
+  "speed": 1.0,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bm_george",
+  "id": "s05b",
+  "text": "How much tequila?",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.5
+ },
+ {
+  "voice": "bm_george",
+  "id": "s06",
+  "text": "Six hundred millilitres.",
+  "preset": "neutral",
+  "speed": 0.9,
+  "pitch_st": -0.5
+ },
+ {
+  "voice": "bm_george",
+  "id": "s07",
+  "text": "Number three.",
+  "preset": "neutral",
+  "speed": 1.0,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bm_george",
+  "id": "s07b",
+  "text": "How much ice?",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.5
+ },
+ {
+  "voice": "bm_george",
+  "id": "s08",
+  "text": "Two and a half kilos.",
+  "preset": "neutral",
+  "speed": 0.9,
+  "pitch_st": -0.5
+ },
+ {
+  "voice": "bm_george",
+  "id": "s08b",
+  "text": "No ice in the glass, it's all for shaking.",
+  "preset": "neutral",
+  "speed": 0.96,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bm_george",
+  "id": "s09",
+  "text": "Number four, the hard one.",
+  "preset": "tense",
+  "speed": 0.9,
+  "pitch_st": 0.0,
+  "donor": "am_adam",
+  "tts": "Number four. The hard one."
+ },
+ {
+  "voice": "bm_george",
+  "id": "s09b",
+  "text": "How much water goes in the batch?",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.5
+ },
+ {
+  "voice": "bm_george",
+  "id": "s10",
+  "text": "A hundred millilitres.",
+  "preset": "satisfied",
+  "speed": 0.88,
+  "pitch_st": -1.0,
+  "donor": "am_adam"
+ },
+ {
+  "voice": "bm_george",
+  "id": "s10b",
+  "text": "So each drink needs only a five-second shake.",
+  "preset": "neutral",
+  "speed": 0.96,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bm_george",
+  "id": "s11",
+  "text": "Number five.",
+  "preset": "neutral",
+  "speed": 1.0,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bm_george",
+  "id": "s11b",
+  "text": "How much triple sec?",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.5
+ },
+ {
+  "voice": "bm_george",
+  "id": "s11c",
+  "text": "Comment your answer.",
+  "preset": "neutral",
+  "speed": 0.98,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bm_george",
+  "id": "s12",
+  "text": "Elixiary works out the drinks for your party.",
+  "preset": "warm",
+  "speed": 0.92,
+  "pitch_st": 0.0,
+  "donor": "am_adam",
+  "tts": "[Elixiary](/ɪlˈɪksjəɹi/) works out the drinks for your party."
+ }
+]

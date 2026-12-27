@@ -1,0 +1,68 @@
+[
+ {
+  "voice": "af_bella",
+  "id": "s01",
+  "text": "Stop shaking Whiskey Sours one by one at your own party.",
+  "preset": "intrigued",
+  "speed": 1.06,
+  "pitch_st": 1.0,
+  "tts": "Stop shaking Whiskey-Sours one by one, at your own party."
+ },
+ {
+  "voice": "af_bella",
+  "id": "s02",
+  "text": "You end up stuck behind the bar, not with your guests.",
+  "preset": "neutral",
+  "speed": 0.86,
+  "pitch_st": -0.5
+ },
+ {
+  "voice": "af_bella",
+  "id": "s03",
+  "text": "Batch them that morning instead.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": 0.5
+ },
+ {
+  "voice": "af_bella",
+  "id": "s03b",
+  "text": "Bourbon, lemon, syrup and seventy millilitres of water, bottled, into the fridge.",
+  "preset": "neutral",
+  "speed": 0.98,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "af_bella",
+  "id": "s04",
+  "text": "When guests arrive, it's a five-second shake per drink.",
+  "preset": "satisfied",
+  "speed": 0.88,
+  "pitch_st": -1.0
+ },
+ {
+  "voice": "af_bella",
+  "id": "s05",
+  "text": "Batch, or shake to order?",
+  "preset": "curious",
+  "speed": 0.9,
+  "pitch_st": 1.0
+ },
+ {
+  "voice": "af_bella",
+  "id": "s05b",
+  "text": "Comment yours.",
+  "preset": "neutral",
+  "speed": 0.98,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "af_bella",
+  "id": "s06",
+  "text": "Elixiary batches any drink for your guests.",
+  "preset": "warm",
+  "speed": 0.86,
+  "pitch_st": 0.0,
+  "tts": "[Elixiary](/ɪlˈɪksjəɹi/) batches any drink for your guests."
+ }
+]

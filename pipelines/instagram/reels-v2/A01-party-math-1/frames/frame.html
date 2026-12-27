@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:F;src:url(Fredoka-600.woff2)}
+:root{--blush:#F2C9B8;--ink:#3A2A26;--red:#C8322B;--cream:#FFF4EA}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;font-family:F,sans-serif;font-kerning:none;font-feature-settings:"kern" 0,"liga" 0;background:var(--blush)}
+.pl{position:absolute;inset:0;background:url(../img/pl/kitchen.png) center/cover}
+.el{position:absolute;filter:drop-shadow(0 18px 14px rgba(90,40,30,.28))}
+.h{position:absolute;left:0;right:0;text-align:center;color:var(--ink);line-height:1;letter-spacing:1px}
+.pill{display:inline-block;letter-spacing:3px;padding:18px 40px 22px;border-radius:999px;background:var(--cream);color:var(--ink);box-shadow:0 10px 0 rgba(58,42,38,.12),0 16px 28px rgba(90,40,30,.18)}
+.pill.red{background:var(--red);color:var(--cream)}
+.tag{position:absolute;font-size:40px;padding:12px 28px 16px}
+.ring{position:absolute;width:150px;height:150px;border-radius:50%;background:var(--red);color:var(--cream);font-size:96px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 0 rgba(58,42,38,.15)}
+.card{position:absolute;border-radius:28px;overflow:hidden;box-shadow:0 18px 40px rgba(58,42,38,.35);border:10px solid var(--cream);background:#0f1626}
+.card img{display:block;width:100%}
+.f{display:none}
+</style></head><body><div class="pl"></div>
+<!-- frame 0: the hook -->
+<div class="f" id="f0">
+ <div class="h" style="top:270px;font-size:132px">ONLY HOSTS</div>
+ <div class="h" style="top:420px;font-size:104px">CAN ANSWER</div>
+ <div class="h" style="top:560px"><span class="pill red" style="font-size:118px">ALL FIVE</span></div>
+ <img class="el" src="../img/el/lemons6.png" style="left:92px;bottom:668px;width:300px">
+ <img class="el" src="../img/el/sour.png" style="left:330px;bottom:660px;width:420px">
+ <img class="el" src="../img/el/bottle.png" style="left:722px;bottom:668px;width:225px">
+</div>
+<!-- style frame: round 2 answer -->
+<div class="f" id="sf">
+ <div class="ring" style="left:110px;top:270px">2</div>
+ <div class="h" style="top:306px;left:200px;font-size:82px">HOW MUCH ICE?</div>
+ <div class="h" style="top:470px"><span class="pill red" style="font-size:170px;padding:16px 60px 26px">3 kg</span></div>
+ <img class="el" src="../img/el/ice.png" style="left:330px;bottom:662px;width:420px">
+ <span class="pill tag" style="left:112px;top:760px;transform:rotate(-4deg)">1.2 kg glasses</span>
+ <span class="pill tag" style="left:615px;top:720px;transform:rotate(3deg)">1.2 kg shaking</span>
+ <span class="pill tag" style="left:650px;top:840px;transform:rotate(-2deg)">+ ¼ for melt</span>
+ <div class="card" style="left:115px;top:1235px;width:850px;transform:rotate(-1.5deg)"><img src="../img/scr/ice_card.png"></div>
+</div>
+<script>document.getElementById(location.hash.slice(1)||'f0').style.display='block'</script>
+</body></html>

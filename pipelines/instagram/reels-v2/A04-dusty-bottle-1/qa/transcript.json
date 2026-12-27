@@ -1,0 +1,11 @@
+{
+ "audio": "A04-dusty-bottle-1/out/final.mp4",
+ "model": "small.en",
+ "ref_words": 89,
+ "errors": 0,
+ "wer": 0.0,
+ "max_wer": 0.06,
+ "differences": [],
+ "heard": "You bought Blue Curacao for one Blue Lagoon, 30ml of Vodka, 30 of Curacao, 120 of Lemonade. Then it went to the back of the shelf, but 24 of our recipes use it. Blue Lady, Blue Monday, Danish Polar Bear. Our pick, the Blue Hawaiian, 45ml of White Rum, 40 of Curacao, 30 of Cream of Coconut, 90 of Pineapple, and 7 and a half of Lime. Blend it with crushed ice. Which bottle have you had for years? Elixiary shows what your bottles can already make.",
+ "pass": true
+}

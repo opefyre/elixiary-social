@@ -1,0 +1,20 @@
+{
+ "audio": "A01-party-math-1/out/final.mp4",
+ "model": "small.en",
+ "ref_words": 99,
+ "errors": 6,
+ "wer": 0.0606,
+ "max_wer": 0.06,
+ "differences": [
+  [
+   "200 and 25",
+   "225"
+  ],
+  [
+   "300 and 60",
+   "360"
+  ]
+ ],
+ "heard": "Only hosts can answer all five. Eight guests, eight whiskey sours. Number one, how many lemons? Five, that's about 225 milliliters of juice. Number two, how much ice? Three kilos, half in the glasses, half for shaking plus a quarter for melt. Number three, how much bourbon? 360 milliliters, less than half a bottle. Number four, the hard one, how much water goes in the batch? 70 milliliters, it's already diluted, so you only shake for five seconds. Number five, how much sugar syrup? Comment your answer. Elixiary works out the drinks for your party.",
+ "pass": false
+}

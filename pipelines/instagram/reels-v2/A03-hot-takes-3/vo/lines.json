@@ -1,0 +1,59 @@
+[
+ {
+  "voice": "bf_isabella",
+  "id": "s01",
+  "text": "Your party runs out of ice before it runs out of drinks.",
+  "preset": "intrigued",
+  "speed": 1.04,
+  "pitch_st": 1.0
+ },
+ {
+  "voice": "bf_isabella",
+  "id": "s02",
+  "text": "Eight guests, two drinks: three and a half kilos.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bf_isabella",
+  "id": "s03",
+  "text": "Ice in the glasses, ice for shaking, plus a quarter for melt.",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bf_isabella",
+  "id": "s04",
+  "text": "Get the bags the day before.",
+  "preset": "satisfied",
+  "speed": 0.88,
+  "pitch_st": -0.5
+ },
+ {
+  "voice": "bf_isabella",
+  "id": "s05",
+  "text": "How much ice do you buy for a party?",
+  "preset": "curious",
+  "speed": 0.9,
+  "pitch_st": 1.0
+ },
+ {
+  "voice": "bf_isabella",
+  "id": "s05b",
+  "text": "Comment yours.",
+  "preset": "neutral",
+  "speed": 0.98,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bf_isabella",
+  "id": "s06",
+  "text": "Elixiary works out the ice for your party.",
+  "preset": "warm",
+  "speed": 0.88,
+  "pitch_st": 0.0,
+  "tts": "[Elixiary](/ɪlˈɪksjəɹi/) works out the ice for your party."
+ }
+]

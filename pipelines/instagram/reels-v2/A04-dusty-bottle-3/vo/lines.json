@@ -1,0 +1,75 @@
+[
+ {
+  "voice": "af_bella",
+  "id": "s01",
+  "text": "You bought coffee liqueur for one Espresso Martini.",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 1.0
+ },
+ {
+  "voice": "af_bella",
+  "id": "s02",
+  "text": "Thirty millilitres a drink.",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "af_bella",
+  "id": "s02b",
+  "text": "The rest went to the back of the shelf.",
+  "preset": "neutral",
+  "speed": 0.82,
+  "pitch_st": -1.0
+ },
+ {
+  "voice": "af_bella",
+  "id": "s03",
+  "text": "But fifty-one of our recipes use it.",
+  "preset": "surprised",
+  "speed": 0.9,
+  "pitch_st": 1.0
+ },
+ {
+  "voice": "af_bella",
+  "id": "s04",
+  "text": "Black Russian. Mudslide. Dirty Nipple.",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.5
+ },
+ {
+  "voice": "af_bella",
+  "id": "s05",
+  "text": "Our pick: the White Russian.",
+  "preset": "satisfied",
+  "speed": 0.88,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "af_bella",
+  "id": "s05b",
+  "text": "Sixty millilitres of vodka, thirty of coffee liqueur, thirty of heavy cream, over ice.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "af_bella",
+  "id": "s06",
+  "text": "Which bottle have you had for years?",
+  "preset": "neutral",
+  "speed": 0.86,
+  "pitch_st": 0.5
+ },
+ {
+  "voice": "af_bella",
+  "id": "s07",
+  "text": "Elixiary shows what your bottles can already make.",
+  "preset": "warm",
+  "speed": 0.9,
+  "pitch_st": 0.0,
+  "tts": "[Elixiary](/ɪlˈɪksjəɹi/) shows what your bottles can already make."
+ }
+]

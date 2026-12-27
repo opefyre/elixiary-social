@@ -1,0 +1,60 @@
+[
+ {
+  "voice": "bf_isabella",
+  "id": "s01",
+  "text": "Sunday, 11 AM. Someone left half a bottle of Campari.",
+  "preset": "intrigued",
+  "speed": 1.02,
+  "pitch_st": 1.0,
+  "tts": "Sunday, eleven AM. Someone left half a bottle of Campari."
+ },
+ {
+  "voice": "bf_isabella",
+  "id": "s02",
+  "text": "You have gin and sweet vermouth.",
+  "preset": "neutral",
+  "speed": 0.96,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bf_isabella",
+  "id": "s02b",
+  "text": "That's a Negroni.",
+  "preset": "satisfied",
+  "speed": 0.9,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bf_isabella",
+  "id": "s03",
+  "text": "Or an Americano, if it's still morning.",
+  "preset": "playful",
+  "speed": 0.9,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bf_isabella",
+  "id": "s04",
+  "text": "Two hundred and thirty-eight drinks are ready from your shelf.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bf_isabella",
+  "id": "s05",
+  "text": "Nobody needs to go shopping today.",
+  "preset": "neutral",
+  "speed": 0.86,
+  "pitch_st": -1.0
+ },
+ {
+  "voice": "bf_isabella",
+  "id": "s06",
+  "text": "Elixiary keeps track of your bar for you.",
+  "preset": "warm",
+  "speed": 0.82,
+  "pitch_st": 0.0,
+  "tts": "[Elixiary](/ɪlˈɪksjəɹi/) keeps track of your bar for you."
+ }
+]

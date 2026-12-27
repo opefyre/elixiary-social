@@ -1,0 +1,111 @@
+[
+ {
+  "voice": "bf_isabella",
+  "id": "s01",
+  "text": "Aperitivo night for six.",
+  "preset": "intrigued",
+  "speed": 1.04,
+  "pitch_st": 1.0,
+  "tts": "[Aperitivo](/ˌapɛɹɪtˈiːvQ/) night for six."
+ },
+ {
+  "voice": "bf_isabella",
+  "id": "s01b",
+  "text": "Here's the whole plan.",
+  "preset": "neutral",
+  "speed": 0.98,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bf_isabella",
+  "id": "s02",
+  "text": "Two drinks. Aperol Spritz, and Negroni.",
+  "preset": "neutral",
+  "speed": 0.98,
+  "pitch_st": 0.0,
+  "tts": "Two drinks: [Aperol](/ˈɑːpɛɹɒl/) Spritz, and Negroni."
+ },
+ {
+  "voice": "bf_isabella",
+  "id": "s03",
+  "text": "Spritz: sixty millilitres of Aperol over ice, top with ninety of prosecco.",
+  "preset": "neutral",
+  "speed": 0.96,
+  "pitch_st": 0.0,
+  "tts": "Spritz: sixty millilitres of [Aperol](/ˈɑːpɛɹɒl/) over ice, top with ninety of prosecco."
+ },
+ {
+  "voice": "bf_isabella",
+  "id": "s04",
+  "text": "Negroni: batch it.",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.5
+ },
+ {
+  "voice": "bf_isabella",
+  "id": "s04b",
+  "text": "Gin, Campari and sweet vermouth, one eighty each, plus eighty of water.",
+  "preset": "neutral",
+  "speed": 0.96,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bf_isabella",
+  "id": "s04c",
+  "text": "Into the freezer.",
+  "preset": "satisfied",
+  "speed": 0.88,
+  "pitch_st": -0.5
+ },
+ {
+  "voice": "bf_isabella",
+  "id": "s05",
+  "text": "To buy: one bottle of Aperol.",
+  "preset": "neutral",
+  "speed": 0.96,
+  "pitch_st": 0.0,
+  "tts": "To buy: one bottle of [Aperol](/ˈɑːpɛɹɒl/)."
+ },
+ {
+  "voice": "bf_isabella",
+  "id": "s05b",
+  "text": "Keep five hundred and forty millilitres of prosecco cold, and get two and a half kilos of ice.",
+  "preset": "neutral",
+  "speed": 0.94,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bf_isabella",
+  "id": "s06",
+  "text": "When guests arrive, pour a hundred and three millilitres over ice.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bf_isabella",
+  "id": "s06b",
+  "text": "Done.",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": -0.5
+ },
+ {
+  "voice": "bf_isabella",
+  "id": "s07",
+  "text": "Elixiary plans the night.",
+  "preset": "warm",
+  "speed": 0.92,
+  "pitch_st": 0.0,
+  "tts": "[Elixiary](/ɪlˈɪksjəɹi/) plans the night."
+ },
+ {
+  "voice": "bf_isabella",
+  "id": "s07b",
+  "text": "You host.",
+  "preset": "neutral",
+  "speed": 0.86,
+  "pitch_st": -0.5
+ }
+]

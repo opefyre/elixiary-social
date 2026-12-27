@@ -1,0 +1,344 @@
+[
+ {
+  "line": "master",
+  "file": "A04-dusty-bottle-1/vo/master.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -23.0 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 39.07,
+  "onset": 0.03,
+  "offset": 37.87,
+  "pauses": [
+   [
+    1.17,
+    0.31
+   ],
+   [
+    2.59,
+    0.36
+   ],
+   [
+    4.57,
+    0.4
+   ],
+   [
+    6.1,
+    0.39
+   ],
+   [
+    10.83,
+    0.59
+   ],
+   [
+    12.36,
+    0.31
+   ],
+   [
+    15.02,
+    0.35
+   ],
+   [
+    15.97,
+    0.36
+   ],
+   [
+    17.45,
+    0.43
+   ],
+   [
+    18.56,
+    0.29
+   ],
+   [
+    22.21,
+    0.38
+   ],
+   [
+    23.69,
+    0.44
+   ],
+   [
+    25.74,
+    0.41
+   ],
+   [
+    27.38,
+    0.31
+   ],
+   [
+    28.28,
+    0.32
+   ],
+   [
+    31.29,
+    0.46
+   ],
+   [
+    33.89,
+    0.58
+   ],
+   [
+    35.82,
+    0.26
+   ]
+  ],
+  "head_db": -84.1,
+  "tail_db": -180.0,
+  "peak_dbfs": -1.71,
+  "rms_db": -23.0,
+  "text": "",
+  "heard": "You bought blue curacao for one blue lagoon, 30 ml of vodka, 30 of curacao, 120 of lemonade. Then it went to the back of the shelf. But twenty -four of our recipes use it. Blue Lady, Blue Monday, Danish Polar Bear. Our pick, the Blue Hawaiian, 45 ml of white rum, 40 of curacao, 30 of cream of coconut, 90 of pineapple and seven and a half of lime. Blend it with crushed ice. Which bottle have you had for years? Elixiry shows what your bottles can already make."
+ },
+ {
+  "line": "s01",
+  "file": "A04-dusty-bottle-1/vo/s01.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -23.5 dB RMS (target -16.5 +-1.5)",
+   "V6 pace 3.52 words/s"
+  ],
+  "dur": 3.525,
+  "onset": 0.34,
+  "offset": 2.9,
+  "pauses": [
+   [
+    1.48,
+    0.31
+   ]
+  ],
+  "head_db": -102.6,
+  "tail_db": -101.2,
+  "peak_dbfs": -4.59,
+  "rms_db": -23.5,
+  "text": "You bought Blue Cura\u00e7ao for one Blue Lagoon.",
+  "heard": "You bought Blue Curacao for one blue lagoon.",
+  "wps": 3.52
+ },
+ {
+  "line": "s02",
+  "file": "A04-dusty-bottle-1/vo/s02.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -23.3 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 6.5,
+  "onset": 0.44,
+  "offset": 5.84,
+  "pauses": [
+   [
+    2.05,
+    0.43
+   ],
+   [
+    3.57,
+    0.42
+   ]
+  ],
+  "head_db": -102.7,
+  "tail_db": -105.5,
+  "peak_dbfs": -2.81,
+  "rms_db": -23.3,
+  "text": "Thirty millilitres of vodka, thirty of cura\u00e7ao, a hundred and twenty of lemonade.",
+  "heard": "30 milliliters of vodka, 30 of curacao, 120 of lemonade.",
+  "wps": 2.59
+ },
+ {
+  "line": "s02b",
+  "file": "A04-dusty-bottle-1/vo/s02b.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.2 dB RMS (target -16.5 +-1.5)",
+   "V6 pace 3.9 words/s"
+  ],
+  "dur": 3.6,
+  "onset": 0.43,
+  "offset": 2.74,
+  "pauses": [],
+  "head_db": -102.6,
+  "tail_db": -102.6,
+  "peak_dbfs": -2.31,
+  "rms_db": -24.2,
+  "text": "Then it went to the back of the shelf.",
+  "heard": "Then it went to the back of the shelf.",
+  "wps": 3.9
+ },
+ {
+  "line": "s03",
+  "file": "A04-dusty-bottle-1/vo/s03.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -23.4 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 3.675,
+  "onset": 0.28,
+  "offset": 3.07,
+  "pauses": [
+   [
+    1.22,
+    0.31
+   ]
+  ],
+  "head_db": -102.6,
+  "tail_db": -103.5,
+  "peak_dbfs": -3.13,
+  "rms_db": -23.4,
+  "text": "But twenty-four of our recipes use it.",
+  "heard": "but 24 of our recipes use it.",
+  "wps": 2.87
+ },
+ {
+  "line": "s04",
+  "file": "A04-dusty-bottle-1/vo/s04.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.1 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 4.125,
+  "onset": 0.45,
+  "offset": 3.52,
+  "pauses": [
+   [
+    1.08,
+    0.35
+   ],
+   [
+    2.03,
+    0.36
+   ]
+  ],
+  "head_db": -101.0,
+  "tail_db": -96.9,
+  "peak_dbfs": -3.21,
+  "rms_db": -24.1,
+  "text": "Blue Lady. Blue Monday. Danish Polar Bear.",
+  "heard": "Blue Lady, Blue Monday, Danish polar bear",
+  "wps": 2.28
+ },
+ {
+  "line": "s05",
+  "file": "A04-dusty-bottle-1/vo/s05.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.6 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 3.0,
+  "onset": 0.38,
+  "offset": 2.35,
+  "pauses": [
+   [
+    1.06,
+    0.29
+   ]
+  ],
+  "head_db": -102.6,
+  "tail_db": -97.7,
+  "peak_dbfs": -1.71,
+  "rms_db": -24.6,
+  "text": "Our pick: the Blue Hawaiian.",
+  "heard": "Our pick, the Blue Hawaiian.",
+  "wps": 2.54
+ },
+ {
+  "line": "s05b",
+  "file": "A04-dusty-bottle-1/vo/s05b.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -23.3 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 10.8,
+  "onset": 0.44,
+  "offset": 10.04,
+  "pauses": [
+   [
+    2.62,
+    0.38
+   ],
+   [
+    4.1,
+    0.43
+   ],
+   [
+    6.15,
+    0.41
+   ],
+   [
+    7.79,
+    0.31
+   ],
+   [
+    8.69,
+    0.32
+   ]
+  ],
+  "head_db": -104.2,
+  "tail_db": -104.4,
+  "peak_dbfs": -1.83,
+  "rms_db": -23.3,
+  "text": "Forty-five millilitres of white rum, forty of cura\u00e7ao, thirty of cream of coconut, ninety of pineapple, and seven and a half of lime.",
+  "heard": "45 milliliters of white rum, 40 of curacao, 30 of cream of coconut, 90 of pineapple, and 7 and a half of lime.",
+  "wps": 2.6
+ },
+ {
+  "line": "s05c",
+  "file": "A04-dusty-bottle-1/vo/s05c.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.5 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 2.475,
+  "onset": 0.4,
+  "offset": 1.89,
+  "pauses": [],
+  "head_db": -102.6,
+  "tail_db": -98.4,
+  "peak_dbfs": -2.99,
+  "rms_db": -24.5,
+  "text": "Blend it with crushed ice.",
+  "heard": "Blend it with crushed ice.",
+  "wps": 3.36
+ },
+ {
+  "line": "s06",
+  "file": "A04-dusty-bottle-1/vo/s06.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.1 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 3.2,
+  "onset": 0.41,
+  "offset": 2.55,
+  "pauses": [],
+  "head_db": -102.6,
+  "tail_db": -102.1,
+  "peak_dbfs": -2.78,
+  "rms_db": -24.1,
+  "text": "Which bottle have you had for years?",
+  "heard": "Which bottle have you had for years?",
+  "wps": 3.27
+ },
+ {
+  "line": "s07",
+  "file": "A04-dusty-bottle-1/vo/s07.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -23.5 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 4.525,
+  "onset": 0.36,
+  "offset": 3.76,
+  "pauses": [
+   [
+    1.71,
+    0.26
+   ]
+  ],
+  "head_db": -102.7,
+  "tail_db": -105.5,
+  "peak_dbfs": -4.55,
+  "rms_db": -23.5,
+  "text": "Elixiary shows what your bottles can already make.",
+  "heard": "Ellixery shows what your bottles can already make.",
+  "wps": 2.35
+ }
+]

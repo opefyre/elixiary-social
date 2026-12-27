@@ -1,0 +1,64 @@
+[
+ {
+  "voice": "bm_lewis",
+  "id": "s01",
+  "text": "Never offer more than two cocktails at your party.",
+  "preset": "intrigued",
+  "speed": 1.04,
+  "pitch_st": 1.0,
+  "donor": "bm_george"
+ },
+ {
+  "voice": "bm_lewis",
+  "id": "s02",
+  "text": "A full bar means you make a different drink for every guest, all night.",
+  "preset": "neutral",
+  "speed": 0.9,
+  "pitch_st": -0.5
+ },
+ {
+  "voice": "bm_lewis",
+  "id": "s03",
+  "text": "Two is plenty.",
+  "preset": "satisfied",
+  "speed": 0.88,
+  "pitch_st": 0.0,
+  "donor": "bm_george"
+ },
+ {
+  "voice": "bm_lewis",
+  "id": "s03b",
+  "text": "Aperitivo night for six: Spritz and Negroni, and one thing to buy.",
+  "preset": "neutral",
+  "speed": 0.96,
+  "pitch_st": 0.0,
+  "tts": "[Aperitivo](/ˌapɛɹɪtˈiːvQ/) night for six: Spritz and Negroni, and one thing to buy."
+ },
+ {
+  "voice": "bm_lewis",
+  "id": "s04",
+  "text": "Two drinks, or a full bar?",
+  "preset": "curious",
+  "speed": 0.9,
+  "pitch_st": 1.0,
+  "donor": "bm_george"
+ },
+ {
+  "voice": "bm_lewis",
+  "id": "s04b",
+  "text": "Comment yours.",
+  "preset": "neutral",
+  "speed": 0.98,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bm_lewis",
+  "id": "s05",
+  "text": "Elixiary plans the drinks for your party.",
+  "preset": "warm",
+  "speed": 0.88,
+  "pitch_st": 0.0,
+  "donor": "bm_george",
+  "tts": "[Elixiary](/ɪlˈɪksjəɹi/) plans the drinks for your party."
+ }
+]

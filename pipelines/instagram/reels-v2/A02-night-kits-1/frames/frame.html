@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:A;src:url(Anton.woff2)}@font-face{font-family:R;src:url(Archivo.woff2);font-weight:100 900}@font-face{font-family:P;src:url(PlayfairDisplay-800.woff2)}
+:root{--paper:#EFE6D6;--ink:#151313;--red:#C9281F}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:var(--paper);font-kerning:none}
+.pl{position:absolute;inset:0;background:var(--paper) url(../img/pl/paper.png) left top/1188px auto no-repeat}
+.el{position:absolute;filter:drop-shadow(0 16px 14px rgba(20,12,8,.35))}
+.scrap{position:absolute;padding:14px 30px 18px;box-shadow:0 10px 16px rgba(20,12,8,.3);line-height:1}
+.ink{background:var(--ink);color:var(--paper);font-family:A,sans-serif;text-transform:uppercase}
+.red{background:var(--red);color:var(--paper);font-family:R,sans-serif;font-weight:800;text-transform:uppercase}
+.cream{background:#FBF5EA;color:var(--ink);font-family:P,serif}
+.tape{position:absolute;width:120px;height:38px;background:rgba(232,220,190,.85);box-shadow:0 2px 4px rgba(0,0,0,.15)}
+.card{position:absolute;border:10px solid #FBF5EA;box-shadow:0 14px 26px rgba(20,12,8,.35)}
+.card img{display:block;width:100%}
+.f{display:none}
+</style></head><body><div class="pl"></div>
+<div class="f" id="f0">
+ <div class="scrap ink" style="left:110px;top:300px;font-size:150px;transform:rotate(-2deg)">APERITIVO</div>
+ <div class="scrap ink" style="left:270px;top:490px;font-size:150px;transform:rotate(1.5deg)">NIGHT</div>
+ <div class="scrap red" style="left:560px;top:670px;font-size:84px;transform:rotate(-3deg)">FOR SIX</div>
+ <div class="tape" style="left:150px;top:282px;transform:rotate(-8deg)"></div>
+ <img class="el" src="../img/el/toast.png" style="left:150px;top:820px;width:780px;transform:rotate(2deg)">
+</div>
+<div class="f" id="sf">
+ <div class="scrap red" style="left:112px;top:275px;font-size:120px;transform:rotate(-2deg)">BATCH IT</div>
+ <div class="scrap cream" style="left:150px;top:440px;font-size:60px;transform:rotate(-4deg)">the Negroni</div>
+ <img class="el" src="../img/el/negroni.png" style="left:70px;top:530px;width:420px;transform:rotate(-3deg)">
+ <div class="scrap ink" style="left:560px;top:500px;font-size:58px;transform:rotate(2deg)">GIN 180</div>
+ <div class="scrap ink" style="left:540px;top:600px;font-size:58px;transform:rotate(-1deg)">CAMPARI 180</div>
+ <div class="scrap ink" style="left:530px;top:700px;font-size:58px;transform:rotate(1.5deg)">VERMOUTH 180</div>
+ <div class="scrap red" style="left:560px;top:805px;font-size:58px;transform:rotate(-2deg)">+ 80 WATER</div>
+ <div class="scrap cream" style="left:478px;top:915px;font-size:60px;transform:rotate(3deg)">into the freezer</div>
+ <div class="card" style="left:200px;top:1050px;width:500px;transform:rotate(-2deg)"><img src="../img/scr/negroni_card.png"></div>
+ <div class="tape" style="left:400px;top:1032px;transform:rotate(-6deg)"></div>
+</div>
+<script>document.getElementById(location.hash.slice(1)||'f0').style.display='block'</script>
+</body></html>

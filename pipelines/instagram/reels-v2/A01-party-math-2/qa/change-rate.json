@@ -1,0 +1,11 @@
+{
+  "video": "A01-party-math-2/out/final.mp4",
+  "duration_s": 53.0,
+  "changing_share": 0.095,
+  "longest_no_change_s": 12.0,
+  "longest_starts_at_s": 31.25,
+  "max_gap_s": 3.0,
+  "min_change": 0.25,
+  "end_exempt_s": 2.5,
+  "pass": false
+}

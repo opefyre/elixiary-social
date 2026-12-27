@@ -1,0 +1,64 @@
+[
+ {
+  "voice": "bm_george",
+  "id": "s01",
+  "text": "Thursday, 10 PM. You've been staring at the shelf.",
+  "preset": "intrigued",
+  "speed": 1.02,
+  "pitch_st": 1.0,
+  "donor": "bm_george",
+  "tts": "Thursday, ten PM. You've been staring at the shelf."
+ },
+ {
+  "voice": "bm_george",
+  "id": "s02",
+  "text": "You have Scotch and amaretto.",
+  "preset": "neutral",
+  "speed": 0.96,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bm_george",
+  "id": "s02b",
+  "text": "That's a Godfather.",
+  "preset": "satisfied",
+  "speed": 0.9,
+  "pitch_st": 0.0,
+  "donor": "bm_george"
+ },
+ {
+  "voice": "bm_george",
+  "id": "s03",
+  "text": "Two ingredients. Stir, pour over ice.",
+  "preset": "neutral",
+  "speed": 0.94,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bm_george",
+  "id": "s04",
+  "text": "You can make ten more before the Scotch runs out.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bm_george",
+  "id": "s05",
+  "text": "Also, it's a school night.",
+  "preset": "playful",
+  "speed": 0.86,
+  "pitch_st": -1.0,
+  "donor": "bm_george"
+ },
+ {
+  "voice": "bm_george",
+  "id": "s06",
+  "text": "Elixiary keeps track of your bar for you.",
+  "preset": "warm",
+  "speed": 0.82,
+  "pitch_st": 0.0,
+  "donor": "bm_george",
+  "tts": "[Elixiary](/ɪlˈɪksjəɹi/) keeps track of your bar for you."
+ }
+]

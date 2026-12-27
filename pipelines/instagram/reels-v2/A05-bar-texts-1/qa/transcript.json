@@ -1,0 +1,16 @@
+{
+ "audio": "A05-bar-texts-1/out/final.mp4",
+ "model": "small.en",
+ "ref_words": 53,
+ "errors": 1,
+ "wer": 0.0189,
+ "max_wer": 0.06,
+ "differences": [
+  [
+   "a",
+   "and"
+  ]
+ ],
+ "heard": "Friday 6pm, you have gin and lime and guests at 8. Your vermouth has been open since August. It's wine, fridge. That blue curacao has been here two years. 24 recipes use it. Guests in two hours, nothing is batched. Also, you're out of ice. Elixiary keeps track of your bar for you.",
+ "pass": true
+}

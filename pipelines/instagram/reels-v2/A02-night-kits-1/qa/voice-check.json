@@ -1,0 +1,314 @@
+[
+ {
+  "line": "master",
+  "file": "A02-night-kits-1/vo/master.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -22.8 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 35.34,
+  "onset": 0.03,
+  "offset": 34.15,
+  "pauses": [
+   [
+    2.97,
+    0.38
+   ],
+   [
+    5.68,
+    0.45
+   ],
+   [
+    8.82,
+    0.33
+   ],
+   [
+    10.81,
+    0.44
+   ],
+   [
+    18.2,
+    0.45
+   ],
+   [
+    23.82,
+    0.44
+   ],
+   [
+    26.19,
+    0.46
+   ],
+   [
+    30.13,
+    0.29
+   ],
+   [
+    30.9,
+    0.57
+   ]
+  ],
+  "head_db": -81.6,
+  "tail_db": -180.0,
+  "peak_dbfs": -3.68,
+  "rms_db": -22.8,
+  "text": "",
+  "heard": "Aperitivo night for six, here's the whole planned. Two drinks, Aperol Spritz and Negroni. Spritz, 60ml of Aperol over ice, top with 90 of Prosecco. Negroni, Batchit, Gin, Campari and Sweet Vermouth, 180 each, plus 80 of water, into the freezer. To buy one bottle of Aperol, keep 540ml of Prosecco cold and get two and a half kilos of ice. When guests arrive, pour 103ml over ice, done. Elixiri plans the night, you host."
+ },
+ {
+  "line": "s01",
+  "file": "A02-night-kits-1/vo/s01.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -23.9 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 2.575,
+  "onset": 0.37,
+  "offset": 1.9,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -101.5,
+  "peak_dbfs": -4.44,
+  "rms_db": -23.9,
+  "text": "Aperitivo night for six.",
+  "heard": "Aperitivo Night for 6",
+  "wps": 2.61
+ },
+ {
+  "line": "s01b",
+  "file": "A02-night-kits-1/vo/s01b.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.6 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 2.175,
+  "onset": 0.25,
+  "offset": 1.49,
+  "pauses": [],
+  "head_db": -109.5,
+  "tail_db": -98.9,
+  "peak_dbfs": -8.7,
+  "rms_db": -24.6,
+  "text": "Here's the whole plan.",
+  "heard": "Here's the whole plan.",
+  "wps": 3.23
+ },
+ {
+  "line": "s02",
+  "file": "A02-night-kits-1/vo/s02.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -23.5 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 3.35,
+  "onset": 0.27,
+  "offset": 2.61,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -110.1,
+  "peak_dbfs": -7.04,
+  "rms_db": -23.5,
+  "text": "Two drinks. Aperol Spritz, and Negroni.",
+  "heard": "Two drinks, Aperol Spritz and Negroni.",
+  "wps": 2.56
+ },
+ {
+  "line": "s03",
+  "file": "A02-night-kits-1/vo/s03.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -23.1 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 5.725,
+  "onset": 0.26,
+  "offset": 4.94,
+  "pauses": [
+   [
+    2.95,
+    0.33
+   ]
+  ],
+  "head_db": -108.1,
+  "tail_db": -110.1,
+  "peak_dbfs": -5.69,
+  "rms_db": -23.1,
+  "text": "Spritz: sixty millilitres of Aperol over ice, top with ninety of prosecco.",
+  "heard": "Spritz, 60ml of Arperol over ice, top with 90 of Prosecco.",
+  "wps": 2.56
+ },
+ {
+  "line": "s04",
+  "file": "A02-night-kits-1/vo/s04.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -23.8 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 2.25,
+  "onset": 0.25,
+  "offset": 1.55,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -98.8,
+  "peak_dbfs": -6.86,
+  "rms_db": -23.8,
+  "text": "Negroni: batch it.",
+  "heard": "Negroni Batch It",
+  "wps": 2.31
+ },
+ {
+  "line": "s04b",
+  "file": "A02-night-kits-1/vo/s04b.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -23.2 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 4.975,
+  "onset": 0.29,
+  "offset": 4.17,
+  "pauses": [],
+  "head_db": -108.1,
+  "tail_db": -110.1,
+  "peak_dbfs": -4.78,
+  "rms_db": -23.2,
+  "text": "Gin, Campari and sweet vermouth, one eighty each, plus eighty of water.",
+  "heard": "Gin, Campari and Sweet Vermouth, 180 each, plus 80 of water.",
+  "wps": 3.09
+ },
+ {
+  "line": "s04c",
+  "file": "A02-night-kits-1/vo/s04c.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.7 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 2.375,
+  "onset": 0.31,
+  "offset": 1.67,
+  "pauses": [],
+  "head_db": -109.5,
+  "tail_db": -99.2,
+  "peak_dbfs": -7.06,
+  "rms_db": -24.7,
+  "text": "Into the freezer.",
+  "heard": "Into the freezer.",
+  "wps": 2.21
+ },
+ {
+  "line": "s05",
+  "file": "A02-night-kits-1/vo/s05.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.0 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 2.925,
+  "onset": 0.27,
+  "offset": 2.13,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -102.2,
+  "peak_dbfs": -3.68,
+  "rms_db": -24.0,
+  "text": "To buy: one bottle of Aperol.",
+  "heard": "to buy one bottle of Arperol.",
+  "wps": 3.23
+ },
+ {
+  "line": "s05b",
+  "file": "A02-night-kits-1/vo/s05b.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -23.1 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 6.575,
+  "onset": 0.28,
+  "offset": 5.76,
+  "pauses": [
+   [
+    3.39,
+    0.44
+   ]
+  ],
+  "head_db": -108.1,
+  "tail_db": -111.1,
+  "peak_dbfs": -4.81,
+  "rms_db": -23.1,
+  "text": "Keep five hundred and forty millilitres of prosecco cold, and get two and a half kilos of ice.",
+  "heard": "Keep 540 milliliters of Prosecco cold and get two and a half kilos of ice.",
+  "wps": 3.28
+ },
+ {
+  "line": "s06",
+  "file": "A02-night-kits-1/vo/s06.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -23.2 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 4.55,
+  "onset": 0.28,
+  "offset": 3.76,
+  "pauses": [],
+  "head_db": -108.1,
+  "tail_db": -110.1,
+  "peak_dbfs": -5.68,
+  "rms_db": -23.2,
+  "text": "When guests arrive, pour a hundred and three millilitres over ice.",
+  "heard": "When guests arrive, pour 103ml over ice.",
+  "wps": 3.16
+ },
+ {
+  "line": "s06b",
+  "file": "A02-night-kits-1/vo/s06b.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -26.0 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 1.2,
+  "onset": 0.22,
+  "offset": 0.72,
+  "pauses": [],
+  "head_db": -109.5,
+  "tail_db": -95.1,
+  "peak_dbfs": -8.68,
+  "rms_db": -26.0,
+  "text": "Done.",
+  "heard": "Done.",
+  "wps": 2.0
+ },
+ {
+  "line": "s07",
+  "file": "A02-night-kits-1/vo/s07.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.2 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 2.8,
+  "onset": 0.39,
+  "offset": 2.03,
+  "pauses": [],
+  "head_db": -106.5,
+  "tail_db": -100.5,
+  "peak_dbfs": -7.19,
+  "rms_db": -24.2,
+  "text": "Elixiary plans the night.",
+  "heard": "Elixiry plans the night.",
+  "wps": 2.44
+ },
+ {
+  "line": "s07b",
+  "file": "A02-night-kits-1/vo/s07b.wav",
+  "fail": [],
+  "warn": [
+   "V5 level -24.6 dB RMS (target -16.5 +-1.5)"
+  ],
+  "dur": 1.675,
+  "onset": 0.23,
+  "offset": 1.05,
+  "pauses": [],
+  "head_db": -108.2,
+  "tail_db": -98.9,
+  "peak_dbfs": -8.63,
+  "rms_db": -24.6,
+  "text": "You host.",
+  "heard": "You host.",
+  "wps": 2.44
+ }
+]

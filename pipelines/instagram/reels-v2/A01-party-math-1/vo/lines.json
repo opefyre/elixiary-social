@@ -1,0 +1,192 @@
+[
+ {
+  "voice": "am_michael",
+  "id": "s01",
+  "text": "Only hosts can answer all five.",
+  "preset": "intrigued",
+  "speed": 1.05,
+  "pitch_st": 1.0,
+  "donor": "am_adam"
+ },
+ {
+  "voice": "am_michael",
+  "id": "s02",
+  "text": "Eight guests.",
+  "preset": "neutral",
+  "speed": 0.98,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "am_michael",
+  "id": "s02b",
+  "text": "Eight Whiskey Sours.",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "am_michael",
+  "id": "s03",
+  "text": "Number one.",
+  "preset": "neutral",
+  "speed": 1.0,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "am_michael",
+  "id": "s03b",
+  "text": "How many lemons?",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.5
+ },
+ {
+  "voice": "am_michael",
+  "id": "s04",
+  "text": "Five.",
+  "preset": "neutral",
+  "speed": 0.9,
+  "pitch_st": -0.5
+ },
+ {
+  "voice": "am_michael",
+  "id": "s04b",
+  "text": "That's about two hundred and twenty-five millilitres of juice.",
+  "preset": "neutral",
+  "speed": 0.98,
+  "pitch_st": -0.5
+ },
+ {
+  "voice": "am_michael",
+  "id": "s05",
+  "text": "Number two.",
+  "preset": "neutral",
+  "speed": 1.0,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "am_michael",
+  "id": "s05b",
+  "text": "How much ice?",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.5
+ },
+ {
+  "voice": "am_michael",
+  "id": "s06",
+  "text": "Three kilos.",
+  "preset": "neutral",
+  "speed": 0.9,
+  "pitch_st": -0.5
+ },
+ {
+  "voice": "am_michael",
+  "id": "s06b",
+  "text": "Half in the glasses, half for shaking, plus a quarter for melt.",
+  "preset": "neutral",
+  "speed": 0.98,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "am_michael",
+  "id": "s07",
+  "text": "Number three.",
+  "preset": "neutral",
+  "speed": 1.0,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "am_michael",
+  "id": "s07b",
+  "text": "How much bourbon?",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.5,
+  "tts": "How much [bourbon](/bˈɜɹbən/)?"
+ },
+ {
+  "voice": "am_michael",
+  "id": "s08",
+  "text": "Three hundred and sixty millilitres.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": -0.5
+ },
+ {
+  "voice": "am_michael",
+  "id": "s08b",
+  "text": "Less than half a bottle.",
+  "preset": "neutral",
+  "speed": 0.85,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "am_michael",
+  "id": "s09",
+  "text": "Number four, the hard one.",
+  "preset": "tense",
+  "speed": 0.9,
+  "pitch_st": 0.0,
+  "donor": "am_adam"
+ },
+ {
+  "voice": "am_michael",
+  "id": "s09b",
+  "text": "How much water goes in the batch?",
+  "preset": "neutral",
+  "speed": 0.85,
+  "pitch_st": 0.5
+ },
+ {
+  "voice": "am_michael",
+  "id": "s10",
+  "text": "Seventy millilitres.",
+  "preset": "satisfied",
+  "speed": 0.86,
+  "pitch_st": -1.0,
+  "donor": "am_adam"
+ },
+ {
+  "voice": "am_michael",
+  "id": "s10b",
+  "text": "It's already diluted, so you only shake for five seconds.",
+  "preset": "neutral",
+  "speed": 0.98,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "am_michael",
+  "id": "s11",
+  "text": "Number five.",
+  "preset": "neutral",
+  "speed": 1.0,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "am_michael",
+  "id": "s11b",
+  "text": "How much sugar syrup?",
+  "preset": "neutral",
+  "speed": 0.95,
+  "pitch_st": 0.5
+ },
+ {
+  "voice": "am_michael",
+  "id": "s11c",
+  "text": "Comment your answer.",
+  "preset": "neutral",
+  "speed": 0.98,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "am_michael",
+  "id": "s12",
+  "text": "Elixiary works out the drinks for your party.",
+  "preset": "warm",
+  "speed": 0.92,
+  "pitch_st": 0.0,
+  "tts": "[Elixiary](/ɪlˈɪksjəɹi/) works out the drinks for your party.",
+  "donor": "am_adam"
+ }
+]

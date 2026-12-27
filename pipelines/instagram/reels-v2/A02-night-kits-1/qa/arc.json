@@ -1,0 +1,47 @@
+{
+ "AU1_hook_onset": {
+  "first_audible_s": 0.04,
+  "pass": true
+ },
+ "AU6_ending": {
+  "tail_s": 0.06,
+  "pass": true
+ },
+ "reveal": {
+  "line": null,
+  "t": 27.59
+ },
+ "AU3_reveal_contrast": {
+  "median_M": -14.9,
+  "dips_at": [
+   24.1
+  ],
+  "lift_lu": -1.0,
+  "pass": true
+ },
+ "AU4_peak_position": {
+  "loudest_3s_starts_s": 6.8,
+  "fraction": 0.19,
+  "pass": false
+ },
+ "AU2_music_states": {
+  "events": [
+   0.0,
+   35.34
+  ],
+  "stops": [],
+  "windows_without_event": [
+   1,
+   2
+  ],
+  "pass": false
+ },
+ "AU5_sfx_repetition": {
+  "over_twice": {
+   "elx-paper-slap.wav": 3,
+   "elx-rubber-stamp.wav": 3,
+   "elx-paper-unfold.wav": 6
+  },
+  "pass": false
+ }
+}

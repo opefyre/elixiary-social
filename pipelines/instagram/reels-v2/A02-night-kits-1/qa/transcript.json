@@ -1,0 +1,36 @@
+{
+ "audio": "A02-night-kits-1/out/final.mp4",
+ "model": "small.en",
+ "ref_words": 85,
+ "errors": 15,
+ "wer": 0.1765,
+ "max_wer": 0.06,
+ "differences": [
+  [
+   "plan",
+   "planned"
+  ],
+  [
+   "batch it",
+   "batchit"
+  ],
+  [
+   "1 80",
+   "180"
+  ],
+  [
+   "500 and 40",
+   "540"
+  ],
+  [
+   "and a half",
+   "5"
+  ],
+  [
+   "a hundred and 3",
+   "103"
+  ]
+ ],
+ "heard": "Aperitivo night for six. Here's the whole planned. Two drinks, Aperol Spritz and Negroni. Spritz, 60 ml of Aperol over ice, top with 90 of Prosecco. Negroni, Batchit, Gin, Campari and Sweet Vermouth, 180 each, plus 80 of water, into the freezer. To buy one bottle of Aperol, keep 540 ml of Prosecco cold and get 2.5 kilos of ice. When guests arrive, pour 103 ml over ice. Done. Elixiary plans the night. You host.",
+ "pass": false
+}

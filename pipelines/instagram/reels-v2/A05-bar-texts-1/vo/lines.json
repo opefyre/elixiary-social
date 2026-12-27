@@ -1,0 +1,86 @@
+[
+ {
+  "voice": "bf_emma",
+  "id": "s01",
+  "text": "Friday, 6 PM. You have gin, a lime... and guests at eight.",
+  "preset": "intrigued",
+  "speed": 1.04,
+  "pitch_st": 1.0,
+  "tts": "Friday, six PM. You have gin, a lime... and guests at eight."
+ },
+ {
+  "voice": "bf_emma",
+  "id": "s02",
+  "text": "Your vermouth has been open since August.",
+  "preset": "neutral",
+  "speed": 0.96,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bf_emma",
+  "id": "s02b",
+  "text": "It's wine.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bf_emma",
+  "id": "s02c",
+  "text": "Fridge.",
+  "preset": "neutral",
+  "speed": 0.94,
+  "pitch_st": 0.0,
+  "tts": "Fridge!"
+ },
+ {
+  "voice": "bf_emma",
+  "id": "s03",
+  "text": "That Blue Curaçao has been here two years.",
+  "preset": "neutral",
+  "speed": 0.85,
+  "pitch_st": 0.0,
+  "tts": "That Blue [Curaçao](/kjˈʊəɹəsW/) has been here two years."
+ },
+ {
+  "voice": "bf_emma",
+  "id": "s03b",
+  "text": "Twenty-four recipes use it.",
+  "preset": "satisfied",
+  "speed": 0.9,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "bf_emma",
+  "id": "s04",
+  "text": "Guests in two hours.",
+  "preset": "neutral",
+  "speed": 1.0,
+  "pitch_st": 0.5
+ },
+ {
+  "voice": "bf_emma",
+  "id": "s04b",
+  "text": "Nothing is batched.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": -0.5
+ },
+ {
+  "voice": "bf_emma",
+  "id": "s05",
+  "text": "Also, you're out of ice.",
+  "preset": "neutral",
+  "speed": 0.86,
+  "pitch_st": -1.0
+ },
+ {
+  "voice": "bf_emma",
+  "id": "s06",
+  "text": "Elixiary keeps track of your bar for you.",
+  "preset": "warm",
+  "speed": 0.82,
+  "pitch_st": 0.0,
+  "tts": "[Elixiary](/ɪlˈɪksjəɹi/) keeps track of your bar for you."
+ }
+]

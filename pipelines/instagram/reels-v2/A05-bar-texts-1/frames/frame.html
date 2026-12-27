@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:B;src:url(BricolageGrotesque.woff2);font-weight:200 800;font-stretch:75% 100%}@font-face{font-family:I;src:url(Inter-latin.woff2);font-weight:100 900}
+:root{--paper:#F4EFE6;--pink:#FF4FA3;--teal:#1F8FA8;--ink:#2B1B3D}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:var(--paper);font-family:B,sans-serif;font-weight:800;font-stretch:78%;text-transform:uppercase;font-kerning:none;color:var(--ink)}
+.grain{position:absolute;inset:0;background:url(grain.png);mix-blend-mode:multiply;opacity:.14;pointer-events:none;z-index:9}
+.two{position:absolute;left:100px;right:100px;line-height:.9;letter-spacing:-1px}
+.two span{display:block;position:absolute;left:0;top:0;mix-blend-mode:multiply}
+.two .a{color:var(--pink)}.two .b{color:var(--teal);transform:translate(7px,5px)}
+.tag{position:absolute;font-family:I,sans-serif;font-weight:700;letter-spacing:3px;font-size:30px;color:var(--teal)}
+.msg{position:absolute;left:100px;width:820px;padding:34px 40px 38px;border-radius:44px;mix-blend-mode:multiply}
+.msg .from{font-family:I,sans-serif;font-weight:700;font-size:26px;letter-spacing:4px;margin-bottom:14px}
+.msg .txt{font-size:62px;line-height:1.02;text-transform:none;font-stretch:85%}
+.m1{background:var(--pink);color:#3a0f2a}.m2{background:#9FD3DF;color:#0c3440}
+.off{position:absolute;inset:0;border-radius:44px;border:4px solid var(--teal);transform:translate(9px,7px);mix-blend-mode:multiply}
+.el{position:absolute;mix-blend-mode:multiply}
+.f{display:none}
+</style></head><body>
+<div class="f" id="f0">
+ <div class="tag" style="left:104px;top:250px">A TEXT FROM YOUR BAR</div>
+ <div class="two" style="top:310px;height:330px;font-size:190px"><span class="a">FRIDAY,<br>6 PM.</span><span class="b">FRIDAY,<br>6 PM.</span></div>
+ <div class="two" style="top:690px;height:80px;font-size:54px;font-stretch:85%;white-space:nowrap"><span class="a" style="color:var(--ink)">GIN. A LIME. GUESTS AT EIGHT.</span></div>
+ <img class="el" src="../img/el/shelf.png" style="left:190px;top:820px;width:700px" onerror="this.remove()">
+</div>
+<div class="f" id="sf">
+ <div class="tag" style="left:104px;top:250px">YOUR BAR · 6:02 PM</div>
+ <div class="msg m1" style="top:310px;transform:rotate(-1.5deg)"><div class="off"></div><div class="from">YOUR BAR</div><div class="txt">Your vermouth has been open since August. It's wine. Fridge.</div></div>
+ <div class="msg m2" style="top:770px;transform:rotate(1deg)"><div class="off" style="border-color:var(--pink)"></div><div class="from">YOUR BAR</div><div class="txt">That Blue Curaçao has been here two years. 24 recipes use it.</div></div>
+ <img class="el" src="../img/el/curacao.png" style="left:720px;top:1120px;width:210px;transform:rotate(6deg)" onerror="this.remove()">
+</div>
+<div class="grain"></div>
+<script>document.getElementById(location.hash.slice(1)||'f0').style.display='block'</script>
+</body></html>
