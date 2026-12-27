@@ -1,0 +1,72 @@
+[
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A06-hosting-pov-3/vo/s01.wav",
+  "t": -0.46,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A06-hosting-pov-3/vo/s02.wav",
+  "t": 3.41,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A06-hosting-pov-3/vo/s03.wav",
+  "t": 6.64,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A06-hosting-pov-3/vo/s04.wav",
+  "t": 9.22,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A06-hosting-pov-3/vo/s05.wav",
+  "t": 13.33,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/reels-v2/A06-hosting-pov-3/vo/s06.wav",
+  "t": 17.9,
+  "vol": 0,
+  "bus": "vo"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/music/t1-explainer-warm.mp3",
+  "t": 0.0,
+  "from": 6.0,
+  "dur": 21.92,
+  "vol": -8,
+  "fade_in": 0.05,
+  "fade_out": 0.35,
+  "bus": "music"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-shaker-rattle-short.wav",
+  "t": 6.99,
+  "vol": -22.0,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-shaker-rattle-short.wav",
+  "t": 12.68,
+  "vol": -24.0,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/skits/assets/sfx/elx-cork-pop-confetti.wav",
+  "t": 14.76,
+  "vol": -28.0,
+  "bus": "sfx"
+ },
+ {
+  "file": "/Users/aboshifb/Desktop/Personal/Projects/elixiary-social/pipelines/instagram/brand-sound/logo-a-clink.wav",
+  "t": 20.8,
+  "vol": -13.3,
+  "bus": "sfx"
+ }
+]

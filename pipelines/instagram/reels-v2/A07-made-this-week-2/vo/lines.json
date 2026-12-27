@@ -1,0 +1,51 @@
+[
+ {
+  "voice": "af_bella",
+  "id": "s01",
+  "text": "Every drink I made this week, without buying a bottle.",
+  "preset": "playful",
+  "speed": 1.0,
+  "pitch_st": 1.0
+ },
+ {
+  "voice": "af_bella",
+  "id": "s02",
+  "text": "Monday, an Espresso Martini.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "af_bella",
+  "id": "s03",
+  "text": "Wednesday, a Moscow Mule.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "af_bella",
+  "id": "s04",
+  "text": "Friday, a Negroni.",
+  "preset": "satisfied",
+  "speed": 0.92,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "af_bella",
+  "id": "s05",
+  "text": "My bar can make two hundred and thirty-eight drinks right now.",
+  "preset": "warm",
+  "speed": 0.9,
+  "pitch_st": -0.5
+ },
+ {
+  "voice": "af_bella",
+  "id": "s06",
+  "text": "Elixiary shows what your shelf can make.",
+  "preset": "satisfied",
+  "speed": 0.8,
+  "pitch_st": -1.0,
+  "tts": "[Elixiary](/ɪlˈɪksjəɹi/) shows what your shelf can make."
+ }
+]

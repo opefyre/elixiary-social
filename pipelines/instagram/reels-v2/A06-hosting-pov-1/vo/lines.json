@@ -1,0 +1,51 @@
+[
+ {
+  "voice": "am_adam",
+  "id": "s01",
+  "text": "Hosting eight people. I batched the Whiskey Sours this morning.",
+  "preset": "playful",
+  "speed": 1.0,
+  "pitch_st": 1.0
+ },
+ {
+  "voice": "am_adam",
+  "id": "s02",
+  "text": "The night before, I made the simple syrup.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "am_adam",
+  "id": "s03",
+  "text": "This morning, five lemons. About two hundred and twenty-five millilitres of juice.",
+  "preset": "neutral",
+  "speed": 0.92,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "am_adam",
+  "id": "s04",
+  "text": "Bourbon, lemon, syrup and water, into two bottles, into the fridge.",
+  "preset": "satisfied",
+  "speed": 0.92,
+  "pitch_st": 0.0
+ },
+ {
+  "voice": "am_adam",
+  "id": "s05",
+  "text": "When they arrive, ninety-nine millilitres, a five-second shake, over fresh ice.",
+  "preset": "warm",
+  "speed": 0.9,
+  "pitch_st": -0.5
+ },
+ {
+  "voice": "am_adam",
+  "id": "s06",
+  "text": "Elixiary planned it. I just shook.",
+  "preset": "satisfied",
+  "speed": 0.8,
+  "pitch_st": -1.0,
+  "tts": "[Elixiary](/ɪlˈɪksjəɹi/) planned it. I just shook."
+ }
+]

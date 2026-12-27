@@ -29,14 +29,14 @@ Sources:
 | R10 | The bottle you bought for one drink | home bar | rejected round 3 |
 | R11 | Drinks for moments that don't have one | identity | rejected round 3 |
 | N1 | **Honest notifications**: what the app's notifications would say if they were honest ("Friday, 6 PM. You have gin, a lime and no plans.") | character (Duolingo) | new |
-| N2 | **What I made this week**: your hands and phone, each drink picked from what's on your shelf (My Bar), then made | real use (Cal AI) | new · you film |
-| N3 | **Hosting POV**: your hands prepping a real get-together, following the party plan (night before → that morning → guests arrive) | real use (Cal AI) | new · you film |
+| N2 | **What I made this week**: your hands and phone, each drink picked from what's on your shelf (My Bar), then made | real use (Cal AI) | new · generated hands-only clips (was: you film) |
+| N3 | **Hosting POV**: your hands prepping a real get-together, following the party plan (night before → that morning → guests arrive) | real use (Cal AI) | new · generated hands-only clips (was: you film) |
 | N4 | **Themed night kits**: one night in a mood-board style ("Aperitivo night for 6"): 3 drinks, what to buy, the one-line plan | culture (Partiful) | new |
 | N5 | **Hosting hot takes**: one opinion per reel ("Never let guests make their own drinks"), built to start an argument | culture (Partiful) | new |
 | N6 | **One-image loop**: 6–8 s, black fades to one drink with one line; many small variants | repeatable (Stronger) | new |
 | — | Shareable year-in-drinks recap | output (Strava) | not testable: needs the dev team |
 
-Filming for N2 and N3: no face needed. Hands, the drink and the phone screen are enough, which is how Cal AI's "what I eat" videos work.
+Filming for N2 and N3 (replaced 2026-12-27 by generated hands-only clips): no face needed. Hands, the drink and the phone screen are enough, which is how Cal AI's "what I eat" videos work.
 
 ## 2 · Scoring criteria
 
@@ -83,8 +83,8 @@ The top scores, with at least one from each testable direction:
 | 3 | N5 Hosting hot takes | culture / debate | animated |
 | 4 | R10 Dusty bottle | home bar | animated + real recipe counts |
 | 5 | N1 Bar texts (was: Honest notifications) | character | animated |
-| 6 | N3 Hosting POV | real use | you film (hands only) |
-| 7 | N2 What I made this week | real use | you film (hands only) |
+| 6 | N3 Hosting POV | real use | generated hands-only clips (owner 2026-12-27) |
+| 7 | N2 What I made this week | real use | generated hands-only clips (owner 2026-12-27) |
 
 Swaps you may prefer: R1 Group chat (with a new execution) or N6 One-image loop.
 
@@ -92,10 +92,7 @@ Swaps you may prefer: R1 Group chat (with a new execution) or N6 One-image loop.
 
 **Size:** 7 formats × 3 episodes = **21 trial reels**.
 
-**Prep, 28 Dec – 10 Jan:**
-- The first episode of each format goes through the new-format steps: script → look → first 5 s → delivery, approved by you.
-- Episodes 2–3 need script and delivery approval only.
-- You film N2 and N3 clips: about 6 short sessions of hands-only phone video. I send a shot list per episode.
+**Prep (done 2026-12-27):** all 21 reels built and approved as trials. Hosting POV and What I made this week use generated hands-only clips instead of owner filming (owner, 2026-12-27); 375 credits.
 
 **Run, Mon 11 Jan – Sun 14 Feb 2027 (5 weeks):**
 - About 4 trial reels a week at 12:00 UTC.
@@ -103,13 +100,13 @@ Swaps you may prefer: R1 Group chat (with a new execution) or N6 One-image loop.
 
 | Week | Episodes |
 |---|---|
-| 1 (11 Jan) | 1-1 Party math · 2-1 Night kits · 3-1 Hot takes · 4-1 Dusty bottle |
-| 2 (18 Jan) | 5-1 Bar texts · 1-2 Party math · 2-2 Night kits · 3-2 Hot takes |
-| 3 (25 Jan) | 6-1 Hosting POV · 7-1 Made this week · 4-2 Dusty bottle · 5-2 Bar texts |
-| 4 (1 Feb) | 6-2 Hosting POV · 7-2 Made this week · 1-3 Party math · 2-3 Night kits |
-| 5 (8 Feb) | 6-3 Hosting POV · 7-3 Made this week · 3-3 Hot takes · 4-3 Dusty bottle · 5-3 Bar texts |
+| 1 (11 Jan) | 1-1 Party math · 3-1 Hot takes · 5-1 Bar texts · 6-1 Hosting POV |
+| 2 (18 Jan) | 2-1 Night kits · 4-1 Dusty bottle · 7-1 Made this week · 1-2 Party math |
+| 3 (25 Jan) | 3-2 Hot takes · 5-2 Bar texts · 2-2 Night kits · 6-2 Hosting POV |
+| 4 (1 Feb) | 2-3 Night kits (Date night) · 6-3 Hosting POV (Date night) · 4-2 Dusty bottle · 7-2 Made this week |
+| 5 (8 Feb) | 1-3 Party math · 3-3 Hot takes · 4-3 Dusty bottle · 5-3 Bar texts · 7-3 Made this week |
 
-The owner films formats 6–7 later in January (owner, 2026-12-24), so they run in weeks 3–5.
+Calendar spread across all 5 weeks (owner, 2026-12-27).
 
 Each format's episodes land on different weeks and weekdays, so one good or bad day doesn't decide a format.
 
@@ -162,4 +159,4 @@ All rules use each format's median over its 3 episodes:
 | Voices | free Kokoro |
 | Images | free web-UI generations where possible |
 | Paid clips | none planned; any would be estimated and need your OK first |
-| Your time | approvals for 7 new formats, plus about 6 short hands-only filming sessions |
+| Your time | approvals for 7 new formats (no filming: clips generated, 2026-12-27) |
