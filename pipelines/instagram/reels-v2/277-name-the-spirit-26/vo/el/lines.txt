@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these spirits.
+[curious] Number one: a clear spirit flavoured with juniper.
+[satisfied] Gin.
+[curious] Number two: made from sugar cane or molasses.
+[satisfied] Rum.
+[curious] Number three: made from agave, often smoky, in Mexico.
+[satisfied] Mezcal.
+[sly] Number four is the hard one: a grape brandy from Peru and Chile.
+[triumphant] Pisco.
+[curious] Number five: distilled from wine, then aged in oak.
+[warm] Comment your answer.
+[warm] Cheers.

@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Mojito: rum, mint, lime and mayonnaise.
+[satisfied] Mayonnaise.
+[curious] Number two, an Aperol Spritz: Aperol, prosecco, soda and soy sauce.
+[satisfied] Soy sauce.
+[curious] Number three, a Cosmopolitan: vodka, cranberry, lime and vinegar.
+[satisfied] Vinegar.
+[sly] Number four is the hard one, a Daiquiri: rum, lime, sugar and mint.
+[triumphant] Mint. That's a Mojito.
+[curious] Number five, a Moscow Mule: vodka, ginger beer, lime and ketchup.
+[warm] Comment your answer.
+[warm] Cheers.

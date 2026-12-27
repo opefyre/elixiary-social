@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Piña Colada: rum, pineapple, coconut cream and pickles.
+[satisfied] Pickles.
+[curious] Number two, a Bloody Mary: vodka, tomato juice, lemon and whipped cream.
+[satisfied] Whipped cream.
+[curious] Number three, a Cuba Libre: rum, cola, lime and milk.
+[satisfied] Milk.
+[sly] Number four is the hard one, a Manhattan: whiskey, sweet vermouth, bitters and lime juice.
+[triumphant] Lime juice. It gets a cherry.
+[curious] Number five, an Aperol Spritz: Aperol, prosecco, soda and ketchup.
+[warm] Comment your answer.
+[warm] Cheers.

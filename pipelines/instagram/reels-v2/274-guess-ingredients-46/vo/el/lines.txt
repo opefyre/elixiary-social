@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: gin, Campari and sweet vermouth.
+[satisfied] A Negroni.
+[curious] Number two: vodka, tomato juice and celery.
+[satisfied] A Bloody Mary.
+[curious] Number three: white rum, mint, lime, sugar and soda.
+[satisfied] A Mojito.
+[sly] Number four is the hard one: Champagne, a sugar cube, bitters and cognac.
+[triumphant] A Champagne Cocktail.
+[curious] Number five: vodka, ginger beer and lime.
+[warm] Comment your answer.
+[warm] Cheers.

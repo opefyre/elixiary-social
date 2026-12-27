@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: rum, cola and lime.
+[satisfied] A Cuba Libre.
+[curious] Number two: Champagne and orange juice.
+[satisfied] A Mimosa.
+[curious] Number three: whiskey, sweet vermouth and bitters.
+[satisfied] A Manhattan.
+[sly] Number four is the hard one: gin, green Chartreuse, maraschino and lime.
+[triumphant] A Last Word.
+[curious] Number five: gin, lemon, sugar and soda water.
+[warm] Comment your answer.
+[warm] Cheers.
