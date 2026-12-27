@@ -1,0 +1,20 @@
+[
+ {
+  "post_id": "post_0my6b080l54rv6x7fcm3n",
+  "account": "acc_0mvp4trrjxspeyhkzs903",
+  "scheduled_at": "2027-01-20T12:00:00Z",
+  "status": "scheduled",
+  "valid": true,
+  "video_sha": "5f7a8c5db965",
+  "owner_yes": "commit this and schedule all 21 / all platforms (owner 2026-12-27); TikTok skipped by owner card 2026-12-27"
+ },
+ {
+  "post_id": "post_0my6b08fg3l76isr1e0ei",
+  "account": "acc_0mxhq2ra9r0fxad9wug2h",
+  "scheduled_at": "2027-01-20T12:00:00Z",
+  "status": "pending_approval",
+  "valid": true,
+  "video_sha": "5f7a8c5db965",
+  "owner_yes": "commit this and schedule all 21 / all platforms (owner 2026-12-27); TikTok skipped by owner card 2026-12-27"
+ }
+]
