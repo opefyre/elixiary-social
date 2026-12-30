@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: bourbon, sugar, bitters and orange peel.
+[satisfied] An Old Fashioned.
+[curious] Number two: vodka, coffee liqueur and espresso.
+[satisfied] An Espresso Martini.
+[curious] Number three: tequila, grapefruit soda and lime.
+[satisfied] A Paloma.
+[sly] Number four is the hard one: gin, lemon, raspberry syrup and egg white.
+[triumphant] A Clover Club.
+[curious] Number five: white rum, lime and sugar.
+[warm] Comment your answer.
+[warm] Cheers.

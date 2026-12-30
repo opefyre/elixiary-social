@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can spot the wrong ingredient in all five.
+[curious] Number one, a Moscow Mule: vodka, ginger beer, lime and chocolate milk.
+[satisfied] Chocolate milk.
+[curious] Number two, an Old Fashioned: whiskey, sugar, bitters and ranch dressing.
+[satisfied] Ranch dressing.
+[curious] Number three, a Piña Colada: rum, pineapple, coconut cream and hot sauce.
+[satisfied] Hot sauce.
+[sly] Number four is the hard one, a Margarita: tequila, lime, orange liqueur and grenadine.
+[triumphant] Grenadine. That goes in a Tequila Sunrise.
+[curious] Number five, a Cosmopolitan: vodka, cranberry, lime, orange liqueur and pickle juice.
+[warm] Comment your answer.
+[warm] Cheers.

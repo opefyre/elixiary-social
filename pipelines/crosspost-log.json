@@ -2782,5 +2782,113 @@
   "at": "2027-07-26T18:00:00.000Z",
   "status": "scheduled",
   "owner_yes": "Owner 2026-12-28: add all scheduled reels to Threads + Pinterest, same schedule and time"
+ },
+ "threads:282-cocktail-by-look-48": {
+  "post_id": "post_0my9yzsk4ahowp5641ljt",
+  "at": "2027-07-27T18:00:00Z",
+  "status": "scheduled",
+  "owner_yes": "Yes, build and schedule 282-290 on all 5 platforms, normal reels, 2026-12-30"
+ },
+ "pinterest:282-cocktail-by-look-48": {
+  "post_id": "post_0my9yztyznjoz2tlx43s7",
+  "at": "2027-07-27T18:00:00Z",
+  "status": "scheduled",
+  "owner_yes": "Yes, build and schedule 282-290 on all 5 platforms, normal reels, 2026-12-30"
+ },
+ "threads:283-guess-ingredients-48": {
+  "post_id": "post_0my9z10pe8otr514vsrfw",
+  "at": "2027-07-28T18:00:00Z",
+  "status": "scheduled",
+  "owner_yes": "Yes, build and schedule 282-290 on all 5 platforms, normal reels, 2026-12-30"
+ },
+ "pinterest:283-guess-ingredients-48": {
+  "post_id": "post_0my9z11l7wtlxtbjp2ba8",
+  "at": "2027-07-28T18:00:00Z",
+  "status": "scheduled",
+  "owner_yes": "Yes, build and schedule 282-290 on all 5 platforms, normal reels, 2026-12-30"
+ },
+ "threads:284-shaken-or-stirred-47": {
+  "post_id": "post_0my9z2cz7vx068yrx9ps0",
+  "at": "2027-07-29T18:00:00Z",
+  "status": "scheduled",
+  "owner_yes": "Yes, build and schedule 282-290 on all 5 platforms, normal reels, 2026-12-30"
+ },
+ "pinterest:284-shaken-or-stirred-47": {
+  "post_id": "post_0my9z2dwo97eupk6s2hck",
+  "at": "2027-07-29T18:00:00Z",
+  "status": "scheduled",
+  "owner_yes": "Yes, build and schedule 282-290 on all 5 platforms, normal reels, 2026-12-30"
+ },
+ "threads:285-wrong-ingredient-46": {
+  "post_id": "post_0my9z3vynq1tp0yt3q9ty",
+  "at": "2027-07-30T18:00:00Z",
+  "status": "scheduled",
+  "owner_yes": "Yes, build and schedule 282-290 on all 5 platforms, normal reels, 2026-12-30"
+ },
+ "pinterest:285-wrong-ingredient-46": {
+  "post_id": "post_0my9z3wu3tdwvl8vyiavs",
+  "at": "2027-07-30T18:00:00Z",
+  "status": "scheduled",
+  "owner_yes": "Yes, build and schedule 282-290 on all 5 platforms, normal reels, 2026-12-30"
+ },
+ "threads:286-name-the-spirit-27": {
+  "post_id": "post_0my9z5uz7ndynf3jb9jdd",
+  "at": "2027-07-31T18:00:00Z",
+  "status": "scheduled",
+  "owner_yes": "Yes, build and schedule 282-290 on all 5 platforms, normal reels, 2026-12-30"
+ },
+ "pinterest:286-name-the-spirit-27": {
+  "post_id": "post_0my9z5vuh0d66erbtq0fv",
+  "at": "2027-07-31T18:00:00Z",
+  "status": "scheduled",
+  "owner_yes": "Yes, build and schedule 282-290 on all 5 platforms, normal reels, 2026-12-30"
+ },
+ "threads:287-cocktail-by-look-49": {
+  "post_id": "post_0my9z7br5xqlz673hpdti",
+  "at": "2027-08-01T18:00:00Z",
+  "status": "scheduled",
+  "owner_yes": "Yes, build and schedule 282-290 on all 5 platforms, normal reels, 2026-12-30"
+ },
+ "pinterest:287-cocktail-by-look-49": {
+  "post_id": "post_0my9z7cquzqwq776vqn99",
+  "at": "2027-08-01T18:00:00Z",
+  "status": "scheduled",
+  "owner_yes": "Yes, build and schedule 282-290 on all 5 platforms, normal reels, 2026-12-30"
+ },
+ "threads:288-guess-ingredients-49": {
+  "post_id": "post_0my9z8t4y4tsi2hmmq2hq",
+  "at": "2027-08-02T18:00:00Z",
+  "status": "scheduled",
+  "owner_yes": "Yes, build and schedule 282-290 on all 5 platforms, normal reels, 2026-12-30"
+ },
+ "pinterest:288-guess-ingredients-49": {
+  "post_id": "post_0my9z8uprpy6hhm6wuxi8",
+  "at": "2027-08-02T18:00:00Z",
+  "status": "scheduled",
+  "owner_yes": "Yes, build and schedule 282-290 on all 5 platforms, normal reels, 2026-12-30"
+ },
+ "threads:289-shaken-or-stirred-48": {
+  "post_id": "post_0my9za8sg9rswvfw67uuq",
+  "at": "2027-08-03T18:00:00Z",
+  "status": "scheduled",
+  "owner_yes": "Yes, build and schedule 282-290 on all 5 platforms, normal reels, 2026-12-30"
+ },
+ "pinterest:289-shaken-or-stirred-48": {
+  "post_id": "post_0my9za9l88xvm1yid3zfs",
+  "at": "2027-08-03T18:00:00Z",
+  "status": "scheduled",
+  "owner_yes": "Yes, build and schedule 282-290 on all 5 platforms, normal reels, 2026-12-30"
+ },
+ "threads:290-wrong-ingredient-47": {
+  "post_id": "post_0my9zbt282af0t89k02ou",
+  "at": "2027-08-04T18:00:00Z",
+  "status": "scheduled",
+  "owner_yes": "Yes, build and schedule 282-290 on all 5 platforms, normal reels, 2026-12-30"
+ },
+ "pinterest:290-wrong-ingredient-47": {
+  "post_id": "post_0my9zbtw7duah23eru78n",
+  "at": "2027-08-04T18:00:00Z",
+  "status": "scheduled",
+  "owner_yes": "Yes, build and schedule 282-290 on all 5 platforms, normal reels, 2026-12-30"
  }
 }

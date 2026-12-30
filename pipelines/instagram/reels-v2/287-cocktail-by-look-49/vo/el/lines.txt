@@ -1,0 +1,12 @@
+[confident, playful] Only bartenders can name all five of these cocktails.
+[curious] Number one: tall and red, with a celery stick.
+[satisfied] A Bloody Mary.
+[curious] Number two: in a copper mug, with a lime wedge.
+[satisfied] A Moscow Mule.
+[curious] Number three: clear, in a V-shaped glass, with an olive.
+[satisfied] A Martini.
+[sly] Number four is the hard one: orange fading to red, in a tall glass.
+[triumphant] A Tequila Sunrise.
+[curious] Number five: amber, over crushed ice, with a mint sprig and a lime shell.
+[warm] Comment your answer.
+[warm] Cheers.
